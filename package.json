@@ -1,0 +1,16 @@
+{
+  "name": "climate-story",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "node scripts/check-content.mjs && astro build",
+    "links": "bash scripts/check-links.sh"
+  },
+  "dependencies": {
+    "astro": "^7.5.3",
+    "marked": "^18.4.4"
+  }
+}

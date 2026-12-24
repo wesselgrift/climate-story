@@ -1,0 +1,85 @@
+# Open points for the owner
+
+Snapshot: 24 December 2026. Nothing in this list was changed on the site.
+
+## Possible mistakes found during the build
+
+1. `essay.md`, section "The half of the story you rarely hear": "only the 21 heat death" is probably "deaths".
+2. Effect `coral`: the source link goes to the 2026 Nature study (84% of reefs hit by heat). The "more than 99%" figure comes from the UN climate panel, 2018, which is only linked as the rating.
+3. The essay table lists "200 to 2,000 years" before "By 2500". `stops` in `effects.json` lists 2500 first. The site follows `stops`.
+4. Effect `sea-2300` has two rating links to ipcc.ch. The site shows both, with the same link text.
+
+## Open points from the brief
+
+1. The essay says the table shows a world that keeps today's policies. That is not true for every row. The site keeps the sentence and shows the scenario on every card.
+2. The scenario for frozen soil is missing (`scenario: null`). The site shows "Not given in the data".
+3. Ratings for harvests, species, sea animals and heat stress by 2500 were not searched for separately.
+4. Most sources were read as summaries or extracts. The coral study and the frozen soil study could not be opened in full.
+5. The regions for frozen soil, coral and world income come partly from general knowledge, not from a source.
+6. The benefits of warming get little space, such as fewer cold deaths and lower heating needs.
+
+## Choices made in the build that you may want to change
+
+- The sea drawing uses a person of 1.7 m and a house of 6 m. These are drawing aids, not sourced facts.
+- The link to the Claude Doc (`source` in `effects.json`) is not on the site.
+- Decisions still open: final name, web address, author name.
+
+## Dutch version
+
+- Claude translated the essay (`essay.nl.md`) and the effects (`effects.nl.json`). No Dutch editor checked the text.
+- A script compared the two languages. All 89 essay links match, in the same order. All numbers match, apart from "1950s" and "1980s", which are words in Dutch.
+- `essay.nl.md` has no effects table. The Dutch site builds it from `effects.json` and `effects.nl.json`.
+- The Dutch effect sentences contain numbers. If a number changes in `effects.json`, change the sentence in `effects.nl.json` too.
+- "EU's auditors" is translated as "de rekenkamer van de EU".
+- The English typo ("21 heat death") does not exist in the Dutch text.
+
+## Link test
+
+A script requested each of the 101 source links once, on 24 December 2026. 69 answered OK.
+
+### Dead (2)
+
+- https://sciencecouncil.noaa.gov/wp-content/uploads/2022/08/1.1-SoS-Factsheet-OA-7_15.pdf (404, essay: oceans "more acidic")
+- https://wu.ac.at/fileadmin/wu/d/i/iqv/Gugler/Artikel/ghl_jeeam_2021.pdf (404, essay: solar "almost 1,000 euros")
+
+### Failed, check by hand (5)
+
+- https://www.scrippso2.ucsd.edu/assets/publications/ManningandKeeling2006.pdf (security certificate error)
+- https://iccinet.org/ipcc-sixth-assessment-report-ar6-release-of-wg1-report-the-physical-science-basis-of-climate-change/amp/ (server error 500, twice)
+- https://eprints.soton.ac.uk/46991 (401, asks for a login)
+- https://polarbearsinternational.org/polar-bears/polar-bear-facts/status/ (connection error, twice)
+- https://www.aims.gov.au/information-centre/news-and-stories/reef-relief-how-late-summer-monsoon-helped-cool-great-barrier-reef-just-right-time (connection error, twice)
+
+### Not verified (25)
+
+These sites refuse scripts (403 or 503) or gave an unclear answer (202, 302). They may work in a browser. Check them by hand.
+
+- https://escholarship.org/uc/item/8mc6q011 (202)
+- https://iiasa.ac.at/news/may-2023/limiting-global-warming-to-15degc-would-save-billions-from-dangerously-hot-climate (403)
+- https://informahealthcare.com/doi/abs/10.1080/17477891.2020.1800440 (403)
+- https://iris.enea.it/retrieve/0ce67d90-d5ba-49a7-836f-b9a935f7cecc/The%20quest%20for%20sustainable%20forest%20bioenergy_%20win-win%20solutions%20for%20climate%20and%20biodiversity.pdf (403)
+- https://link.springer.com/article/10.1007/s00382-022-06468-x (503)
+- https://link.springer.com/article/10.1007/s10640-025-01016-7 (503)
+- https://newscenter.lbl.gov/2015/02/25/co2-greenhouse-effect-increase/ (403)
+- https://op.europa.eu/webpub/eca/special-reports/cap-and-climate-16-2021/en (403)
+- https://op.europa.eu/webpub/eca/special-reports/eu-energy-labels-1-2020/en/ (403)
+- https://research.vu.nl/en/publications/a-human-driven-decline-in-global-burned-area/ (403)
+- https://wedocs.unep.org/server/api/core/bitstreams/3b59cfb3-7b48-404e-9dbb-3774aaa4876d/content (403)
+- https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-5/ (403)
+- https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9/ (403)
+- https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/ (403)
+- https://www.ipcc.ch/report/ar6/wg1/chapter/technical-summary/ (403)
+- https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-7/ (403)
+- https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/ (403)
+- https://www.ipcc.ch/sr15/chapter/spm/ (403)
+- https://www.nature.com/articles/s41558-024-02196-8 (503)
+- https://www.nature.com/articles/s41586-026-11263-3 (503)
+- https://www.nature.com/articles/s43247-026-03189-5_reference.pdf (503)
+- https://www.preventionweb.net/news/facing-increasing-river-flood-risk-europe-adaptation-measures-can-save-lives-and-billions-euro (403)
+- https://www.proquest.com/docview/3090750064 (302)
+- https://www.research.unipd.it/retrieve/dcbb2c2e-5c89-48b9-9921-0cacb46b68a1/1-s2.0-S1051137725000166-main.pdf (403)
+- https://www.weforum.org/stories/2020/07/climate-change-equilibrium-climate-sensitivity-global-warming/ (403)
+
+## Proposed changes
+
+The "look for updates" command writes findings here that need your approval. None yet.

@@ -1,0 +1,545 @@
+{
+  "snapshot": "2026-12-24",
+  "source": "https://claude.ai/artifact/Bsz4i9jv5qpNaFu4AfEKiU",
+  "certaintyLevels": [
+    "Very high",
+    "High",
+    "Medium to high",
+    "Medium",
+    "Low",
+    "Likely",
+    "Unknown"
+  ],
+  "stops": [
+    {
+      "id": "2050",
+      "label": "2050",
+      "effects": [
+        "arctic-ice",
+        "extra-deaths",
+        "migration"
+      ]
+    },
+    {
+      "id": "2100",
+      "label": "2100",
+      "effects": [
+        "temperature-2100",
+        "downpours",
+        "drought",
+        "sea-2100",
+        "extreme-heat-2100",
+        "coral",
+        "harvests",
+        "species",
+        "frozen-soil",
+        "world-income"
+      ]
+    },
+    {
+      "id": "2150",
+      "label": "2150",
+      "effects": [
+        "sea-2150"
+      ]
+    },
+    {
+      "id": "2200",
+      "label": "2200",
+      "effects": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "2300",
+      "label": "2300",
+      "effects": [
+        "temperature-2300",
+        "sea-2300",
+        "sea-animals"
+      ]
+    },
+    {
+      "id": "2500",
+      "label": "2500",
+      "effects": [
+        "extreme-heat-2500"
+      ]
+    },
+    {
+      "id": "centuries",
+      "label": "Over centuries",
+      "effects": [
+        "glaciers"
+      ]
+    },
+    {
+      "id": "millennia",
+      "label": "200 to 2,000 years",
+      "effects": [
+        "sea-2000-years"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "arctic-ice",
+      "topic": "ice",
+      "stop": "2050",
+      "when": "By 2050",
+      "effect": "The Arctic sea is practically free of ice in at least one September",
+      "sources": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+      ],
+      "where": "Arctic",
+      "certainty": "Likely",
+      "certaintyNote": "UN climate panel, 2021",
+      "certaintySources": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+      ],
+      "scenario": "all",
+      "scenarioText": "Expected in all five scenarios of the UN climate panel",
+      "numbers": null
+    },
+    {
+      "id": "extra-deaths",
+      "topic": "people",
+      "stop": "2050",
+      "when": "By 2050",
+      "effect": "About 250,000 extra deaths a year from child hunger, malaria, diarrhoea and heat",
+      "sources": [
+        "https://www.who.int/publications/i/item/9789241507691"
+      ],
+      "where": "Africa (more than half) and Asia",
+      "certainty": "High",
+      "certaintyNote": "UN climate panel, 2022",
+      "certaintySources": [
+        "https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-7/"
+      ],
+      "scenario": "middle",
+      "scenarioText": "Middle emissions scenario",
+      "numbers": {
+        "value": 250000,
+        "unit": "deaths per year"
+      }
+    },
+    {
+      "id": "migration",
+      "topic": "people",
+      "stop": "2050",
+      "when": "By 2050",
+      "effect": "44 to 216 million people move within their own country",
+      "sources": [
+        "https://www.worldbank.org/en/news/press-release/2021/09/13/climate-change-could-force-216-million-people-to-migrate-within-their-own-countries-by-2050"
+      ],
+      "where": "Africa south of the Sahara, East Asia, South Asia",
+      "certainty": "Unknown",
+      "certaintyNote": "No rating for this number. That more people will be displaced has high confidence",
+      "certaintySources": [
+        "https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/"
+      ],
+      "scenario": "range",
+      "scenarioText": "Low end: climate-friendly scenario. High end: pessimistic scenario",
+      "numbers": {
+        "low": 44,
+        "high": 216,
+        "unit": "million people"
+      }
+    },
+    {
+      "id": "temperature-2100",
+      "topic": "temperature",
+      "stop": "2100",
+      "when": "By 2100",
+      "effect": "It is up to 2.8 °C warmer than before industry",
+      "sources": [
+        "https://www.pbl.nl/en/publications/unep-emissions-gap-report-2026"
+      ],
+      "where": "Land more than sea, the Arctic most of all",
+      "certainty": "Likely",
+      "certaintyNote": "UN environment agency, 2026: 66% chance that it stays below this",
+      "certaintySources": [
+        "https://wedocs.unep.org/server/api/core/bitstreams/3b59cfb3-7b48-404e-9dbb-3774aaa4876d/content"
+      ],
+      "scenario": "current-policies",
+      "scenarioText": "Today's policies continue",
+      "numbers": {
+        "value": 2.8,
+        "unit": "°C since before industry",
+        "meaning": "66% chance that warming stays below this"
+      }
+    },
+    {
+      "id": "downpours",
+      "topic": "weather",
+      "stop": "2100",
+      "when": "By 2100",
+      "effect": "Heavier downpours, about 7% per degree",
+      "sources": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+      ],
+      "where": "Most regions, including Europe and North America",
+      "certainty": "High",
+      "certaintyNote": "UN climate panel, 2021",
+      "certaintySources": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+      ],
+      "scenario": "per-degree",
+      "scenarioText": "Per degree of warming, so it applies to every scenario",
+      "numbers": {
+        "value": 7,
+        "unit": "% per °C"
+      }
+    },
+    {
+      "id": "drought",
+      "topic": "weather",
+      "stop": "2100",
+      "when": "By 2100",
+      "effect": "More drought",
+      "sources": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+      ],
+      "where": "Parts of Africa, South America and Europe",
+      "certainty": "Medium to high",
+      "certaintyNote": "UN climate panel, 2021, for 2 °C or more. It differs per region",
+      "certaintySources": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+      ],
+      "scenario": "warming-level",
+      "scenarioText": "2 °C of warming or more",
+      "numbers": null
+    },
+    {
+      "id": "sea-2100",
+      "topic": "sea",
+      "stop": "2100",
+      "when": "By 2100",
+      "effect": "The sea is 44 to 76 cm higher",
+      "sources": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+      ],
+      "where": "All coasts, with most people at risk in Asia",
+      "certainty": "Medium",
+      "certaintyNote": "UN climate panel, 2021",
+      "certaintySources": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+      ],
+      "scenario": "middle",
+      "scenarioText": "Middle emissions scenario",
+      "numbers": {
+        "low": 0.44,
+        "high": 0.76,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "extreme-heat-2100",
+      "topic": "people",
+      "stop": "2100",
+      "when": "By 2100",
+      "effect": "About 2 billion people live in extreme average heat",
+      "sources": [
+        "https://iiasa.ac.at/news/may-2023/limiting-global-warming-to-15degc-would-save-billions-from-dangerously-hot-climate"
+      ],
+      "where": "India and Nigeria, among others",
+      "certainty": "Unknown",
+      "certaintyNote": "No rating for this number. That more people will face heatwaves has very high confidence",
+      "certaintySources": [
+        "https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/"
+      ],
+      "scenario": "warming-level",
+      "scenarioText": "2.7 °C of warming",
+      "numbers": {
+        "value": 2,
+        "unit": "billion people"
+      }
+    },
+    {
+      "id": "coral",
+      "topic": "nature",
+      "stop": "2100",
+      "when": "By 2100",
+      "effect": "More than 99% of coral reefs are lost",
+      "sources": [
+        "https://www.nature.com/articles/s41586-026-11263-3"
+      ],
+      "where": "Tropical seas",
+      "certainty": "Very high",
+      "certaintyNote": "UN climate panel, 2018, for 2 °C of warming",
+      "certaintySources": [
+        "https://www.ipcc.ch/sr15/chapter/spm/"
+      ],
+      "scenario": "warming-level",
+      "scenarioText": "2 °C of warming",
+      "numbers": {
+        "value": 99,
+        "unit": "% lost",
+        "meaning": "more than"
+      }
+    },
+    {
+      "id": "harvests",
+      "topic": "food",
+      "stop": "2100",
+      "when": "By 2100",
+      "effect": "Harvests of six main crops are about 11% lower than without warming",
+      "sources": [
+        "https://carbonbrief.org/staple-crops-yields-face-substantial-losses-in-warming-world-even-with-adaptation"
+      ],
+      "where": "North America (about 21%), Africa (about 12%). Some northern areas gain",
+      "certainty": "Unknown",
+      "certaintyNote": "No rating found for this number",
+      "certaintySources": [],
+      "scenario": "middle",
+      "scenarioText": "Moderate emissions scenario",
+      "numbers": {
+        "value": -11,
+        "unit": "% compared with no warming"
+      }
+    },
+    {
+      "id": "species",
+      "topic": "nature",
+      "stop": "2100",
+      "when": "By 2100",
+      "effect": "About 1 in 20 species is at risk of dying out",
+      "sources": [
+        "https://par.nsf.gov/servlets/purl/10570308"
+      ],
+      "where": "Australia, New Zealand, South America, mountains and islands",
+      "certainty": "Unknown",
+      "certaintyNote": "No rating found for this number",
+      "certaintySources": [],
+      "scenario": "warming-level",
+      "scenarioText": "2.7 °C of warming",
+      "numbers": {
+        "value": 5,
+        "unit": "% of species at risk"
+      }
+    },
+    {
+      "id": "frozen-soil",
+      "topic": "ice",
+      "stop": "2100",
+      "when": "By 2100",
+      "effect": "24 to 69% of the upper frozen soil thaws and releases extra CO2 and methane",
+      "sources": [
+        "https://www.nature.com/articles/s43247-026-03189-5_reference.pdf"
+      ],
+      "where": "Siberia, Alaska, northern Canada",
+      "certainty": "Unknown",
+      "certaintyNote": "No rating found for this number. That thawing soil releases carbon has high confidence. How much and when has low confidence",
+      "certaintySources": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-5/"
+      ],
+      "scenario": null,
+      "scenarioText": null,
+      "numbers": {
+        "low": 24,
+        "high": 69,
+        "unit": "% of upper frozen soil"
+      }
+    },
+    {
+      "id": "world-income",
+      "topic": "money",
+      "stop": "2100",
+      "when": "By 2100",
+      "effect": "World income is perhaps 7 to 13% lower than without warming",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s10640-025-01016-7"
+      ],
+      "where": "Poor, hot countries",
+      "certainty": "Unknown",
+      "certaintyNote": "The UN climate panel says that studies differ too much to give a reliable range",
+      "certaintySources": [
+        "https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/"
+      ],
+      "scenario": "warming-level",
+      "scenarioText": "3 °C of warming",
+      "numbers": {
+        "low": -13,
+        "high": -7,
+        "unit": "% compared with no warming"
+      }
+    },
+    {
+      "id": "sea-2150",
+      "topic": "sea",
+      "stop": "2150",
+      "when": "By 2150",
+      "effect": "The sea is 66 to 133 cm higher",
+      "sources": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+      ],
+      "where": "All coasts",
+      "certainty": "Medium",
+      "certaintyNote": "UN climate panel, 2021",
+      "certaintySources": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+      ],
+      "scenario": "middle",
+      "scenarioText": "Middle emissions scenario",
+      "numbers": {
+        "low": 0.66,
+        "high": 1.33,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "amazon",
+      "topic": "nature",
+      "stop": "2200",
+      "when": "By 2200",
+      "effect": "Amazon forest cover shrinks from 71% to 42%",
+      "sources": [
+        "https://eprints.whiterose.ac.uk/id/eprint/180406/1/Lyon%20et%20al%202021.pdf"
+      ],
+      "where": "Amazon",
+      "certainty": "Unknown",
+      "certaintyNote": "No rating found. It comes from one model",
+      "certaintySources": [],
+      "scenario": "higher",
+      "scenarioText": "Higher emissions than today's policies lead to",
+      "numbers": {
+        "from": 71,
+        "to": 42,
+        "unit": "% forest cover"
+      }
+    },
+    {
+      "id": "glaciers",
+      "topic": "ice",
+      "stop": "centuries",
+      "when": "Over centuries",
+      "effect": "Only 24% of the ice in mountain glaciers is left",
+      "sources": [
+        "https://www.vub.be/en/news/substantial-global-glacier-loss-unavoidable-but-strong-clim"
+      ],
+      "where": "Mountains worldwide, including the Alps",
+      "certainty": "Likely",
+      "certaintyNote": "The study itself: likely between 18 and 46%",
+      "certaintySources": [
+        "https://research-information.bris.ac.uk/ws/files/461594656/ZekollariSchuster-et-al_Accepted_Manuscript.pdf"
+      ],
+      "scenario": "warming-level",
+      "scenarioText": "2.7 °C of warming, held for centuries",
+      "numbers": {
+        "value": 24,
+        "low": 18,
+        "high": 46,
+        "unit": "% of ice left"
+      }
+    },
+    {
+      "id": "temperature-2300",
+      "topic": "temperature",
+      "stop": "2300",
+      "when": "By 2300",
+      "effect": "It is 2.3 to 4.6 °C warmer if emissions fall after 2050, and more if they don’t",
+      "sources": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/technical-summary/"
+      ],
+      "where": "Worldwide",
+      "certainty": "Medium",
+      "certaintyNote": "UN climate panel, 2021",
+      "certaintySources": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/technical-summary/"
+      ],
+      "scenario": "middle",
+      "scenarioText": "Emissions fall after 2050",
+      "numbers": {
+        "low": 2.3,
+        "high": 4.6,
+        "unit": "°C since before industry"
+      }
+    },
+    {
+      "id": "sea-2300",
+      "topic": "sea",
+      "stop": "2300",
+      "when": "By 2300",
+      "effect": "The sea is 0.3 to 3.1 metres higher with low emissions, and 1.7 to 6.8 with very high emissions",
+      "sources": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9/"
+      ],
+      "where": "Low coasts, such as the Netherlands, Bangladesh and Vietnam",
+      "certainty": "Low",
+      "certaintyNote": "UN climate panel, 2021. That the sea keeps rising for centuries has high confidence",
+      "certaintySources": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9/",
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+      ],
+      "scenario": "range",
+      "scenarioText": "Low emissions and very high emissions, given separately",
+      "numbers": {
+        "lowEmissions": {
+          "low": 0.3,
+          "high": 3.1
+        },
+        "veryHighEmissions": {
+          "low": 1.7,
+          "high": 6.8
+        },
+        "unit": "m"
+      }
+    },
+    {
+      "id": "sea-animals",
+      "topic": "nature",
+      "stop": "2300",
+      "when": "By 2300",
+      "effect": "Many sea animals disappear from warm water with little oxygen, if emissions keep rising",
+      "sources": [
+        "https://washington.edu/news/?p=78268"
+      ],
+      "where": "Tropical seas lose most animals, polar species are most likely to die out",
+      "certainty": "Unknown",
+      "certaintyNote": "No rating found",
+      "certaintySources": [],
+      "scenario": "higher",
+      "scenarioText": "Emissions keep rising",
+      "numbers": null
+    },
+    {
+      "id": "sea-2000-years",
+      "topic": "sea",
+      "stop": "millennia",
+      "when": "200 to 2,000 years",
+      "effect": "At 3 °C the sea ends about 6.4 metres higher, above land where 12% of people live now",
+      "sources": [
+        "https://iopscience.iop.org/article/10.1088/1748-9326/ac2e6b"
+      ],
+      "where": "Asia, above all Bangladesh and Vietnam",
+      "certainty": "Unknown",
+      "certaintyNote": "No rating found for this number. The UN climate panel’s own figures for 2,000 years, at 1.5, 2 and 5 °C, have low confidence",
+      "certaintySources": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+      ],
+      "scenario": "warming-level",
+      "scenarioText": "3 °C of warming",
+      "numbers": {
+        "value": 6.4,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "extreme-heat-2500",
+      "topic": "people",
+      "stop": "2500",
+      "when": "By 2500",
+      "effect": "Very strong heat stress for more than half the year",
+      "sources": [
+        "https://eprints.whiterose.ac.uk/id/eprint/180406/1/Lyon%20et%20al%202021.pdf"
+      ],
+      "where": "Much of Africa, the Amazon, Southeast Asia, northern Australia",
+      "certainty": "Unknown",
+      "certaintyNote": "No rating found",
+      "certaintySources": [],
+      "scenario": "higher",
+      "scenarioText": "Higher emissions than today's policies lead to",
+      "numbers": null
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+---
+// Draws the sea level of one effect next to a person and a house.
+// All drawings use the same scale, so the stops can be compared by eye.
+import { UI } from '../lib/i18n.js';
+
+const { numbers, lang } = Astro.props;
+const t = UI[lang].sea;
+
+const EMISSION_KEYS = ['lowEmissions', 'veryHighEmissions'];
+const panels = EMISSION_KEYS.some((k) => numbers[k])
+  ? EMISSION_KEYS.map((key) => ({ label: t[key], ...numbers[key] }))
+  : [numbers];
+
+const PX = 24; // pixels per metre
+const BASE = 190; // y of today's sea level
+const WATER = 210; // right edge of the water
+const PERSON = 1.7;
+const HOUSE = 6;
+const y = (m) => BASE - m * PX;
+const num = (n) => n.toLocaleString(lang);
+
+const describe = (p) => {
+  const top = p.high ?? p.value;
+  const fmt = (m) => (top < 2 ? `${Math.round(m * 100)} cm` : `${num(m)} m`);
+  return p.value != null && p.low == null
+    ? { single: fmt(p.value), text: t.single(fmt(p.value)) }
+    : { low: fmt(p.low), high: fmt(p.high), text: t.range(fmt(p.low), fmt(p.high)) };
+};
+---
+
+<figure class="sea">
+  {
+    panels.map((p) => {
+      const d = describe(p);
+      const top = p.high ?? p.value;
+      return (
+        <div>
+          {p.label && <p class="sea-label">{p.label}</p>}
+          <svg
+            viewBox="0 0 320 210"
+            role="img"
+            aria-label={t.label(d.text, num(PERSON), num(HOUSE))}
+          >
+            <g class="sea-things">
+              <circle cx="30" cy={y(PERSON) + 5} r="5" />
+              <path d={`M30 ${y(PERSON) + 10} V${BASE - 16} M30 ${BASE - 16} L24 ${BASE} M30 ${BASE - 16} L36 ${BASE} M22 ${y(PERSON) + 20} H38`} />
+              <path d={`M60 ${BASE} V${y(4)} L132 ${y(HOUSE)} L204 ${y(4)} V${BASE}`} />
+              <rect x="120" y={BASE - 44} width="24" height="44" />
+              <rect x="76" y={y(3.2)} width="24" height="24" />
+              <rect x="164" y={y(3.2)} width="24" height="24" />
+            </g>
+            <rect class="sea-range" x="0" y={y(top)} width={WATER} height={top * PX} />
+            {p.low != null && <rect class="sea-sure" x="0" y={y(p.low)} width={WATER} height={p.low * PX} />}
+            <line class="sea-today" x1="0" y1={BASE} x2={WATER} y2={BASE} />
+            <text x="0" y={BASE + 15}>{t.today}</text>
+            <line class="sea-mark" x1="0" y1={y(top)} x2="320" y2={y(top)} />
+            {d.single ? (
+              <text x="216" y={y(top) - 4}>{d.single}</text>
+            ) : (
+              <>
+                <text x="216" y={y(p.high) - 4}>{t.high} {d.high}</text>
+                <line class="sea-mark" x1="0" y1={y(p.low)} x2="320" y2={y(p.low)} />
+                <text x="216" y={y(p.low) + 13}>{t.low} {d.low}</text>
+              </>
+            )}
+          </svg>
+        </div>
+      );
+    })
+  }
+  <figcaption>{t.caption(num(PERSON), num(HOUSE))}</figcaption>
+</figure>

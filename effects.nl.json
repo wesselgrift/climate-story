@@ -1,0 +1,174 @@
+{
+  "note": "Dutch text for effects.json. Numbers and links stay in effects.json. If a number changes there, change the Dutch sentence here too.",
+  "stops": {
+    "centuries": "Over eeuwen",
+    "millennia": "200 tot 2.000 jaar"
+  },
+  "certainty": {
+    "Very high": "Zeer hoog",
+    "High": "Hoog",
+    "Medium to high": "Gemiddeld tot hoog",
+    "Medium": "Gemiddeld",
+    "Low": "Laag",
+    "Likely": "Waarschijnlijk",
+    "Unknown": "Onbekend"
+  },
+  "topics": {
+    "ice": "IJs",
+    "people": "Mensen",
+    "temperature": "Temperatuur",
+    "weather": "Weer",
+    "sea": "Zee",
+    "nature": "Natuur",
+    "food": "Voedsel",
+    "money": "Geld"
+  },
+  "effects": {
+    "arctic-ice": {
+      "when": "Tegen 2050",
+      "effect": "De Noordelijke IJszee is in minstens één september praktisch ijsvrij",
+      "where": "Noordpoolgebied",
+      "certaintyNote": "VN-klimaatpanel, 2021",
+      "scenarioText": "Verwacht in alle vijf scenario's van het VN-klimaatpanel"
+    },
+    "extra-deaths": {
+      "when": "Tegen 2050",
+      "effect": "Ongeveer 250.000 extra doden per jaar door honger bij kinderen, malaria, diarree en hitte",
+      "where": "Afrika (meer dan de helft) en Azië",
+      "certaintyNote": "VN-klimaatpanel, 2022",
+      "scenarioText": "Scenario met gemiddelde uitstoot"
+    },
+    "migration": {
+      "when": "Tegen 2050",
+      "effect": "44 tot 216 miljoen mensen verhuizen binnen hun eigen land",
+      "where": "Afrika ten zuiden van de Sahara, Oost-Azië, Zuid-Azië",
+      "certaintyNote": "Geen beoordeling voor dit getal. Dat meer mensen ontheemd raken heeft hoog vertrouwen",
+      "scenarioText": "Ondergrens: klimaatvriendelijk scenario. Bovengrens: pessimistisch scenario"
+    },
+    "temperature-2100": {
+      "when": "Tegen 2100",
+      "effect": "Het is tot 2,8 °C warmer dan voor de industrie",
+      "where": "Land meer dan zee, het Noordpoolgebied het meest",
+      "certaintyNote": "VN-milieuorganisatie, 2026: 66% kans dat het hieronder blijft",
+      "scenarioText": "Het huidige beleid gaat door"
+    },
+    "downpours": {
+      "when": "Tegen 2100",
+      "effect": "Zwaardere stortbuien, ongeveer 7% per graad",
+      "where": "De meeste gebieden, ook Europa en Noord-Amerika",
+      "certaintyNote": "VN-klimaatpanel, 2021",
+      "scenarioText": "Per graad opwarming, dus het geldt voor elk scenario"
+    },
+    "drought": {
+      "when": "Tegen 2100",
+      "effect": "Meer droogte",
+      "where": "Delen van Afrika, Zuid-Amerika en Europa",
+      "certaintyNote": "VN-klimaatpanel, 2021, voor 2 °C of meer. Het verschilt per gebied",
+      "scenarioText": "2 °C opwarming of meer"
+    },
+    "sea-2100": {
+      "when": "Tegen 2100",
+      "effect": "De zee staat 44 tot 76 cm hoger",
+      "where": "Alle kusten, met de meeste mensen in gevaar in Azië",
+      "certaintyNote": "VN-klimaatpanel, 2021",
+      "scenarioText": "Scenario met gemiddelde uitstoot"
+    },
+    "extreme-heat-2100": {
+      "when": "Tegen 2100",
+      "effect": "Ongeveer 2 miljard mensen leven in extreme gemiddelde hitte",
+      "where": "Onder meer India en Nigeria",
+      "certaintyNote": "Geen beoordeling voor dit getal. Dat meer mensen met hittegolven te maken krijgen heeft zeer hoog vertrouwen",
+      "scenarioText": "2,7 °C opwarming"
+    },
+    "coral": {
+      "when": "Tegen 2100",
+      "effect": "Meer dan 99% van de koraalriffen gaat verloren",
+      "where": "Tropische zeeën",
+      "certaintyNote": "VN-klimaatpanel, 2018, voor 2 °C opwarming",
+      "scenarioText": "2 °C opwarming"
+    },
+    "harvests": {
+      "when": "Tegen 2100",
+      "effect": "De oogsten van zes hoofdgewassen zijn ongeveer 11% lager dan zonder opwarming",
+      "where": "Noord-Amerika (ongeveer 21%), Afrika (ongeveer 12%). Sommige noordelijke gebieden gaan erop vooruit",
+      "certaintyNote": "Geen beoordeling gevonden voor dit getal",
+      "scenarioText": "Scenario met gematigde uitstoot"
+    },
+    "species": {
+      "when": "Tegen 2100",
+      "effect": "Ongeveer 1 op de 20 soorten dreigt uit te sterven",
+      "where": "Australië, Nieuw-Zeeland, Zuid-Amerika, bergen en eilanden",
+      "certaintyNote": "Geen beoordeling gevonden voor dit getal",
+      "scenarioText": "2,7 °C opwarming"
+    },
+    "frozen-soil": {
+      "when": "Tegen 2100",
+      "effect": "24 tot 69% van de bovenste bevroren bodem ontdooit en geeft extra CO2 en methaan af",
+      "where": "Siberië, Alaska, Noord-Canada",
+      "certaintyNote": "Geen beoordeling gevonden voor dit getal. Dat ontdooiende bodem koolstof afgeeft heeft hoog vertrouwen. Hoeveel en wanneer heeft laag vertrouwen"
+    },
+    "world-income": {
+      "when": "Tegen 2100",
+      "effect": "Het wereldinkomen is misschien 7 tot 13% lager dan zonder opwarming",
+      "where": "Arme, warme landen",
+      "certaintyNote": "Het VN-klimaatpanel zegt dat onderzoeken te veel verschillen om een betrouwbare marge te geven",
+      "scenarioText": "3 °C opwarming"
+    },
+    "sea-2150": {
+      "when": "Tegen 2150",
+      "effect": "De zee staat 66 tot 133 cm hoger",
+      "where": "Alle kusten",
+      "certaintyNote": "VN-klimaatpanel, 2021",
+      "scenarioText": "Scenario met gemiddelde uitstoot"
+    },
+    "amazon": {
+      "when": "Tegen 2200",
+      "effect": "De bosbedekking van de Amazone krimpt van 71% naar 42%",
+      "where": "Amazone",
+      "certaintyNote": "Geen beoordeling gevonden. Het komt uit één model",
+      "scenarioText": "Hogere uitstoot dan het huidige beleid oplevert"
+    },
+    "glaciers": {
+      "when": "Over eeuwen",
+      "effect": "Er is nog maar 24% van het ijs in berggletsjers over",
+      "where": "Bergen wereldwijd, ook de Alpen",
+      "certaintyNote": "Het onderzoek zelf: waarschijnlijk tussen 18 en 46%",
+      "scenarioText": "2,7 °C opwarming, eeuwenlang vastgehouden"
+    },
+    "temperature-2300": {
+      "when": "Tegen 2300",
+      "effect": "Het is 2,3 tot 4,6 °C warmer als de uitstoot na 2050 daalt, en meer als dat niet gebeurt",
+      "where": "Wereldwijd",
+      "certaintyNote": "VN-klimaatpanel, 2021",
+      "scenarioText": "De uitstoot daalt na 2050"
+    },
+    "sea-2300": {
+      "when": "Tegen 2300",
+      "effect": "De zee staat 0,3 tot 3,1 meter hoger bij lage uitstoot, en 1,7 tot 6,8 bij zeer hoge uitstoot",
+      "where": "Lage kusten, zoals Nederland, Bangladesh en Vietnam",
+      "certaintyNote": "VN-klimaatpanel, 2021. Dat de zee eeuwenlang blijft stijgen heeft hoog vertrouwen",
+      "scenarioText": "Lage uitstoot en zeer hoge uitstoot, apart gegeven"
+    },
+    "sea-animals": {
+      "when": "Tegen 2300",
+      "effect": "Veel zeedieren verdwijnen uit warm water met weinig zuurstof, als de uitstoot blijft stijgen",
+      "where": "Tropische zeeën verliezen de meeste dieren, poolsoorten lopen het grootste risico om uit te sterven",
+      "certaintyNote": "Geen beoordeling gevonden",
+      "scenarioText": "De uitstoot blijft stijgen"
+    },
+    "sea-2000-years": {
+      "when": "200 tot 2.000 jaar",
+      "effect": "Bij 3 °C komt de zee uiteindelijk ongeveer 6,4 meter hoger, boven land waar nu 12% van de mensen woont",
+      "where": "Azië, vooral Bangladesh en Vietnam",
+      "certaintyNote": "Geen beoordeling gevonden voor dit getal. De eigen cijfers van het VN-klimaatpanel voor 2.000 jaar, bij 1,5, 2 en 5 °C, hebben laag vertrouwen",
+      "scenarioText": "3 °C opwarming"
+    },
+    "extreme-heat-2500": {
+      "when": "Tegen 2500",
+      "effect": "Zeer sterke hittestress gedurende meer dan de helft van het jaar",
+      "where": "Een groot deel van Afrika, de Amazone, Zuidoost-Azië, Noord-Australië",
+      "certaintyNote": "Geen beoordeling gevonden",
+      "scenarioText": "Hogere uitstoot dan het huidige beleid oplevert"
+    }
+  }
+}

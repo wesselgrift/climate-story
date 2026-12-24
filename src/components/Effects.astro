@@ -1,0 +1,199 @@
+---
+import data from '../../effects.json';
+import nl from '../../effects.nl.json';
+import SeaDrawing from './SeaDrawing.astro';
+import { UI } from '../lib/i18n.js';
+
+const { lang } = Astro.props;
+const t = UI[lang];
+// English text lives in effects.json. Other languages overlay their own text.
+const tr = { nl }[lang];
+
+const cap = (s) => s[0].toUpperCase() + s.slice(1);
+const localize = (e) => ({
+  ...e,
+  ...tr?.effects[e.id],
+  certaintyLabel: tr?.certainty[e.certainty] ?? e.certainty,
+  topicLabel: tr?.topics[e.topic] ?? cap(e.topic),
+});
+const byId = Object.fromEntries(data.effects.map((e) => [e.id, localize(e)]));
+const stops = data.stops.map((s) => ({
+  label: tr?.stops[s.id] ?? s.label,
+  effects: s.effects.map((id) => byId[id]),
+  // A stop whose label is not a year is a period.
+  period: !/^\d{4}$/.test(s.label),
+}));
+const periods = stops.filter((s) => s.period).length;
+const topics = [...new Map(Object.values(byId).map((e) => [e.topic, e.topicLabel]))];
+
+const host = (url) => new URL(url).hostname.replace(/^www\./, '');
+const count = (n) => (n === 1 ? t.client.one : t.client.many.replace('{n}', n));
+---
+
+<div
+  class="effects"
+  id="effects-tool"
+  style={`--stops:${stops.length};--periods:${periods}`}
+  data-t={JSON.stringify(t.client)}
+>
+  <!-- Without JavaScript the reader gets this table. -->
+  <div class="table-scroll effects-table">
+    <table>
+      <thead>
+        <tr>
+          <th>{t.when}</th><th>{t.effect}</th><th>{t.where}</th><th>{t.certainty}</th><th>{t.scenario}</th><th
+            >{t.sources}</th
+          >
+        </tr>
+      </thead>
+      <tbody>
+        {
+          stops.flatMap((s) => s.effects).map((e) => (
+            <tr>
+              <td>{e.when}</td>
+              <td>{e.effect}</td>
+              <td>{e.where}</td>
+              <td>
+                <strong>{e.certaintyLabel}</strong>. {e.certaintyNote}
+                {e.certainty === 'Unknown' && <> ({t.unknownNote})</>}
+                {e.certaintySources.map((u) => <> <a href={u}>{host(u)}</a></>)}
+              </td>
+              <td>
+                {e.scenarioText ?? t.noScenario}
+                {e.scenario === 'higher' && <> ({t.higherNote})</>}
+              </td>
+              <td>{e.sources.map((u) => <><a href={u}>{host(u)}</a> </>)}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <div class="slider-ui">
+    <p class="note">{t.sliderNote(periods)}</p>
+
+    <fieldset class="topics">
+      <legend>{t.topic}</legend>
+      <button type="button" data-topic="" aria-pressed="true">{t.all}</button>
+      {topics.map(([id, label]) => <button type="button" data-topic={id} aria-pressed="false">{label}</button>)}
+    </fieldset>
+
+    <div class="sticky">
+      <div class="track">
+        <div class="zone" aria-hidden="true"><span>{t.years}</span></div>
+        <div class="zone zone-periods" aria-hidden="true"><span>{t.periods}</span></div>
+        <input type="range" min="0" max={stops.length - 1} step="1" value="0" aria-label={t.rangeLabel} />
+        <ol class="ticks" aria-hidden="true">
+          {
+            stops.map((s, i) => (
+              <li class:list={{ period: s.period }}>
+                <button type="button" tabindex="-1" data-i={i}>{s.label}</button>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+      <p class="status" role="status"></p>
+    </div>
+
+    {
+      stops.map((s, i) => (
+        <section class="stop" data-label={s.label} data-period={s.period ? '' : undefined} hidden={i !== 0}>
+          <h3 class="sr-only">{s.label}{s.period && ` ${t.periodLong}`}</h3>
+          {s.effects.map((e) => (
+            <article class="card" data-topic={e.topic}>
+              <p class="topic">{e.topicLabel}</p>
+              <h4>{e.effect}</h4>
+              {e.topic === 'sea' && e.numbers && <SeaDrawing numbers={e.numbers} lang={lang} />}
+              <dl>
+                <dt>{t.when}</dt>
+                <dd>{e.when}</dd>
+                <dt>{t.where}</dt>
+                <dd>{e.where}</dd>
+                <dt>{t.certainty}</dt>
+                <dd>
+                  <strong>{e.certaintyLabel}</strong>. {e.certaintyNote}
+                  {e.certainty === 'Unknown' && <span class="explain">{t.unknownNote}</span>}
+                  {e.certaintySources.length > 0 && (
+                    <span class="links">
+                      {t.rating} {e.certaintySources.map((u) => <a href={u}>{host(u)}</a>)}
+                    </span>
+                  )}
+                </dd>
+                <dt>{t.scenario}</dt>
+                <dd>
+                  {e.scenarioText ?? t.noScenario}
+                  {e.scenario === 'higher' && <span class="explain higher">{t.higherNote}</span>}
+                </dd>
+                <dt>{t.sources}</dt>
+                <dd class="links">{e.sources.map((u) => <a href={u}>{host(u)}</a>)}</dd>
+              </dl>
+            </article>
+          ))}
+          {i > 1 && <p class="note thin">{t.thinNote(count(s.effects.length))}</p>}
+        </section>
+      ))
+    }
+  </div>
+</div>
+
+<script>
+  const root = document.getElementById('effects-tool');
+  const range = root.querySelector('input[type=range]');
+  const stops = [...root.querySelectorAll('.stop')];
+  const ticks = [...root.querySelectorAll('.ticks button')];
+  const topicButtons = [...root.querySelectorAll('.topics button')];
+  const status = root.querySelector('.status');
+  const bar = root.querySelector('.sticky');
+  const t = JSON.parse(root.dataset.t);
+  const fill = (text, values) => text.replace(/\{(\w+)\}/g, (_, key) => values[key]);
+  const count = (n) => (n === 1 ? t.one : fill(t.many, { n }));
+  let topic = '';
+
+  function render() {
+    const current = Number(range.value);
+    const stop = stops[current];
+    const label = stop.dataset.label;
+    const name = 'period' in stop.dataset ? fill(t.period, { label }) : label;
+    const cards = [...stop.querySelectorAll('.card')];
+
+    stops.forEach((s, i) => (s.hidden = i !== current));
+    ticks.forEach((t, i) => t.classList.toggle('current', i === current));
+    cards.forEach((c) => (c.hidden = topic !== '' && c.dataset.topic !== topic));
+    const shown = cards.filter((c) => !c.hidden).length;
+
+    range.setAttribute('aria-valuetext', `${label}, ${count(cards.length)}`);
+    if (topic === '') {
+      status.textContent = fill(t.all, { name, count: count(cards.length) });
+    } else if (shown > 0) {
+      status.textContent = fill(t.some, { name, shown, count: count(cards.length) });
+    } else {
+      const where = stops
+        .filter((s) => s.querySelector(`.card[data-topic="${topic}"]`))
+        .map((s) => s.dataset.label);
+      status.textContent = fill(t.none, { name, where: where.join(', ') });
+    }
+
+    // Keep the start of the list in view, directly under the sticky slider.
+    // The bar sticks at the top, so the list must start one bar height down.
+    const gap = stop.getBoundingClientRect().top - bar.offsetHeight;
+    if (gap < 0) window.scrollBy({ top: gap - 12, behavior: 'instant' });
+  }
+
+  range.addEventListener('input', render);
+  ticks.forEach((t) =>
+    t.addEventListener('click', () => {
+      range.value = t.dataset.i;
+      render();
+    }),
+  );
+  topicButtons.forEach((b) =>
+    b.addEventListener('click', () => {
+      topic = b.dataset.topic;
+      topicButtons.forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+      render();
+    }),
+  );
+  render();
+</script>
