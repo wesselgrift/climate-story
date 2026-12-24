@@ -96,7 +96,17 @@ These sites refuse scripts (403 or 503) or gave an unclear answer (202, 302). Th
 - Seven drawn areas have no numbers in the dataset, such as Western Sahara and Puerto Rico. They show as "no data".
 - The borders come from Natural Earth. France includes French Guiana on the map, but the dataset counts French Guiana on its own.
 - The Dutch country names come from the standard Dutch name list in the software. No Dutch editor checked them.
-- Step 3 (measures per country) is not built.
+
+## Measures per country (built on 24 December 2026)
+
+- The page lists what exists. It does not judge whether a measure works. The essay judges 12 EU policies. No national policy has such a judgment.
+- I did not find the Net Zero Tracker's own licence on its site. The page uses the copy that Our World in Data publishes, and names both.
+- Some values in the datasets look odd. Examples: Qatar has a net-zero target "in a policy document, for 2030", and Bhutan "reached" a target for 2050. The page shows what the dataset says. I did not check single countries.
+- Germany shows "carbon tax: no". The dataset counts the German CO2 price on fuel as emissions trading.
+- The policy list shows only for the 41 countries that the makers update every year, plus the EU. The Netherlands, France and most EU members are not among them. They show the EU list and a note.
+- The policy titles stay in English, also on the Dutch page.
+- Policy lists of the database hold some entries that are not about cutting emissions. I did not filter them.
+- Not checked: Climate Action Tracker, the OECD policy data and Climate Change Laws of the World. Their pages did not open by script.
 
 ## Effects per country (checked on 24 December 2026)
 

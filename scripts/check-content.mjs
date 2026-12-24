@@ -122,6 +122,14 @@ for (const h of hypotheses) {
   for (const source of h.sources) if (!source.url) errors.push(`Hypothesis ${h.number}: source "${source.title}" has no link`);
 }
 
+// ---- Measures: every policy list on the page has its file ----
+const measures = JSON.parse(read('measures.json'));
+const policyLists = JSON.parse(read('src/data/policies.json'));
+for (const [code, m] of Object.entries(measures.countries)) {
+  if (m.policies && policyLists[code]?.length !== m.policies.total) errors.push(`Measures: policy list of ${code} does not match its count`);
+}
+if (policyLists.EUE?.length !== measures.eu.total) errors.push('Measures: the EU policy list does not match its count');
+
 // ---- Effects per place: known effects, both languages, same numbers ----
 const effectPlaces = JSON.parse(read('effect-places.json'));
 for (const entry of effectPlaces.effects) {

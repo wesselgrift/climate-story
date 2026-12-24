@@ -19,6 +19,7 @@ This folder is the one source for the site. The Claude Doc named in `BRIEF.md` i
 | `research.nl.json` | Dutch text for the 28 hypotheses in the Excel file. |
 | `map.md`, `map.nl.md` | The text of the map page. |
 | `emissions.json` | CO2 emissions per region and country, from Our World in Data. Made by `npm run emissions`. Do not edit it by hand. |
+| `measures.json` | Net-zero target, carbon pricing and policy counts per country. Made by `npm run measures`, which also writes the policy lists to `src/data/policies.json`. Do not edit either by hand. |
 | `effect-places.json` | The places that the source of an effect names, in both languages. The map shows an effect for a country only when it is listed here. Add a place only after you read it in the source. |
 | `changelog.json` | The public changelog, in both languages. Newest entry first. |
 | `OPEN-POINTS.md` | Open points and proposed changes for the owner. |
@@ -30,6 +31,7 @@ The table in the essay section "Effects over time" must match `effects.json`. Th
 - `npm run dev`: preview at http://localhost:4321/climate-story/
 - `npm run export`: read the Excel file into `src/data/research.json` for the method page. `dev`, `build` and `check` run it first.
 - `npm run emissions`: download the newest CO2 emissions into `emissions.json`.
+- `npm run measures`: download the newest national measures into `measures.json`.
 - `npm run map`: download the country borders into `src/data/world-map.json`. Needed only when borders or country names change.
 - `npm run check`: compare both languages, then build. Run it before every commit.
 - `npm run links`: list source links that do not answer.

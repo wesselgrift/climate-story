@@ -39,6 +39,16 @@ This list is short on purpose. An effect shows for a country only when its sourc
 
 <!-- linked -->
 
+## Measures per country
+
+The country panel also shows what a country does. These are facts about what exists. They do not say whether a measure works.
+
+- **Net-zero target.** Whether the country has a target to bring its emissions to net zero, how firm it is and for which year. A target in law is firmer than a pledge. Countries count their targets in different ways.
+- **Carbon tax and emissions trading.** Whether a company pays for the CO2 it emits. The price is an average over all CO2 of the country. CO2 that is not covered counts as zero. The prices are in US dollars of 2021.
+- **Policies in force.** A list from the Climate Policy Database. Its makers keep the list up to date for {covered} countries and for the EU. For other countries the list has gaps, so this page does not show it.
+
+The policy titles are in English. The database has mistakes in its labels, so treat the list as a starting point.
+
 ## All countries
 
 <!-- table -->
@@ -48,5 +58,8 @@ This list is short on purpose. An effect shows for a country only when its sourc
 - The numbers come from [Our World in Data](https://github.com/owid/co2-data), which uses the [Global Carbon Budget](https://globalcarbonbudget.org/). The data is free to use under the [CC BY 4.0 licence](https://creativecommons.org/licenses/by/4.0/). The [codebook](https://github.com/owid/co2-data/blob/master/owid-co2-codebook.csv) explains each number.
 - The regions are those of Our World in Data.
 - The borders come from [Natural Earth](https://www.naturalearthdata.com/), which is in the public domain. They are simplified. They are not a statement about disputed areas.
+- The net-zero targets come from the [Net Zero Tracker](https://zerotracker.net/), through [Our World in Data](https://ourworldindata.org/grapher/net-zero-targets).
+- The carbon tax, emissions trading and their prices come from the World Carbon Pricing Database, through [Our World in Data](https://ourworldindata.org/carbon-pricing).
+- The policies come from the [Climate Policy Database](https://climatepolicydatabase.org/) of NewClimate Institute, under the CC BY 4.0 licence.
 - The regions for the effects use the lists of the United Nations and the World Bank, as Natural Earth gives them.
 - The data was downloaded on {fetched}.

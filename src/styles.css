@@ -961,3 +961,59 @@ html:not(.js) .country {
   font-family: var(--sans);
   font-size: 0.875rem;
 }
+
+.measures {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.measures h4 {
+  margin: 0 0 0.5rem;
+  font: 0.6875rem var(--sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.measures dl {
+  grid-template-columns: 9rem minmax(0, 1fr);
+  margin-top: 0;
+}
+
+.measures dd {
+  text-align: left;
+}
+
+.measures p {
+  margin: 0.6rem 0 0;
+}
+
+.policy-list {
+  margin-top: 0.4rem;
+}
+
+.policy-list summary {
+  cursor: pointer;
+  color: var(--accent);
+}
+
+.policy-list h5 {
+  margin: 0.75rem 0 0.25rem;
+  font: 700 0.875rem var(--sans);
+}
+
+.policy-list h5::first-letter {
+  text-transform: uppercase;
+}
+
+.policy-list ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 0.875rem;
+}
+
+.policy-list li {
+  margin: 0.2rem 0;
+  overflow-wrap: anywhere;
+}

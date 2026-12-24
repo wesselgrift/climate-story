@@ -4,9 +4,10 @@ import world from '../data/world-map.json';
 import effects from '../../effects.json';
 import effectsNl from '../../effects.nl.json';
 import places from '../../effect-places.json';
+import measures from '../../measures.json';
 import Layout from './Layout.astro';
 import { loadText } from '../lib/method.js';
-import { UI } from '../lib/i18n.js';
+import { PAGES, UI } from '../lib/i18n.js';
 
 const { lang } = Astro.props;
 const ui = UI[lang];
@@ -39,6 +40,7 @@ const { title, parts } = loadText(FILES[lang], {
   world: amount(emissions.world.co2),
   fetched: longDate(emissions.fetched),
   linked: places.effects.length,
+  covered: Object.values(measures.countries).filter((m) => m.policies).length,
   effects: effects.effects.length,
 });
 
@@ -75,6 +77,27 @@ const effectsFor = (iso3) =>
       })),
   );
 
+// ---- Measures: net-zero target, carbon pricing and policies in force ----
+const price = (value) => (value == null ? '' : ` ${t.price.replace('{n}', fixed(value, 2))}`);
+const measuresFor = (iso3) => {
+  const m = measures.countries[iso3];
+  if (!m) return null;
+  const [status, year] = m.netZero ?? [];
+  return {
+    netZero: !status ? t.noData : year && status !== 'No target' ? t.targetFor.replace('{status}', t.status[status]).replace('{year}', year) : t.status[status],
+    tax: m.tax ? t.instrument[m.tax] + price(m.taxPrice) : t.noData,
+    trading: m.trading ? t.instrument[m.trading] + price(m.tradingPrice) : t.noData,
+    policies: m.policies && {
+      total: t.policiesTotal.replace('{n}', m.policies.total),
+      sectors: Object.entries(m.policies.sectors)
+        .sort((a, b) => b[1] - a[1])
+        .map(([sector, count]) => `${t.sector[sector]} ${count}`)
+        .join(', '),
+    },
+    eu: measures.eu.members.includes(iso3),
+  };
+};
+
 const localName = (iso3, name) => (lang === 'nl' && world.nl[iso3]) || name;
 const drawn = new Set(world.countries.map((shape) => shape.iso3));
 
@@ -96,6 +119,7 @@ const countries = [...emissions.countries]
     person: group(c.perPerson, PERSON),
     drawn: drawn.has(c.iso3),
     effects: effectsFor(c.iso3),
+    measures: measuresFor(c.iso3),
   }));
 const byCode = Object.fromEntries(countries.map((c) => [c.iso3, c]));
 // Areas on the map that the dataset does not cover.
@@ -114,10 +138,14 @@ const client = {
   tooSmall: t.tooSmall,
   noDataNote: t.noDataNote,
   noData: t.noData,
+  thin: t.thin,
   worldAverage: t.worldAverage.replace('{n}', amount(emissions.world.perPerson)),
   certainty: ui.certainty,
   scenario: ui.scenario,
   sources: ui.sources,
+  sector: t.sector,
+  policiesUrl: `${import.meta.env.BASE_URL}policies/`,
+  loadError: t.loadError,
 };
 ---
 
@@ -255,6 +283,31 @@ const client = {
             <dt>{t.cumulative}</dt>
             <dd data-f="cumulative"></dd>
           </dl>
+          <div class="measures">
+            <h4>{t.measuresTitle}</h4>
+            <p class="none" hidden>{t.noMeasures}</p>
+            <dl>
+              <dt>{t.netZero}</dt>
+              <dd data-f="netZero"></dd>
+              <dt>{t.tax}</dt>
+              <dd data-f="tax"></dd>
+              <dt>{t.trading}</dt>
+              <dd data-f="trading"></dd>
+            </dl>
+            <p data-f="policies"></p>
+            <details class="policy-list" data-code="">
+              <summary>{t.showPolicies}</summary>
+              <div></div>
+            </details>
+            <p class="eu" hidden>
+              {t.euNote.replace('{n}', measures.eu.total)}{' '}
+              <a href={`${import.meta.env.BASE_URL}${PAGES.essay[lang]}`}>{t.euEssay}</a>
+            </p>
+            <details class="policy-list eu" data-code="EUE" hidden>
+              <summary>{t.showEuPolicies}</summary>
+              <div></div>
+            </details>
+          </div>
           <div class="linked">
             <h4>{t.linkedTitle}</h4>
             <p class="none" hidden>{t.linkedNone}</p>
@@ -448,9 +501,63 @@ const client = {
     field('note').hidden = !note;
     facts.querySelector('dl').hidden = Boolean(country.empty);
     showEffects(country);
+    showMeasures(country);
     for (const name of ['co2', 'share', 'rank', 'perPerson', 'cumulative']) field(name).textContent = country[name] ?? '';
     field('average').textContent = t.worldAverage;
   }
+  // Shows the measures of a country. The policy list loads when the reader opens it.
+  function showMeasures(country) {
+    const box = facts.querySelector('.measures');
+    const m = country.measures;
+    box.hidden = Boolean(country.empty);
+    box.querySelector('.none').hidden = Boolean(m);
+    box.querySelector('dl').hidden = !m;
+    for (const name of ['netZero', 'tax', 'trading']) field(name).textContent = m?.[name] ?? '';
+    field('policies').textContent = m?.policies ? `${m.policies.total} ${m.policies.sectors}.` : m ? t.thin : '';
+    const [own, eu] = box.querySelectorAll('.policy-list');
+    own.hidden = !m?.policies;
+    own.dataset.code = country.iso3;
+    for (const list of [own, eu]) {
+      list.open = false;
+      if (list === own) list.querySelector('div').replaceChildren();
+    }
+    eu.hidden = !m?.eu;
+    box.querySelector('p.eu').hidden = !m?.eu;
+  }
+
+  for (const list of facts.querySelectorAll('.policy-list')) {
+    list.addEventListener('toggle', async () => {
+      const target = list.querySelector('div');
+      if (!list.open || target.childElementCount) return;
+      const code = list.dataset.code;
+      try {
+        const policies = await (await fetch(`${t.policiesUrl}${code}.json`)).json();
+        if (list.dataset.code !== code) return;
+        const groups = new Map();
+        for (const policy of policies) groups.set(policy[2], [...(groups.get(policy[2]) ?? []), policy]);
+        target.replaceChildren(
+          ...[...groups].flatMap(([sector, items]) => {
+            const title = document.createElement('h5');
+            title.textContent = `${t.sector[sector]} (${items.length})`;
+            const ul = document.createElement('ul');
+            for (const [name, year, , url] of items) {
+              const li = document.createElement('li');
+              const label = url ? document.createElement('a') : document.createElement('span');
+              if (url) label.href = url;
+              label.textContent = name;
+              label.lang = 'en';
+              li.append(label, year ? ` (${year})` : '');
+              ul.append(li);
+            }
+            return [title, ul];
+          }),
+        );
+      } catch {
+        target.textContent = t.loadError;
+      }
+    });
+  }
+
   // Lists the effects whose source names this country or its region.
   function showEffects(country) {
     const box = facts.querySelector('.linked');

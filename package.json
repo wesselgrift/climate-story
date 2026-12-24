@@ -10,7 +10,8 @@
     "check": "npm run export && node scripts/check-content.mjs && astro build",
     "links": "bash scripts/check-links.sh",
     "emissions": "python3 scripts/update-emissions.py",
-    "map": "node scripts/update-map.mjs"
+    "map": "node scripts/update-map.mjs",
+    "measures": "python3 scripts/update-measures.py"
   },
   "dependencies": {
     "astro": "^7.5.3",
