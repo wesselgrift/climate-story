@@ -88,6 +88,16 @@ These sites refuse scripts (403 or 503) or gave an unclear answer (202, 302). Th
 - The Excel note "about 50,000 climate papers appeared in 2020 alone" is not on the page, because it has no source link.
 - All 28 chain scores equal the own score of the hypothesis. No hypothesis is pulled down by an earlier step at this moment.
 
+## Map page
+
+- The map uses another source than the essay. The map counts CO2 only, from Our World in Data and the Global Carbon Budget. The essay gives the EU share of all greenhouse gases, from EDGAR. The page says so.
+- The colour groups are my choice: 10, 100, 500 and 2,000 million tonnes, and 1, 3, 6 and 12 tonnes per person. Other limits give another picture.
+- The map draws 176 areas. 51 small countries have numbers but no shape. The country list and the table hold all 220.
+- Seven drawn areas have no numbers in the dataset, such as Western Sahara and Puerto Rico. They show as "no data".
+- The borders come from Natural Earth. France includes French Guiana on the map, but the dataset counts French Guiana on its own.
+- The Dutch country names come from the standard Dutch name list in the software. No Dutch editor checked them.
+- Step 2 (effects per country) and step 3 (measures per country) are not built.
+
 ## Proposed changes
 
 The "look for updates" command writes findings here that need your approval. None yet.

@@ -58,9 +58,10 @@ Write held findings in `OPEN-POINTS.md` under "Proposed changes", with the date,
 2. Update the same places in `essay.nl.md` and `effects.nl.json`. Use Dutch number format, such as 2,8 and 250.000.
 3. Update `Climate hypotheses.xlsx`: add or correct the row in "Evidence" or "EU policies". Keep the formulas. Use `openpyxl` in `.venv` (create it if it is missing). Never load the file with `data_only=True` and save it.
 4. If you changed a hypothesis text in the Excel file, or added one, update `research.nl.json` too. The method page reads both.
-5. If any content changed, set the snapshot date at the top of `essay.md` and `essay.nl.md`, and `snapshot` in `effects.json`, to today.
-6. Add one entry at the top of `changelog.json` for today. Write one line for each change, in `en` and in `nl`, in the same order. Each line says what changed, from which value to which value, and links the source: `"Warming by 2100 under today's policies: 2.8 °C became 2.7 °C ([UN emissions report 2027](https://…))."`
-7. If nothing changed, change no file and add no changelog entry.
+5. Run `npm run emissions`. If `git diff emissions.json` shows a new year or changed numbers, the map page has new facts. Read the dataset's change notes at https://github.com/owid/co2-data before you publish, and name the new year in the changelog.
+6. If any content changed, set the snapshot date at the top of `essay.md` and `essay.nl.md`, and `snapshot` in `effects.json`, to today.
+7. Add one entry at the top of `changelog.json` for today. Write one line for each change, in `en` and in `nl`, in the same order. Each line says what changed, from which value to which value, and links the source: `"Warming by 2100 under today's policies: 2.8 °C became 2.7 °C ([UN emissions report 2027](https://…))."`
+8. If nothing changed, change no file and add no changelog entry.
 
 ## 5. Check
 

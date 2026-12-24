@@ -68,21 +68,37 @@ for (const entry of JSON.parse(read('changelog.json'))) {
   if (!entry.en?.length || entry.en.length !== entry.nl?.length) errors.push(`Changelog ${entry.date}: en and nl differ`);
 }
 
-// ---- Method page: same links, placeholders and numbers in both languages ----
-const methodEn = read('method.md');
-const methodNl = read('method.nl.md');
+// ---- Method and map pages: same links, placeholders and numbers in both languages ----
 const placeholders = (text) => (text.match(/\{\w+\}/g) ?? []).sort().join(' ');
-if (links(methodEn).join('\n') !== links(methodNl).join('\n')) errors.push('Method page: links differ between en and nl');
-if (placeholders(methodEn) !== placeholders(methodNl)) errors.push('Method page: placeholders differ between en and nl');
-const methodEnParas = paragraphs(methodEn);
-const methodNlParas = paragraphs(methodNl);
-if (methodEnParas.length !== methodNlParas.length) {
-  errors.push(`Method page: paragraph count differs: en ${methodEnParas.length}, nl ${methodNlParas.length}`);
-} else {
-  methodEnParas.forEach((p, i) => {
-    if (numbers(p) !== numbers(methodNlParas[i])) errors.push(`Method page: numbers differ in paragraph ${i + 1}`);
-  });
+for (const [label, enFile, nlFile] of [
+  ['Method page', 'method.md', 'method.nl.md'],
+  ['Map page', 'map.md', 'map.nl.md'],
+]) {
+  const en = read(enFile);
+  const nl = read(nlFile);
+  if (links(en).join('\n') !== links(nl).join('\n')) errors.push(`${label}: links differ between en and nl`);
+  if (placeholders(en) !== placeholders(nl)) errors.push(`${label}: placeholders differ between en and nl`);
+  const enParas = paragraphs(en);
+  const nlParas = paragraphs(nl);
+  if (enParas.length !== nlParas.length) {
+    errors.push(`${label}: paragraph count differs: en ${enParas.length}, nl ${nlParas.length}`);
+  } else {
+    enParas.forEach((p, i) => {
+      if (numbers(p) !== numbers(nlParas[i])) errors.push(`${label}: numbers differ in paragraph ${i + 1}`);
+    });
+  }
 }
+
+// ---- Emissions: the parts add up to the world, and every country has a region ----
+const emissions = JSON.parse(read('emissions.json'));
+const partsShare = [...emissions.regions, ...emissions.other].reduce((sum, r) => sum + r.share, 0);
+if (Math.abs(partsShare - 100) > 0.5) errors.push(`Emissions: regions add up to ${partsShare.toFixed(2)}% of the world, not 100%`);
+const regionNames = emissions.regions.map((r) => r.name);
+for (const c of emissions.countries) {
+  if (!regionNames.includes(c.region)) errors.push(`Emissions: ${c.name} has unknown region "${c.region}"`);
+  if (c.co2 == null) errors.push(`Emissions: ${c.name} has no CO2 value`);
+}
+if (new Set(emissions.countries.map((c) => c.iso3)).size !== emissions.countries.length) errors.push('Emissions: a country code appears twice');
 
 // ---- Hypotheses: every one translated, same numbers. Needs `npm run export` first. ----
 const research = JSON.parse(read('src/data/research.json'));

@@ -1,0 +1,2058 @@
+{
+ "source": {
+  "name": "Our World in Data, based on the Global Carbon Budget",
+  "url": "https://github.com/owid/co2-data",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "year": 2025,
+ "fetched": "2026-12-24",
+ "world": {
+  "co2": 38995.11,
+  "share": 100.0,
+  "perPerson": 4.74,
+  "cumulativeShare": 100.0
+ },
+ "regions": [
+  {
+   "name": "Africa",
+   "co2": 1558.32,
+   "share": 4.0,
+   "perPerson": 1.01,
+   "cumulativeShare": 2.96
+  },
+  {
+   "name": "Asia",
+   "co2": 23572.43,
+   "share": 60.45,
+   "perPerson": 4.88,
+   "cumulativeShare": 34.4
+  },
+  {
+   "name": "Europe",
+   "co2": 4844.1,
+   "share": 12.42,
+   "perPerson": 6.5,
+   "cumulativeShare": 29.5
+  },
+  {
+   "name": "North America",
+   "co2": 6240.7,
+   "share": 16.0,
+   "perPerson": 10.17,
+   "cumulativeShare": 26.83
+  },
+  {
+   "name": "South America",
+   "co2": 1111.35,
+   "share": 2.85,
+   "perPerson": 2.54,
+   "cumulativeShare": 2.6
+  },
+  {
+   "name": "Oceania",
+   "co2": 428.66,
+   "share": 1.1,
+   "perPerson": 9.25,
+   "cumulativeShare": 1.22
+  }
+ ],
+ "other": [
+  {
+   "name": "International aviation",
+   "co2": 580.94,
+   "share": 1.49,
+   "perPerson": null,
+   "cumulativeShare": 0.89
+  },
+  {
+   "name": "International shipping",
+   "co2": 658.6,
+   "share": 1.69,
+   "perPerson": null,
+   "cumulativeShare": 1.61
+  }
+ ],
+ "countries": [
+  {
+   "iso3": "AFG",
+   "name": "Afghanistan",
+   "region": "Asia",
+   "co2": 11.2,
+   "share": 0.03,
+   "perPerson": 0.26,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "ALB",
+   "name": "Albania",
+   "region": "Europe",
+   "co2": 4.64,
+   "share": 0.01,
+   "perPerson": 1.67,
+   "cumulativeShare": 0.02
+  },
+  {
+   "iso3": "DZA",
+   "name": "Algeria",
+   "region": "Africa",
+   "co2": 206.63,
+   "share": 0.53,
+   "perPerson": 4.36,
+   "cumulativeShare": 0.3
+  },
+  {
+   "iso3": "AND",
+   "name": "Andorra",
+   "region": "Europe",
+   "co2": 0.46,
+   "share": 0.0,
+   "perPerson": 5.51,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "AGO",
+   "name": "Angola",
+   "region": "Africa",
+   "co2": 23.56,
+   "share": 0.06,
+   "perPerson": 0.6,
+   "cumulativeShare": 0.04
+  },
+  {
+   "iso3": "AIA",
+   "name": "Anguilla",
+   "region": "North America",
+   "co2": 0.16,
+   "share": 0.0,
+   "perPerson": 10.69,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "ATG",
+   "name": "Antigua and Barbuda",
+   "region": "North America",
+   "co2": 0.67,
+   "share": 0.0,
+   "perPerson": 7.06,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "ARG",
+   "name": "Argentina",
+   "region": "South America",
+   "co2": 176.18,
+   "share": 0.45,
+   "perPerson": 3.84,
+   "cumulativeShare": 0.5
+  },
+  {
+   "iso3": "ARM",
+   "name": "Armenia",
+   "region": "Asia",
+   "co2": 6.38,
+   "share": 0.02,
+   "perPerson": 2.16,
+   "cumulativeShare": 0.02
+  },
+  {
+   "iso3": "ABW",
+   "name": "Aruba",
+   "region": "North America",
+   "co2": 0.92,
+   "share": 0.0,
+   "perPerson": 8.46,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "AUS",
+   "name": "Australia",
+   "region": "Oceania",
+   "co2": 378.77,
+   "share": 0.97,
+   "perPerson": 14.04,
+   "cumulativeShare": 1.08
+  },
+  {
+   "iso3": "AUT",
+   "name": "Austria",
+   "region": "Europe",
+   "co2": 55.16,
+   "share": 0.14,
+   "perPerson": 6.05,
+   "cumulativeShare": 0.31
+  },
+  {
+   "iso3": "AZE",
+   "name": "Azerbaijan",
+   "region": "Asia",
+   "co2": 38.39,
+   "share": 0.1,
+   "perPerson": 3.69,
+   "cumulativeShare": 0.14
+  },
+  {
+   "iso3": "BHS",
+   "name": "Bahamas",
+   "region": "North America",
+   "co2": 2.6,
+   "share": 0.01,
+   "perPerson": 6.44,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "BHR",
+   "name": "Bahrain",
+   "region": "Asia",
+   "co2": 36.98,
+   "share": 0.1,
+   "perPerson": 22.5,
+   "cumulativeShare": 0.06
+  },
+  {
+   "iso3": "BGD",
+   "name": "Bangladesh",
+   "region": "Asia",
+   "co2": 115.91,
+   "share": 0.3,
+   "perPerson": 0.66,
+   "cumulativeShare": 0.11
+  },
+  {
+   "iso3": "BRB",
+   "name": "Barbados",
+   "region": "North America",
+   "co2": 1.37,
+   "share": 0.0,
+   "perPerson": 4.85,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "BLR",
+   "name": "Belarus",
+   "region": "Europe",
+   "co2": 53.1,
+   "share": 0.14,
+   "perPerson": 5.9,
+   "cumulativeShare": 0.27
+  },
+  {
+   "iso3": "BEL",
+   "name": "Belgium",
+   "region": "Europe",
+   "co2": 87.0,
+   "share": 0.22,
+   "perPerson": 7.4,
+   "cumulativeShare": 0.69
+  },
+  {
+   "iso3": "BLZ",
+   "name": "Belize",
+   "region": "North America",
+   "co2": 0.85,
+   "share": 0.0,
+   "perPerson": 2.02,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "BEN",
+   "name": "Benin",
+   "region": "Africa",
+   "co2": 8.31,
+   "share": 0.02,
+   "perPerson": 0.56,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "BMU",
+   "name": "Bermuda",
+   "region": "North America",
+   "co2": 0.54,
+   "share": 0.0,
+   "perPerson": 8.28,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "BTN",
+   "name": "Bhutan",
+   "region": "Asia",
+   "co2": 1.84,
+   "share": 0.01,
+   "perPerson": 2.31,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "BOL",
+   "name": "Bolivia",
+   "region": "South America",
+   "co2": 26.07,
+   "share": 0.07,
+   "perPerson": 2.07,
+   "cumulativeShare": 0.04
+  },
+  {
+   "iso3": "BES",
+   "name": "Bonaire Sint Eustatius and Saba",
+   "region": "North America",
+   "co2": 0.18,
+   "share": 0.0,
+   "perPerson": 5.76,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "BIH",
+   "name": "Bosnia and Herzegovina",
+   "region": "Europe",
+   "co2": 18.72,
+   "share": 0.05,
+   "perPerson": 5.96,
+   "cumulativeShare": 0.06
+  },
+  {
+   "iso3": "BWA",
+   "name": "Botswana",
+   "region": "Africa",
+   "co2": 6.93,
+   "share": 0.02,
+   "perPerson": 2.7,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "BRA",
+   "name": "Brazil",
+   "region": "South America",
+   "co2": 496.69,
+   "share": 1.27,
+   "perPerson": 2.33,
+   "cumulativeShare": 0.99
+  },
+  {
+   "iso3": "VGB",
+   "name": "British Virgin Islands",
+   "region": "North America",
+   "co2": 0.19,
+   "share": 0.0,
+   "perPerson": 4.74,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "BRN",
+   "name": "Brunei",
+   "region": "Asia",
+   "co2": 10.82,
+   "share": 0.03,
+   "perPerson": 23.2,
+   "cumulativeShare": 0.02
+  },
+  {
+   "iso3": "BGR",
+   "name": "Bulgaria",
+   "region": "Europe",
+   "co2": 33.82,
+   "share": 0.09,
+   "perPerson": 5.04,
+   "cumulativeShare": 0.21
+  },
+  {
+   "iso3": "BFA",
+   "name": "Burkina Faso",
+   "region": "Africa",
+   "co2": 7.77,
+   "share": 0.02,
+   "perPerson": 0.32,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "BDI",
+   "name": "Burundi",
+   "region": "Africa",
+   "co2": 0.79,
+   "share": 0.0,
+   "perPerson": 0.06,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "KHM",
+   "name": "Cambodia",
+   "region": "Asia",
+   "co2": 27.72,
+   "share": 0.07,
+   "perPerson": 1.55,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "CMR",
+   "name": "Cameroon",
+   "region": "Africa",
+   "co2": 8.25,
+   "share": 0.02,
+   "perPerson": 0.28,
+   "cumulativeShare": 0.02
+  },
+  {
+   "iso3": "CAN",
+   "name": "Canada",
+   "region": "North America",
+   "co2": 547.32,
+   "share": 1.4,
+   "perPerson": 13.64,
+   "cumulativeShare": 1.92
+  },
+  {
+   "iso3": "CPV",
+   "name": "Cape Verde",
+   "region": "Africa",
+   "co2": 0.68,
+   "share": 0.0,
+   "perPerson": 1.28,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "CAF",
+   "name": "Central African Republic",
+   "region": "Africa",
+   "co2": 0.44,
+   "share": 0.0,
+   "perPerson": 0.08,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "TCD",
+   "name": "Chad",
+   "region": "Africa",
+   "co2": 2.45,
+   "share": 0.01,
+   "perPerson": 0.12,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "CHL",
+   "name": "Chile",
+   "region": "South America",
+   "co2": 76.27,
+   "share": 0.2,
+   "perPerson": 3.84,
+   "cumulativeShare": 0.18
+  },
+  {
+   "iso3": "CHN",
+   "name": "China",
+   "region": "Asia",
+   "co2": 12417.49,
+   "share": 31.84,
+   "perPerson": 8.77,
+   "cumulativeShare": 15.82
+  },
+  {
+   "iso3": "CXR",
+   "name": "Christmas Island",
+   "region": "Asia",
+   "co2": 0.0,
+   "share": 0.0,
+   "perPerson": null,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "COL",
+   "name": "Colombia",
+   "region": "South America",
+   "co2": 96.07,
+   "share": 0.25,
+   "perPerson": 1.8,
+   "cumulativeShare": 0.21
+  },
+  {
+   "iso3": "COM",
+   "name": "Comoros",
+   "region": "Africa",
+   "co2": 0.59,
+   "share": 0.0,
+   "perPerson": 0.66,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "COG",
+   "name": "Congo",
+   "region": "Africa",
+   "co2": 8.36,
+   "share": 0.02,
+   "perPerson": 1.29,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "COK",
+   "name": "Cook Islands",
+   "region": "Oceania",
+   "co2": 0.09,
+   "share": 0.0,
+   "perPerson": 6.62,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "CRI",
+   "name": "Costa Rica",
+   "region": "North America",
+   "co2": 9.55,
+   "share": 0.02,
+   "perPerson": 1.85,
+   "cumulativeShare": 0.02
+  },
+  {
+   "iso3": "CIV",
+   "name": "Cote d'Ivoire",
+   "region": "Africa",
+   "co2": 18.73,
+   "share": 0.05,
+   "perPerson": 0.57,
+   "cumulativeShare": 0.02
+  },
+  {
+   "iso3": "HRV",
+   "name": "Croatia",
+   "region": "Europe",
+   "co2": 19.22,
+   "share": 0.05,
+   "perPerson": 4.99,
+   "cumulativeShare": 0.06
+  },
+  {
+   "iso3": "CUB",
+   "name": "Cuba",
+   "region": "North America",
+   "co2": 23.71,
+   "share": 0.06,
+   "perPerson": 2.17,
+   "cumulativeShare": 0.1
+  },
+  {
+   "iso3": "CUW",
+   "name": "Curacao",
+   "region": "North America",
+   "co2": 1.59,
+   "share": 0.0,
+   "perPerson": 8.56,
+   "cumulativeShare": 0.03
+  },
+  {
+   "iso3": "CYP",
+   "name": "Cyprus",
+   "region": "Europe",
+   "co2": 7.29,
+   "share": 0.02,
+   "perPerson": 5.32,
+   "cumulativeShare": 0.02
+  },
+  {
+   "iso3": "CZE",
+   "name": "Czechia",
+   "region": "Europe",
+   "co2": 77.98,
+   "share": 0.2,
+   "perPerson": 7.35,
+   "cumulativeShare": 0.66
+  },
+  {
+   "iso3": "COD",
+   "name": "Democratic Republic of Congo",
+   "region": "Africa",
+   "co2": 4.5,
+   "share": 0.01,
+   "perPerson": 0.04,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "DNK",
+   "name": "Denmark",
+   "region": "Europe",
+   "co2": 24.36,
+   "share": 0.06,
+   "perPerson": 4.06,
+   "cumulativeShare": 0.22
+  },
+  {
+   "iso3": "DJI",
+   "name": "Djibouti",
+   "region": "Africa",
+   "co2": 0.64,
+   "share": 0.0,
+   "perPerson": 0.54,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "DMA",
+   "name": "Dominica",
+   "region": "North America",
+   "co2": 0.18,
+   "share": 0.0,
+   "perPerson": 2.74,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "DOM",
+   "name": "Dominican Republic",
+   "region": "North America",
+   "co2": 34.51,
+   "share": 0.09,
+   "perPerson": 3.0,
+   "cumulativeShare": 0.05
+  },
+  {
+   "iso3": "TLS",
+   "name": "East Timor",
+   "region": "Asia",
+   "co2": 0.66,
+   "share": 0.0,
+   "perPerson": 0.47,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "ECU",
+   "name": "Ecuador",
+   "region": "South America",
+   "co2": 45.67,
+   "share": 0.12,
+   "perPerson": 2.5,
+   "cumulativeShare": 0.07
+  },
+  {
+   "iso3": "EGY",
+   "name": "Egypt",
+   "region": "Africa",
+   "co2": 247.31,
+   "share": 0.63,
+   "perPerson": 2.09,
+   "cumulativeShare": 0.41
+  },
+  {
+   "iso3": "SLV",
+   "name": "El Salvador",
+   "region": "North America",
+   "co2": 9.49,
+   "share": 0.02,
+   "perPerson": 1.49,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "GNQ",
+   "name": "Equatorial Guinea",
+   "region": "Africa",
+   "co2": 6.08,
+   "share": 0.02,
+   "perPerson": 3.14,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "ERI",
+   "name": "Eritrea",
+   "region": "Africa",
+   "co2": 0.78,
+   "share": 0.0,
+   "perPerson": 0.22,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "EST",
+   "name": "Estonia",
+   "region": "Europe",
+   "co2": 7.54,
+   "share": 0.02,
+   "perPerson": 5.61,
+   "cumulativeShare": 0.09
+  },
+  {
+   "iso3": "SWZ",
+   "name": "Eswatini",
+   "region": "Africa",
+   "co2": 1.1,
+   "share": 0.0,
+   "perPerson": 0.88,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "ETH",
+   "name": "Ethiopia",
+   "region": "Africa",
+   "co2": 19.03,
+   "share": 0.05,
+   "perPerson": 0.14,
+   "cumulativeShare": 0.02
+  },
+  {
+   "iso3": "FRO",
+   "name": "Faroe Islands",
+   "region": "Europe",
+   "co2": 0.77,
+   "share": 0.0,
+   "perPerson": 13.81,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "FJI",
+   "name": "Fiji",
+   "region": "Oceania",
+   "co2": 1.8,
+   "share": 0.01,
+   "perPerson": 1.93,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "FIN",
+   "name": "Finland",
+   "region": "Europe",
+   "co2": 29.12,
+   "share": 0.07,
+   "perPerson": 5.18,
+   "cumulativeShare": 0.18
+  },
+  {
+   "iso3": "FRA",
+   "name": "France",
+   "region": "Europe",
+   "co2": 255.35,
+   "share": 0.66,
+   "perPerson": 3.83,
+   "cumulativeShare": 2.14
+  },
+  {
+   "iso3": "GUF",
+   "name": "French Guiana",
+   "region": "South America",
+   "co2": 0.6,
+   "share": 0.0,
+   "perPerson": 1.9,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "PYF",
+   "name": "French Polynesia",
+   "region": "Oceania",
+   "co2": 1.02,
+   "share": 0.0,
+   "perPerson": 3.62,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "GAB",
+   "name": "Gabon",
+   "region": "Africa",
+   "co2": 4.53,
+   "share": 0.01,
+   "perPerson": 1.75,
+   "cumulativeShare": 0.02
+  },
+  {
+   "iso3": "GMB",
+   "name": "Gambia",
+   "region": "Africa",
+   "co2": 0.91,
+   "share": 0.0,
+   "perPerson": 0.32,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "GEO",
+   "name": "Georgia",
+   "region": "Asia",
+   "co2": 12.1,
+   "share": 0.03,
+   "perPerson": 3.18,
+   "cumulativeShare": 0.04
+  },
+  {
+   "iso3": "DEU",
+   "name": "Germany",
+   "region": "Europe",
+   "co2": 573.47,
+   "share": 1.47,
+   "perPerson": 6.82,
+   "cumulativeShare": 5.09
+  },
+  {
+   "iso3": "GHA",
+   "name": "Ghana",
+   "region": "Africa",
+   "co2": 25.59,
+   "share": 0.07,
+   "perPerson": 0.73,
+   "cumulativeShare": 0.02
+  },
+  {
+   "iso3": "GRC",
+   "name": "Greece",
+   "region": "Europe",
+   "co2": 53.84,
+   "share": 0.14,
+   "perPerson": 5.42,
+   "cumulativeShare": 0.23
+  },
+  {
+   "iso3": "GRL",
+   "name": "Greenland",
+   "region": "North America",
+   "co2": 0.61,
+   "share": 0.0,
+   "perPerson": 10.98,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "GRD",
+   "name": "Grenada",
+   "region": "North America",
+   "co2": 0.38,
+   "share": 0.0,
+   "perPerson": 3.22,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "GLP",
+   "name": "Guadeloupe",
+   "region": "North America",
+   "co2": 2.1,
+   "share": 0.01,
+   "perPerson": 5.61,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "GTM",
+   "name": "Guatemala",
+   "region": "North America",
+   "co2": 21.32,
+   "share": 0.06,
+   "perPerson": 1.14,
+   "cumulativeShare": 0.03
+  },
+  {
+   "iso3": "GIN",
+   "name": "Guinea",
+   "region": "Africa",
+   "co2": 4.73,
+   "share": 0.01,
+   "perPerson": 0.31,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "GNB",
+   "name": "Guinea-Bissau",
+   "region": "Africa",
+   "co2": 0.41,
+   "share": 0.0,
+   "perPerson": 0.18,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "GUY",
+   "name": "Guyana",
+   "region": "South America",
+   "co2": 4.24,
+   "share": 0.01,
+   "perPerson": 5.08,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "HTI",
+   "name": "Haiti",
+   "region": "North America",
+   "co2": 1.48,
+   "share": 0.0,
+   "perPerson": 0.12,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "HND",
+   "name": "Honduras",
+   "region": "North America",
+   "co2": 13.6,
+   "share": 0.04,
+   "perPerson": 1.24,
+   "cumulativeShare": 0.02
+  },
+  {
+   "iso3": "HKG",
+   "name": "Hong Kong",
+   "region": "Asia",
+   "co2": 30.45,
+   "share": 0.08,
+   "perPerson": 4.12,
+   "cumulativeShare": 0.09
+  },
+  {
+   "iso3": "HUN",
+   "name": "Hungary",
+   "region": "Europe",
+   "co2": 38.23,
+   "share": 0.1,
+   "perPerson": 3.97,
+   "cumulativeShare": 0.28
+  },
+  {
+   "iso3": "ISL",
+   "name": "Iceland",
+   "region": "Europe",
+   "co2": 3.49,
+   "share": 0.01,
+   "perPerson": 8.75,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "IND",
+   "name": "India",
+   "region": "Asia",
+   "co2": 3203.41,
+   "share": 8.21,
+   "perPerson": 2.19,
+   "cumulativeShare": 3.67
+  },
+  {
+   "iso3": "IDN",
+   "name": "Indonesia",
+   "region": "Asia",
+   "co2": 821.8,
+   "share": 2.11,
+   "perPerson": 2.88,
+   "cumulativeShare": 0.97
+  },
+  {
+   "iso3": "IRN",
+   "name": "Iran",
+   "region": "Asia",
+   "co2": 855.28,
+   "share": 2.19,
+   "perPerson": 9.25,
+   "cumulativeShare": 1.2
+  },
+  {
+   "iso3": "IRQ",
+   "name": "Iraq",
+   "region": "Asia",
+   "co2": 254.99,
+   "share": 0.65,
+   "perPerson": 5.42,
+   "cumulativeShare": 0.31
+  },
+  {
+   "iso3": "IRL",
+   "name": "Ireland",
+   "region": "Europe",
+   "co2": 31.7,
+   "share": 0.08,
+   "perPerson": 5.97,
+   "cumulativeShare": 0.13
+  },
+  {
+   "iso3": "ISR",
+   "name": "Israel",
+   "region": "Asia",
+   "co2": 58.87,
+   "share": 0.15,
+   "perPerson": 6.19,
+   "cumulativeShare": 0.14
+  },
+  {
+   "iso3": "ITA",
+   "name": "Italy",
+   "region": "Europe",
+   "co2": 293.92,
+   "share": 0.75,
+   "perPerson": 4.97,
+   "cumulativeShare": 1.39
+  },
+  {
+   "iso3": "JAM",
+   "name": "Jamaica",
+   "region": "North America",
+   "co2": 8.29,
+   "share": 0.02,
+   "perPerson": 2.92,
+   "cumulativeShare": 0.03
+  },
+  {
+   "iso3": "JPN",
+   "name": "Japan",
+   "region": "Asia",
+   "co2": 960.25,
+   "share": 2.46,
+   "perPerson": 7.8,
+   "cumulativeShare": 3.78
+  },
+  {
+   "iso3": "JOR",
+   "name": "Jordan",
+   "region": "Asia",
+   "co2": 27.18,
+   "share": 0.07,
+   "perPerson": 2.36,
+   "cumulativeShare": 0.04
+  },
+  {
+   "iso3": "KAZ",
+   "name": "Kazakhstan",
+   "region": "Asia",
+   "co2": 310.0,
+   "share": 0.8,
+   "perPerson": 14.87,
+   "cumulativeShare": 0.8
+  },
+  {
+   "iso3": "KEN",
+   "name": "Kenya",
+   "region": "Africa",
+   "co2": 22.95,
+   "share": 0.06,
+   "perPerson": 0.4,
+   "cumulativeShare": 0.03
+  },
+  {
+   "iso3": "KIR",
+   "name": "Kiribati",
+   "region": "Oceania",
+   "co2": 0.08,
+   "share": 0.0,
+   "perPerson": 0.58,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "KOS",
+   "name": "Kosovo",
+   "region": "Europe",
+   "co2": 7.64,
+   "share": 0.02,
+   "perPerson": 4.56,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "KWT",
+   "name": "Kuwait",
+   "region": "Asia",
+   "co2": 112.86,
+   "share": 0.29,
+   "perPerson": 22.46,
+   "cumulativeShare": 0.21
+  },
+  {
+   "iso3": "KGZ",
+   "name": "Kyrgyzstan",
+   "region": "Asia",
+   "co2": 12.42,
+   "share": 0.03,
+   "perPerson": 1.7,
+   "cumulativeShare": 0.05
+  },
+  {
+   "iso3": "LAO",
+   "name": "Laos",
+   "region": "Asia",
+   "co2": 24.12,
+   "share": 0.06,
+   "perPerson": 3.06,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "LVA",
+   "name": "Latvia",
+   "region": "Europe",
+   "co2": 6.27,
+   "share": 0.02,
+   "perPerson": 3.38,
+   "cumulativeShare": 0.05
+  },
+  {
+   "iso3": "LBN",
+   "name": "Lebanon",
+   "region": "Asia",
+   "co2": 16.67,
+   "share": 0.04,
+   "perPerson": 2.85,
+   "cumulativeShare": 0.04
+  },
+  {
+   "iso3": "LSO",
+   "name": "Lesotho",
+   "region": "Africa",
+   "co2": 0.76,
+   "share": 0.0,
+   "perPerson": 0.32,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "LBR",
+   "name": "Liberia",
+   "region": "Africa",
+   "co2": 0.84,
+   "share": 0.0,
+   "perPerson": 0.15,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "LBY",
+   "name": "Libya",
+   "region": "Africa",
+   "co2": 77.6,
+   "share": 0.2,
+   "perPerson": 10.4,
+   "cumulativeShare": 0.14
+  },
+  {
+   "iso3": "LIE",
+   "name": "Liechtenstein",
+   "region": "Europe",
+   "co2": 0.11,
+   "share": 0.0,
+   "perPerson": 2.83,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "LTU",
+   "name": "Lithuania",
+   "region": "Europe",
+   "co2": 11.85,
+   "share": 0.03,
+   "perPerson": 4.19,
+   "cumulativeShare": 0.08
+  },
+  {
+   "iso3": "LUX",
+   "name": "Luxembourg",
+   "region": "Europe",
+   "co2": 6.29,
+   "share": 0.02,
+   "perPerson": 9.24,
+   "cumulativeShare": 0.04
+  },
+  {
+   "iso3": "MAC",
+   "name": "Macao",
+   "region": "Asia",
+   "co2": 0.98,
+   "share": 0.0,
+   "perPerson": 1.35,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "MDG",
+   "name": "Madagascar",
+   "region": "Africa",
+   "co2": 4.61,
+   "share": 0.01,
+   "perPerson": 0.14,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "MWI",
+   "name": "Malawi",
+   "region": "Africa",
+   "co2": 1.93,
+   "share": 0.01,
+   "perPerson": 0.09,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "MYS",
+   "name": "Malaysia",
+   "region": "Asia",
+   "co2": 306.41,
+   "share": 0.79,
+   "perPerson": 8.52,
+   "cumulativeShare": 0.39
+  },
+  {
+   "iso3": "MDV",
+   "name": "Maldives",
+   "region": "Asia",
+   "co2": 2.54,
+   "share": 0.01,
+   "perPerson": 4.79,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "MLI",
+   "name": "Mali",
+   "region": "Africa",
+   "co2": 7.82,
+   "share": 0.02,
+   "perPerson": 0.31,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "MLT",
+   "name": "Malta",
+   "region": "Europe",
+   "co2": 1.69,
+   "share": 0.0,
+   "perPerson": 3.1,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "MHL",
+   "name": "Marshall Islands",
+   "region": "Oceania",
+   "co2": 0.16,
+   "share": 0.0,
+   "perPerson": 4.51,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "MTQ",
+   "name": "Martinique",
+   "region": "North America",
+   "co2": 1.9,
+   "share": 0.01,
+   "perPerson": 5.59,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "MRT",
+   "name": "Mauritania",
+   "region": "Africa",
+   "co2": 5.81,
+   "share": 0.01,
+   "perPerson": 1.09,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "MUS",
+   "name": "Mauritius",
+   "region": "Africa",
+   "co2": 4.94,
+   "share": 0.01,
+   "perPerson": 3.9,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "MYT",
+   "name": "Mayotte",
+   "region": "Africa",
+   "co2": 0.25,
+   "share": 0.0,
+   "perPerson": 0.75,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "MEX",
+   "name": "Mexico",
+   "region": "North America",
+   "co2": 470.88,
+   "share": 1.21,
+   "perPerson": 3.57,
+   "cumulativeShare": 1.18
+  },
+  {
+   "iso3": "FSM",
+   "name": "Micronesia (country)",
+   "region": "Oceania",
+   "co2": 0.16,
+   "share": 0.0,
+   "perPerson": 1.41,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "MDA",
+   "name": "Moldova",
+   "region": "Europe",
+   "co2": 5.52,
+   "share": 0.01,
+   "perPerson": 1.84,
+   "cumulativeShare": 0.07
+  },
+  {
+   "iso3": "MNG",
+   "name": "Mongolia",
+   "region": "Asia",
+   "co2": 41.7,
+   "share": 0.11,
+   "perPerson": 11.86,
+   "cumulativeShare": 0.04
+  },
+  {
+   "iso3": "MNE",
+   "name": "Montenegro",
+   "region": "Europe",
+   "co2": 2.6,
+   "share": 0.01,
+   "perPerson": 4.11,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "MSR",
+   "name": "Montserrat",
+   "region": "North America",
+   "co2": 0.02,
+   "share": 0.0,
+   "perPerson": 5.27,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "MAR",
+   "name": "Morocco",
+   "region": "Africa",
+   "co2": 71.83,
+   "share": 0.18,
+   "perPerson": 1.87,
+   "cumulativeShare": 0.11
+  },
+  {
+   "iso3": "MOZ",
+   "name": "Mozambique",
+   "region": "Africa",
+   "co2": 8.73,
+   "share": 0.02,
+   "perPerson": 0.24,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "MMR",
+   "name": "Myanmar",
+   "region": "Asia",
+   "co2": 35.17,
+   "share": 0.09,
+   "perPerson": 0.64,
+   "cumulativeShare": 0.04
+  },
+  {
+   "iso3": "NAM",
+   "name": "Namibia",
+   "region": "Africa",
+   "co2": 3.55,
+   "share": 0.01,
+   "perPerson": 1.15,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "NRU",
+   "name": "Nauru",
+   "region": "Oceania",
+   "co2": 0.06,
+   "share": 0.0,
+   "perPerson": 5.3,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "NPL",
+   "name": "Nepal",
+   "region": "Asia",
+   "co2": 16.12,
+   "share": 0.04,
+   "perPerson": 0.54,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "NLD",
+   "name": "Netherlands",
+   "region": "Europe",
+   "co2": 116.26,
+   "share": 0.3,
+   "perPerson": 6.34,
+   "cumulativeShare": 0.66
+  },
+  {
+   "iso3": "NCL",
+   "name": "New Caledonia",
+   "region": "Oceania",
+   "co2": 5.15,
+   "share": 0.01,
+   "perPerson": 17.45,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "NZL",
+   "name": "New Zealand",
+   "region": "Oceania",
+   "co2": 31.04,
+   "share": 0.08,
+   "perPerson": 5.91,
+   "cumulativeShare": 0.11
+  },
+  {
+   "iso3": "NIC",
+   "name": "Nicaragua",
+   "region": "North America",
+   "co2": 6.4,
+   "share": 0.02,
+   "perPerson": 0.91,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "NER",
+   "name": "Niger",
+   "region": "Africa",
+   "co2": 3.63,
+   "share": 0.01,
+   "perPerson": 0.13,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "NGA",
+   "name": "Nigeria",
+   "region": "Africa",
+   "co2": 142.29,
+   "share": 0.36,
+   "perPerson": 0.6,
+   "cumulativeShare": 0.26
+  },
+  {
+   "iso3": "NIU",
+   "name": "Niue",
+   "region": "Oceania",
+   "co2": 0.01,
+   "share": 0.0,
+   "perPerson": 4.34,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "PRK",
+   "name": "North Korea",
+   "region": "Asia",
+   "co2": 61.97,
+   "share": 0.16,
+   "perPerson": 2.33,
+   "cumulativeShare": 0.29
+  },
+  {
+   "iso3": "MKD",
+   "name": "North Macedonia",
+   "region": "Europe",
+   "co2": 6.61,
+   "share": 0.02,
+   "perPerson": 3.65,
+   "cumulativeShare": 0.03
+  },
+  {
+   "iso3": "NOR",
+   "name": "Norway",
+   "region": "Europe",
+   "co2": 36.46,
+   "share": 0.09,
+   "perPerson": 6.48,
+   "cumulativeShare": 0.15
+  },
+  {
+   "iso3": "OMN",
+   "name": "Oman",
+   "region": "Asia",
+   "co2": 89.27,
+   "share": 0.23,
+   "perPerson": 16.25,
+   "cumulativeShare": 0.09
+  },
+  {
+   "iso3": "PAK",
+   "name": "Pakistan",
+   "region": "Asia",
+   "co2": 211.78,
+   "share": 0.54,
+   "perPerson": 0.83,
+   "cumulativeShare": 0.32
+  },
+  {
+   "iso3": "PLW",
+   "name": "Palau",
+   "region": "Oceania",
+   "co2": 0.24,
+   "share": 0.0,
+   "perPerson": 13.77,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "PSE",
+   "name": "Palestine",
+   "region": "Asia",
+   "co2": 4.15,
+   "share": 0.01,
+   "perPerson": 0.74,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "PAN",
+   "name": "Panama",
+   "region": "North America",
+   "co2": 12.57,
+   "share": 0.03,
+   "perPerson": 2.75,
+   "cumulativeShare": 0.02
+  },
+  {
+   "iso3": "PNG",
+   "name": "Papua New Guinea",
+   "region": "Oceania",
+   "co2": 8.69,
+   "share": 0.02,
+   "perPerson": 0.81,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "PRY",
+   "name": "Paraguay",
+   "region": "South America",
+   "co2": 8.5,
+   "share": 0.02,
+   "perPerson": 1.21,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "PER",
+   "name": "Peru",
+   "region": "South America",
+   "co2": 69.0,
+   "share": 0.18,
+   "perPerson": 2.0,
+   "cumulativeShare": 0.12
+  },
+  {
+   "iso3": "PHL",
+   "name": "Philippines",
+   "region": "Asia",
+   "co2": 169.22,
+   "share": 0.43,
+   "perPerson": 1.45,
+   "cumulativeShare": 0.22
+  },
+  {
+   "iso3": "POL",
+   "name": "Poland",
+   "region": "Europe",
+   "co2": 283.73,
+   "share": 0.73,
+   "perPerson": 7.44,
+   "cumulativeShare": 1.55
+  },
+  {
+   "iso3": "PRT",
+   "name": "Portugal",
+   "region": "Europe",
+   "co2": 36.91,
+   "share": 0.1,
+   "perPerson": 3.54,
+   "cumulativeShare": 0.15
+  },
+  {
+   "iso3": "QAT",
+   "name": "Qatar",
+   "region": "Asia",
+   "co2": 98.06,
+   "share": 0.25,
+   "perPerson": 31.47,
+   "cumulativeShare": 0.13
+  },
+  {
+   "iso3": "REU",
+   "name": "Reunion",
+   "region": "Africa",
+   "co2": 3.72,
+   "share": 0.01,
+   "perPerson": 4.21,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "ROU",
+   "name": "Romania",
+   "region": "Europe",
+   "co2": 63.22,
+   "share": 0.16,
+   "perPerson": 3.34,
+   "cumulativeShare": 0.47
+  },
+  {
+   "iso3": "RUS",
+   "name": "Russia",
+   "region": "Europe",
+   "co2": 1766.67,
+   "share": 4.53,
+   "perPerson": 12.27,
+   "cumulativeShare": 6.55
+  },
+  {
+   "iso3": "RWA",
+   "name": "Rwanda",
+   "region": "Africa",
+   "co2": 2.09,
+   "share": 0.01,
+   "perPerson": 0.14,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "SHN",
+   "name": "Saint Helena",
+   "region": "Africa",
+   "co2": 0.01,
+   "share": 0.0,
+   "perPerson": 2.21,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "KNA",
+   "name": "Saint Kitts and Nevis",
+   "region": "North America",
+   "co2": 0.27,
+   "share": 0.0,
+   "perPerson": 5.74,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "LCA",
+   "name": "Saint Lucia",
+   "region": "North America",
+   "co2": 0.56,
+   "share": 0.0,
+   "perPerson": 3.1,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "SPM",
+   "name": "Saint Pierre and Miquelon",
+   "region": "North America",
+   "co2": 0.07,
+   "share": 0.0,
+   "perPerson": 11.69,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "VCT",
+   "name": "Saint Vincent and the Grenadines",
+   "region": "North America",
+   "co2": 0.26,
+   "share": 0.0,
+   "perPerson": 2.62,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "WSM",
+   "name": "Samoa",
+   "region": "Oceania",
+   "co2": 0.29,
+   "share": 0.0,
+   "perPerson": 1.31,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "STP",
+   "name": "Sao Tome and Principe",
+   "region": "Africa",
+   "co2": 0.15,
+   "share": 0.0,
+   "perPerson": 0.62,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "SAU",
+   "name": "Saudi Arabia",
+   "region": "Asia",
+   "co2": 638.25,
+   "share": 1.64,
+   "perPerson": 18.46,
+   "cumulativeShare": 0.98
+  },
+  {
+   "iso3": "SEN",
+   "name": "Senegal",
+   "region": "Africa",
+   "co2": 14.35,
+   "share": 0.04,
+   "perPerson": 0.76,
+   "cumulativeShare": 0.02
+  },
+  {
+   "iso3": "SRB",
+   "name": "Serbia",
+   "region": "Europe",
+   "co2": 42.4,
+   "share": 0.11,
+   "perPerson": 6.34,
+   "cumulativeShare": 0.16
+  },
+  {
+   "iso3": "SYC",
+   "name": "Seychelles",
+   "region": "Africa",
+   "co2": 0.65,
+   "share": 0.0,
+   "perPerson": 4.92,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "SLE",
+   "name": "Sierra Leone",
+   "region": "Africa",
+   "co2": 1.65,
+   "share": 0.0,
+   "perPerson": 0.19,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "SGP",
+   "name": "Singapore",
+   "region": "Asia",
+   "co2": 54.14,
+   "share": 0.14,
+   "perPerson": 9.22,
+   "cumulativeShare": 0.12
+  },
+  {
+   "iso3": "SXM",
+   "name": "Sint Maarten (Dutch part)",
+   "region": "North America",
+   "co2": 0.79,
+   "share": 0.0,
+   "perPerson": 18.03,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "SVK",
+   "name": "Slovakia",
+   "region": "Europe",
+   "co2": 28.51,
+   "share": 0.07,
+   "perPerson": 5.21,
+   "cumulativeShare": 0.22
+  },
+  {
+   "iso3": "SVN",
+   "name": "Slovenia",
+   "region": "Europe",
+   "co2": 11.92,
+   "share": 0.03,
+   "perPerson": 5.63,
+   "cumulativeShare": 0.05
+  },
+  {
+   "iso3": "SLB",
+   "name": "Solomon Islands",
+   "region": "Oceania",
+   "co2": 0.59,
+   "share": 0.0,
+   "perPerson": 0.71,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "SOM",
+   "name": "Somalia",
+   "region": "Africa",
+   "co2": 1.37,
+   "share": 0.0,
+   "perPerson": 0.07,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "ZAF",
+   "name": "South Africa",
+   "region": "Africa",
+   "co2": 460.13,
+   "share": 1.18,
+   "perPerson": 7.11,
+   "cumulativeShare": 1.24
+  },
+  {
+   "iso3": "KOR",
+   "name": "South Korea",
+   "region": "Asia",
+   "co2": 580.63,
+   "share": 1.49,
+   "perPerson": 11.24,
+   "cumulativeShare": 1.13
+  },
+  {
+   "iso3": "SSD",
+   "name": "South Sudan",
+   "region": "Africa",
+   "co2": 3.03,
+   "share": 0.01,
+   "perPerson": 0.25,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "ESP",
+   "name": "Spain",
+   "region": "Europe",
+   "co2": 210.49,
+   "share": 0.54,
+   "perPerson": 4.39,
+   "cumulativeShare": 0.84
+  },
+  {
+   "iso3": "LKA",
+   "name": "Sri Lanka",
+   "region": "Asia",
+   "co2": 19.45,
+   "share": 0.05,
+   "perPerson": 0.84,
+   "cumulativeShare": 0.03
+  },
+  {
+   "iso3": "SDN",
+   "name": "Sudan",
+   "region": "Africa",
+   "co2": 12.94,
+   "share": 0.03,
+   "perPerson": 0.25,
+   "cumulativeShare": 0.03
+  },
+  {
+   "iso3": "SUR",
+   "name": "Suriname",
+   "region": "South America",
+   "co2": 2.66,
+   "share": 0.01,
+   "perPerson": 4.15,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "SWE",
+   "name": "Sweden",
+   "region": "Europe",
+   "co2": 40.0,
+   "share": 0.1,
+   "perPerson": 3.75,
+   "cumulativeShare": 0.27
+  },
+  {
+   "iso3": "CHE",
+   "name": "Switzerland",
+   "region": "Europe",
+   "co2": 31.14,
+   "share": 0.08,
+   "perPerson": 3.47,
+   "cumulativeShare": 0.17
+  },
+  {
+   "iso3": "SYR",
+   "name": "Syria",
+   "region": "Asia",
+   "co2": 29.0,
+   "share": 0.07,
+   "perPerson": 1.13,
+   "cumulativeShare": 0.11
+  },
+  {
+   "iso3": "TWN",
+   "name": "Taiwan",
+   "region": "Asia",
+   "co2": 250.1,
+   "share": 0.64,
+   "perPerson": 10.82,
+   "cumulativeShare": 0.55
+  },
+  {
+   "iso3": "TJK",
+   "name": "Tajikistan",
+   "region": "Asia",
+   "co2": 11.78,
+   "share": 0.03,
+   "perPerson": 1.09,
+   "cumulativeShare": 0.03
+  },
+  {
+   "iso3": "TZA",
+   "name": "Tanzania",
+   "region": "Africa",
+   "co2": 19.63,
+   "share": 0.05,
+   "perPerson": 0.28,
+   "cumulativeShare": 0.02
+  },
+  {
+   "iso3": "THA",
+   "name": "Thailand",
+   "region": "Asia",
+   "co2": 256.47,
+   "share": 0.66,
+   "perPerson": 3.58,
+   "cumulativeShare": 0.45
+  },
+  {
+   "iso3": "TGO",
+   "name": "Togo",
+   "region": "Africa",
+   "co2": 3.04,
+   "share": 0.01,
+   "perPerson": 0.35,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "TON",
+   "name": "Tonga",
+   "region": "Oceania",
+   "co2": 0.16,
+   "share": 0.0,
+   "perPerson": 1.58,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "TTO",
+   "name": "Trinidad and Tobago",
+   "region": "North America",
+   "co2": 29.43,
+   "share": 0.07,
+   "perPerson": 19.48,
+   "cumulativeShare": 0.09
+  },
+  {
+   "iso3": "TUN",
+   "name": "Tunisia",
+   "region": "Africa",
+   "co2": 32.69,
+   "share": 0.08,
+   "perPerson": 2.65,
+   "cumulativeShare": 0.06
+  },
+  {
+   "iso3": "TUR",
+   "name": "Turkey",
+   "region": "Asia",
+   "co2": 485.94,
+   "share": 1.25,
+   "perPerson": 5.54,
+   "cumulativeShare": 0.7
+  },
+  {
+   "iso3": "TKM",
+   "name": "Turkmenistan",
+   "region": "Asia",
+   "co2": 85.87,
+   "share": 0.22,
+   "perPerson": 11.27,
+   "cumulativeShare": 0.15
+  },
+  {
+   "iso3": "TCA",
+   "name": "Turks and Caicos Islands",
+   "region": "North America",
+   "co2": 0.39,
+   "share": 0.0,
+   "perPerson": 8.29,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "TUV",
+   "name": "Tuvalu",
+   "region": "Oceania",
+   "co2": 0.01,
+   "share": 0.0,
+   "perPerson": 1.26,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "UGA",
+   "name": "Uganda",
+   "region": "Africa",
+   "co2": 7.03,
+   "share": 0.02,
+   "perPerson": 0.14,
+   "cumulativeShare": 0.01
+  },
+  {
+   "iso3": "UKR",
+   "name": "Ukraine",
+   "region": "Europe",
+   "co2": 138.76,
+   "share": 0.36,
+   "perPerson": 3.56,
+   "cumulativeShare": 1.65
+  },
+  {
+   "iso3": "ARE",
+   "name": "United Arab Emirates",
+   "region": "Asia",
+   "co2": 235.31,
+   "share": 0.6,
+   "perPerson": 20.74,
+   "cumulativeShare": 0.31
+  },
+  {
+   "iso3": "GBR",
+   "name": "United Kingdom",
+   "region": "Europe",
+   "co2": 319.88,
+   "share": 0.82,
+   "perPerson": 4.6,
+   "cumulativeShare": 4.28
+  },
+  {
+   "iso3": "USA",
+   "name": "United States",
+   "region": "North America",
+   "co2": 5035.56,
+   "share": 12.91,
+   "perPerson": 14.5,
+   "cumulativeShare": 23.29
+  },
+  {
+   "iso3": "URY",
+   "name": "Uruguay",
+   "region": "South America",
+   "co2": 7.68,
+   "share": 0.02,
+   "perPerson": 2.27,
+   "cumulativeShare": 0.03
+  },
+  {
+   "iso3": "UZB",
+   "name": "Uzbekistan",
+   "region": "Asia",
+   "co2": 126.59,
+   "share": 0.33,
+   "perPerson": 3.42,
+   "cumulativeShare": 0.36
+  },
+  {
+   "iso3": "VUT",
+   "name": "Vanuatu",
+   "region": "Oceania",
+   "co2": 0.29,
+   "share": 0.0,
+   "perPerson": 0.87,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "VEN",
+   "name": "Venezuela",
+   "region": "South America",
+   "co2": 101.74,
+   "share": 0.26,
+   "perPerson": 3.57,
+   "cumulativeShare": 0.44
+  },
+  {
+   "iso3": "VNM",
+   "name": "Vietnam",
+   "region": "Asia",
+   "co2": 374.69,
+   "share": 0.96,
+   "perPerson": 3.69,
+   "cumulativeShare": 0.32
+  },
+  {
+   "iso3": "WLF",
+   "name": "Wallis and Futuna",
+   "region": "Oceania",
+   "co2": 0.03,
+   "share": 0.0,
+   "perPerson": 2.85,
+   "cumulativeShare": 0.0
+  },
+  {
+   "iso3": "YEM",
+   "name": "Yemen",
+   "region": "Asia",
+   "co2": 19.04,
+   "share": 0.05,
+   "perPerson": 0.46,
+   "cumulativeShare": 0.04
+  },
+  {
+   "iso3": "ZMB",
+   "name": "Zambia",
+   "region": "Africa",
+   "co2": 11.84,
+   "share": 0.03,
+   "perPerson": 0.54,
+   "cumulativeShare": 0.02
+  },
+  {
+   "iso3": "ZWE",
+   "name": "Zimbabwe",
+   "region": "Africa",
+   "co2": 17.35,
+   "share": 0.04,
+   "perPerson": 1.02,
+   "cumulativeShare": 0.04
+  }
+ ]
+}

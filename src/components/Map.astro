@@ -1,0 +1,398 @@
+---
+import emissions from '../../emissions.json';
+import world from '../data/world-map.json';
+import Layout from './Layout.astro';
+import { loadText } from '../lib/method.js';
+import { UI } from '../lib/i18n.js';
+
+const { lang } = Astro.props;
+const ui = UI[lang];
+const t = ui.map;
+
+// Group limits for the map colours. A country falls in the first group whose limit it stays under.
+const TOTAL = [10, 100, 500, 2000]; // million tonnes of CO2
+const PERSON = [1, 3, 6, 12]; // tonnes of CO2 per person
+const group = (value, limits) => (value == null ? '' : limits.filter((limit) => value >= limit).length);
+
+const fixed = (value, digits) =>
+  value.toLocaleString(lang, { minimumFractionDigits: digits, maximumFractionDigits: digits });
+// Large numbers need no decimals. Small numbers keep two.
+const amount = (value) => {
+  if (value == null) return t.noData;
+  if (value < 0.01) return t.lessThan.replace('{n}', fixed(0.01, 2));
+  return fixed(value, value >= 100 ? 0 : value >= 10 ? 1 : 2);
+};
+const percent = (value) => {
+  if (value == null) return t.noData;
+  if (value < 0.01) return `${amount(value)}%`;
+  return `${fixed(value, value >= 1 ? 1 : 2)}%`;
+};
+const longDate = (date) =>
+  new Date(date).toLocaleDateString(ui.dateLocale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+
+const FILES = { en: 'map.md', nl: 'map.nl.md' };
+const { title, parts } = loadText(FILES[lang], {
+  year: emissions.year,
+  world: amount(emissions.world.co2),
+  fetched: longDate(emissions.fetched),
+});
+
+const localName = (iso3, name) => (lang === 'nl' && world.nl[iso3]) || name;
+const drawn = new Set(world.countries.map((shape) => shape.iso3));
+
+const regions = [...emissions.regions, ...emissions.other];
+const largestShare = Math.max(...regions.map((r) => r.share));
+
+const countries = [...emissions.countries]
+  .sort((a, b) => b.co2 - a.co2)
+  .map((c, i) => ({
+    iso3: c.iso3,
+    name: localName(c.iso3, c.name),
+    region: t.regions[c.region],
+    co2: amount(c.co2),
+    share: percent(c.share),
+    perPerson: amount(c.perPerson),
+    cumulative: percent(c.cumulativeShare),
+    rank: t.rankOf.replace('{n}', i + 1).replace('{total}', emissions.countries.length),
+    total: group(c.co2, TOTAL),
+    person: group(c.perPerson, PERSON),
+    drawn: drawn.has(c.iso3),
+  }));
+const byCode = Object.fromEntries(countries.map((c) => [c.iso3, c]));
+// Areas on the map that the dataset does not cover.
+for (const shape of world.countries) {
+  byCode[shape.iso3] ??= { iso3: shape.iso3, name: localName(shape.iso3, shape.name), drawn: true, empty: true };
+}
+const options = [...countries].sort((a, b) => a.name.localeCompare(b.name, lang));
+
+const legend = (limits) => [
+  t.lessThan.replace('{n}', limits[0]),
+  ...limits.slice(1).map((limit, i) => t.range.replace('{a}', limits[i]).replace('{b}', limit.toLocaleString(lang))),
+  t.orMore.replace('{n}', limits.at(-1).toLocaleString(lang)),
+];
+
+const client = {
+  tooSmall: t.tooSmall,
+  noDataNote: t.noDataNote,
+  noData: t.noData,
+  worldAverage: t.worldAverage.replace('{n}', amount(emissions.world.perPerson)),
+};
+---
+
+<Layout lang={lang} page="map" title={title} description={t.description}>
+  <main class="map-page">
+    <h1>{title}</h1>
+    <Fragment set:html={parts[0]} />
+
+    <div class="table-scroll">
+      <table class="regions">
+        <thead>
+          <tr>
+            <th>{t.region}</th>
+            <th>{t.share}</th>
+            <th class="num">{t.co2}</th>
+            <th class="num">{t.perPerson}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            regions.map((r) => (
+              <tr>
+                <th scope="row">{t.regions[r.name]}</th>
+                <td class="bar-cell">
+                  <span class="bar" style={`width: ${((r.share / largestShare) * 100).toFixed(1)}%`} />
+                  <span class="bar-value">{percent(r.share)}</span>
+                </td>
+                <td class="num">{amount(r.co2)}</td>
+                <td class="num">{r.perPerson == null ? '–' : amount(r.perPerson)}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row">{t.world}</th>
+            <td class="bar-cell"><span class="bar-value">{percent(emissions.world.share)}</span></td>
+            <td class="num">{amount(emissions.world.co2)}</td>
+            <td class="num">{amount(emissions.world.perPerson)}</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <Fragment set:html={parts[1]} />
+
+    <div class="worldmap" data-metric="total" data-t={JSON.stringify(client)}>
+      <div class="map-controls">
+        <fieldset class="metric">
+          <legend>{t.view}</legend>
+          <label><input type="radio" name="metric" value="total" checked /> {t.total}</label>
+          <label><input type="radio" name="metric" value="person" /> {t.person}</label>
+        </fieldset>
+        <label class="pick">
+          <span>{t.choose}</span>
+          <select>
+            <option value="">{t.chooseFirst}</option>
+            {options.map((c) => <option value={c.iso3}>{c.name}</option>)}
+          </select>
+        </label>
+      </div>
+
+      {
+        [
+          ['total', t.legendTotal, legend(TOTAL)],
+          ['person', t.legendPerson, legend(PERSON)],
+        ].map(([metric, label, steps]) => (
+          <div class={`legend legend-${metric}`}>
+            <span class="legend-title">{label}</span>
+            <ul>
+              {steps.map((step, i) => (
+                <li>
+                  <span class={`swatch g${i}`} />
+                  {step}
+                </li>
+              ))}
+              <li>
+                <span class="swatch none" />
+                {t.noData}
+              </li>
+            </ul>
+          </div>
+        ))
+      }
+
+      <div class="map-frame">
+        <svg viewBox={`0 0 ${world.width} ${world.height}`} role="img" aria-label={t.mapLabel}>
+          <defs>
+            <pattern id="no-data" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <rect width="4" height="4" class="none-bg"></rect>
+              <line x1="0" y1="0" x2="0" y2="4" class="none-line"></line>
+            </pattern>
+          </defs>
+          <path class="sphere" d={world.sphere}></path>
+          {
+            world.countries.map((shape) => (
+              <path
+                class="land"
+                d={shape.d}
+                data-iso={shape.iso3}
+                data-total={byCode[shape.iso3].total}
+                data-person={byCode[shape.iso3].person}
+              />
+            ))
+          }
+          <path class="outline" d=""></path>
+        </svg>
+        <div class="zoom">
+          <button type="button" data-zoom="in" aria-label={t.zoomIn} title={t.zoomIn}>+</button>
+          <button type="button" data-zoom="out" aria-label={t.zoomOut} title={t.zoomOut} disabled>−</button>
+          <button type="button" data-zoom="reset" aria-label={t.reset} title={t.reset} disabled>⤢</button>
+        </div>
+        <div class="tip" hidden></div>
+      </div>
+      <p class="zoom-hint">{t.zoomHint}</p>
+
+      <div class="country" aria-live="polite">
+        <p class="hint">{t.hint}</p>
+        <div class="facts" hidden>
+          <h3 data-f="name"></h3>
+          <p class="where" data-f="region"></p>
+          <p class="note" data-f="note" hidden></p>
+          <dl>
+            <dt>{t.co2} ({emissions.year})</dt>
+            <dd data-f="co2"></dd>
+            <dt>{t.share}</dt>
+            <dd data-f="share"></dd>
+            <dt>{t.rank}</dt>
+            <dd data-f="rank"></dd>
+            <dt>{t.perPerson}</dt>
+            <dd>
+              <span data-f="perPerson"></span>
+              <small data-f="average"></small>
+            </dd>
+            <dt>{t.cumulative}</dt>
+            <dd data-f="cumulative"></dd>
+          </dl>
+        </div>
+      </div>
+      <script type="application/json" class="map-data" set:html={JSON.stringify(byCode)} />
+    </div>
+
+    <Fragment set:html={parts[2]} />
+
+    <details class="all-countries">
+      <summary>{t.allCountries.replace('{n}', countries.length)}</summary>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>{t.country}</th>
+              <th>{t.region}</th>
+              <th class="num">{t.co2}</th>
+              <th class="num">{t.share}</th>
+              <th class="num">{t.perPerson}</th>
+              <th class="num">{t.cumulative}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              countries.map((c) => (
+                <tr>
+                  <th scope="row">{c.name}</th>
+                  <td>{c.region}</td>
+                  <td class="num">{c.co2}</td>
+                  <td class="num">{c.share}</td>
+                  <td class="num">{c.perPerson}</td>
+                  <td class="num">{c.cumulative}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </details>
+
+    <Fragment set:html={parts[3]} />
+  </main>
+</Layout>
+
+<script>
+  const root = document.querySelector('.worldmap');
+  const svg = root.querySelector('svg');
+  const frame = root.querySelector('.map-frame');
+  const tip = root.querySelector('.tip');
+  const outline = root.querySelector('.outline');
+  const select = root.querySelector('select');
+  const facts = root.querySelector('.facts');
+  const data = JSON.parse(root.querySelector('.map-data').textContent);
+  const t = JSON.parse(root.dataset.t);
+  const field = (name) => facts.querySelector(`[data-f="${name}"]`);
+
+  // ---- Zoom and move: the map shows the part of the drawing in `view` ----
+  const [, , W, H] = svg.getAttribute('viewBox').split(' ').map(Number);
+  const MAX_ZOOM = 16;
+  let view = { x: 0, y: 0, w: W, h: H };
+
+  function show() {
+    view.x = Math.min(Math.max(view.x, 0), W - view.w);
+    view.y = Math.min(Math.max(view.y, 0), H - view.h);
+    svg.setAttribute('viewBox', `${view.x} ${view.y} ${view.w} ${view.h}`);
+    const whole = view.w >= W;
+    root.classList.toggle('zoomed', !whole);
+    root.querySelector('[data-zoom="out"]').disabled = whole;
+    root.querySelector('[data-zoom="reset"]').disabled = whole;
+    root.querySelector('[data-zoom="in"]').disabled = view.w <= W / MAX_ZOOM;
+  }
+
+  // Zooms by `factor` and keeps the map point (x, y) at the same place on screen.
+  function zoom(factor, x = view.x + view.w / 2, y = view.y + view.h / 2) {
+    const w = Math.min(W, Math.max(W / MAX_ZOOM, view.w / factor));
+    const k = w / view.w;
+    view = { x: x - (x - view.x) * k, y: y - (y - view.y) * k, w, h: (w * H) / W };
+    show();
+  }
+
+  // Turns a place on the screen into a place on the drawing.
+  function point(clientX, clientY) {
+    const box = svg.getBoundingClientRect();
+    return [view.x + ((clientX - box.left) / box.width) * view.w, view.y + ((clientY - box.top) / box.height) * view.h];
+  }
+
+  root.querySelector('.zoom').addEventListener('click', (event) => {
+    const action = event.target.dataset.zoom;
+    if (action === 'in') zoom(2);
+    if (action === 'out') zoom(0.5);
+    if (action === 'reset') zoom(1 / MAX_ZOOM);
+  });
+  svg.addEventListener('dblclick', (event) => zoom(2, ...point(event.clientX, event.clientY)));
+  svg.addEventListener(
+    'wheel',
+    (event) => {
+      // Plain scrolling moves the page. A trackpad pinch arrives as Ctrl + scroll.
+      if (!event.ctrlKey && !event.metaKey) return;
+      event.preventDefault();
+      zoom(event.deltaY < 0 ? 1.25 : 0.8, ...point(event.clientX, event.clientY));
+    },
+    { passive: false },
+  );
+
+  const fingers = new Map();
+  let dragged = false;
+  let start = null;
+  let spread = 0;
+  const distance = () => {
+    const [a, b] = [...fingers.values()];
+    return Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
+  };
+
+  svg.addEventListener('pointerdown', (event) => {
+    fingers.set(event.pointerId, event);
+    if (fingers.size === 1) {
+      dragged = false;
+      start = event;
+    }
+    if (fingers.size === 2) spread = distance();
+  });
+  svg.addEventListener('pointermove', (event) => {
+    const before = fingers.get(event.pointerId);
+    if (!before) return hover(event);
+    fingers.set(event.pointerId, event);
+    if (fingers.size === 2) {
+      const [a, b] = [...fingers.values()];
+      const now = distance();
+      zoom(now / spread, ...point((a.clientX + b.clientX) / 2, (a.clientY + b.clientY) / 2));
+      spread = now;
+      dragged = true;
+    } else {
+      if (Math.hypot(event.clientX - start.clientX, event.clientY - start.clientY) > 4) dragged = true;
+      const box = svg.getBoundingClientRect();
+      view.x -= ((event.clientX - before.clientX) / box.width) * view.w;
+      view.y -= ((event.clientY - before.clientY) / box.height) * view.h;
+      show();
+    }
+    tip.hidden = true;
+  });
+  for (const type of ['pointerup', 'pointercancel']) {
+    window.addEventListener(type, (event) => fingers.delete(event.pointerId));
+  }
+
+  // ---- Hover label, for a mouse ----
+  function hover(event) {
+    const country = event.pointerType === 'mouse' && data[event.target.dataset.iso];
+    tip.hidden = !country;
+    if (!country) return;
+    const value = country.empty ? t.noData : root.dataset.metric === 'total' ? country.co2 : country.perPerson;
+    tip.textContent = `${country.name}: ${value}`;
+    const box = frame.getBoundingClientRect();
+    tip.style.left = `${Math.min(event.clientX - box.left + 12, box.width - tip.offsetWidth - 4)}px`;
+    tip.style.top = `${Math.max(event.clientY - box.top - tip.offsetHeight - 8, 4)}px`;
+  }
+  svg.addEventListener('pointerleave', () => (tip.hidden = true));
+
+  // ---- Choose a country ----
+  function choose(code) {
+    const country = data[code];
+    if (!country) return;
+    const shape = svg.querySelector(`[data-iso="${code}"]`);
+    outline.setAttribute('d', shape ? shape.getAttribute('d') : '');
+    select.value = country.empty ? '' : code;
+    root.querySelector('.hint').hidden = true;
+    facts.hidden = false;
+    field('name').textContent = country.name;
+    field('region').textContent = country.region ?? '';
+    const note = country.empty ? t.noDataNote : country.drawn ? '' : t.tooSmall;
+    field('note').textContent = note;
+    field('note').hidden = !note;
+    facts.querySelector('dl').hidden = Boolean(country.empty);
+    for (const name of ['co2', 'share', 'rank', 'perPerson', 'cumulative']) field(name).textContent = country[name] ?? '';
+    field('average').textContent = t.worldAverage;
+  }
+  svg.addEventListener('click', (event) => {
+    if (!dragged) choose(event.target.dataset.iso);
+  });
+  select.addEventListener('change', () => choose(select.value));
+
+  for (const radio of root.querySelectorAll('[name="metric"]')) {
+    radio.addEventListener('change', () => (root.dataset.metric = radio.value));
+  }
+</script>

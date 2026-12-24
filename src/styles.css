@@ -606,3 +606,296 @@ th {
     scroll-behavior: auto;
   }
 }
+
+/* ---------- Map page ---------- */
+
+.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.regions .bar-cell {
+  min-width: 9rem;
+  white-space: nowrap;
+}
+
+.regions .bar {
+  display: inline-block;
+  height: 0.7rem;
+  margin-right: 0.4rem;
+  max-width: calc(100% - 4.5rem);
+  background: var(--accent);
+  vertical-align: baseline;
+}
+
+.regions tfoot th,
+.regions tfoot td {
+  border-top: 1px solid var(--rule);
+  font-weight: 700;
+}
+
+.worldmap {
+  /* One blue, from light to dark: a higher group is darker. */
+  --g0: #cce3fd;
+  --g1: #84b9f3;
+  --g2: #338ced;
+  --g3: #1b64be;
+  --g4: #0e3d7e;
+  margin: 1.5rem 0;
+  font-family: var(--sans);
+}
+
+html:not(.js) .map-controls,
+html:not(.js) .zoom,
+html:not(.js) .zoom-hint,
+html:not(.js) .country {
+  display: none;
+}
+
+.map-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+  align-items: end;
+  font-size: 0.9375rem;
+}
+
+.metric {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+.metric legend,
+.pick span,
+.legend-title {
+  display: block;
+  padding: 0;
+  margin-bottom: 0.25rem;
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.metric label {
+  padding: 0.35rem 0;
+}
+
+.pick select {
+  font: inherit;
+  max-width: 100%;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.legend {
+  display: none;
+  margin-top: 1rem;
+  font-size: 0.8125rem;
+}
+
+.worldmap[data-metric='total'] .legend-total,
+.worldmap[data-metric='person'] .legend-person {
+  display: block;
+}
+
+.legend ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.legend li {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.swatch {
+  display: inline-block;
+  width: 0.85rem;
+  height: 0.85rem;
+  margin-right: 0.3rem;
+  vertical-align: -0.1rem;
+  border: 1px solid var(--rule);
+}
+
+.swatch.g0 { background: var(--g0); }
+.swatch.g1 { background: var(--g1); }
+.swatch.g2 { background: var(--g2); }
+.swatch.g3 { background: var(--g3); }
+.swatch.g4 { background: var(--g4); }
+.swatch.none {
+  background: repeating-linear-gradient(45deg, #e9e7e2 0 2px, #b9b6ae 2px 3px);
+}
+
+.map-frame {
+  position: relative;
+  margin-top: 0.75rem;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  overflow: hidden;
+}
+
+.map-frame svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.worldmap.zoomed svg {
+  touch-action: none;
+  cursor: grab;
+}
+
+.sphere {
+  fill: #f1f4f7;
+}
+
+.land {
+  fill: url(#no-data);
+  stroke: var(--bg);
+  stroke-width: 0.6;
+  vector-effect: non-scaling-stroke;
+  cursor: pointer;
+}
+
+.none-bg { fill: #e9e7e2; }
+.none-line { stroke: #b9b6ae; stroke-width: 1.5; }
+
+.worldmap[data-metric='total'] .land[data-total='0'],
+.worldmap[data-metric='person'] .land[data-person='0'] { fill: var(--g0); }
+.worldmap[data-metric='total'] .land[data-total='1'],
+.worldmap[data-metric='person'] .land[data-person='1'] { fill: var(--g1); }
+.worldmap[data-metric='total'] .land[data-total='2'],
+.worldmap[data-metric='person'] .land[data-person='2'] { fill: var(--g2); }
+.worldmap[data-metric='total'] .land[data-total='3'],
+.worldmap[data-metric='person'] .land[data-person='3'] { fill: var(--g3); }
+.worldmap[data-metric='total'] .land[data-total='4'],
+.worldmap[data-metric='person'] .land[data-person='4'] { fill: var(--g4); }
+
+.land:hover {
+  stroke: var(--text);
+  stroke-width: 1.2;
+}
+
+.outline {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.zoom {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.zoom button {
+  width: 2.25rem;
+  height: 2.25rem;
+  font: 1.15rem/1 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  cursor: pointer;
+}
+
+.zoom button:disabled {
+  color: var(--line);
+  cursor: default;
+}
+
+.tip {
+  position: absolute;
+  padding: 0.2rem 0.45rem;
+  font-size: 0.8125rem;
+  color: var(--bg);
+  background: var(--text);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.zoom-hint {
+  margin: 0.4rem 0 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+.country {
+  margin-top: 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  font-size: 0.9375rem;
+}
+
+.country .hint {
+  margin: 0;
+  color: var(--muted);
+}
+
+.country h3 {
+  margin: 0;
+  font: 700 1.25rem var(--serif);
+}
+
+.country .where {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.country .note {
+  margin: 0.5rem 0 0;
+}
+
+.country dl {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.35rem 1rem;
+  margin: 0.75rem 0 0;
+}
+
+.country dt {
+  color: var(--muted);
+}
+
+.country dd {
+  margin: 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.country dd small {
+  display: block;
+  color: var(--muted);
+}
+
+.all-countries summary {
+  cursor: pointer;
+  font-family: var(--sans);
+}
+
+.all-countries table {
+  font-size: 0.875rem;
+}

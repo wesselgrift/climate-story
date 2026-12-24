@@ -17,6 +17,8 @@ This folder is the one source for the site. The Claude Doc named in `BRIEF.md` i
 | `Climate hypotheses.xlsx` | The research base: hypotheses, evidence and EU policies. The method page shows the hypotheses, scores and sources from it, and offers the file as a download. |
 | `method.md`, `method.nl.md` | The text of the method page. `{placeholders}` are filled with counts from the Excel file. |
 | `research.nl.json` | Dutch text for the 28 hypotheses in the Excel file. |
+| `map.md`, `map.nl.md` | The text of the map page. |
+| `emissions.json` | CO2 emissions per region and country, from Our World in Data. Made by `npm run emissions`. Do not edit it by hand. |
 | `changelog.json` | The public changelog, in both languages. Newest entry first. |
 | `OPEN-POINTS.md` | Open points and proposed changes for the owner. |
 
@@ -26,6 +28,8 @@ The table in the essay section "Effects over time" must match `effects.json`. Th
 
 - `npm run dev`: preview at http://localhost:4321/climate-story/
 - `npm run export`: read the Excel file into `src/data/research.json` for the method page. `dev`, `build` and `check` run it first.
+- `npm run emissions`: download the newest CO2 emissions into `emissions.json`.
+- `npm run map`: download the country borders into `src/data/world-map.json`. Needed only when borders or country names change.
 - `npm run check`: compare both languages, then build. Run it before every commit.
 - `npm run links`: list source links that do not answer.
 - "look for updates": the skill in `.claude/skills/look-for-updates/`.

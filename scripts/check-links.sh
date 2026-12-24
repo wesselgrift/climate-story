@@ -4,7 +4,7 @@
 # Run with: npm run links
 cd "$(dirname "$0")/.."
 {
-  grep -ohE 'https?://[^ )"]+' essay.md effects.json
+  grep -ohE 'https?://[^ )"]+' essay.md effects.json method.md map.md
   unzip -p "Climate hypotheses.xlsx" 'xl/worksheets/_rels/*.rels' 2>/dev/null |
     grep -oE 'Target="https?://[^"]+"' | sed -E 's/^Target="//; s/"$//; s/&amp;/\&/g'
 } | grep -v 'claude.ai/artifact' | sort -u |

@@ -1,0 +1,39 @@
+# CO2-uitstoot op de kaart
+
+Waar komt de CO2 vandaan? Deze pagina toont de uitstoot van {year}, per werelddeel en per land. In dat jaar stootte de wereld {world} miljoen ton CO2 uit.
+
+## Wat de getallen tellen
+
+- Ze tellen CO2 uit het verbranden van kolen, olie en gas, en uit de industrie.
+- Ze tellen geen CO2 uit het kappen van bos en andere veranderingen in landgebruik.
+- Ze tellen geen andere broeikasgassen, zoals methaan. Het essay geeft het aandeel van de EU in alle broeikasgassen, dus dat getal is anders.
+- De dataset heeft een aparte telling die uitstoot verplaatst naar het land waar goederen worden gebruikt. Deze pagina toont die telling niet.
+
+## Per werelddeel
+
+Een werelddeel met veel mensen stoot meer uit. Daarom toont de tabel ook de uitstoot per persoon.
+
+<!-- regions -->
+
+Vliegtuigen en schepen tussen landen horen bij geen werelddeel. Ze hebben hun eigen rijen.
+
+## Per land
+
+De kaart heeft twee weergaven. Het totaal laat zien welke landen het meest uitstoten. Het getal per persoon laat zien waar één inwoner het meest uitstoot. Elke weergave verbergt wat de andere laat zien, dus bekijk ze allebei.
+
+De kleuren tonen groepen landen, geen exacte waarden. Kies een land om zijn getallen te zien.
+
+<!-- map -->
+
+"Aandeel in alle CO2 tot nu toe" telt elk jaar in de dataset op. CO2 blijft lang in de lucht, dus oude uitstoot telt nog mee.
+
+## Alle landen
+
+<!-- table -->
+
+## Bron
+
+- De getallen komen van [Our World in Data](https://github.com/owid/co2-data), dat het [Global Carbon Budget](https://globalcarbonbudget.org/) gebruikt. De gegevens zijn vrij te gebruiken onder de [CC BY 4.0-licentie](https://creativecommons.org/licenses/by/4.0/). Het [codeboek](https://github.com/owid/co2-data/blob/master/owid-co2-codebook.csv) legt elk getal uit.
+- De werelddelen zijn die van Our World in Data.
+- De grenzen komen van [Natural Earth](https://www.naturalearthdata.com/), dat tot het publieke domein hoort. Ze zijn vereenvoudigd. Ze zijn geen uitspraak over betwiste gebieden.
+- De gegevens zijn gedownload op {fetched}.

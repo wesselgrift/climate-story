@@ -2,7 +2,7 @@
 import research from '../data/research.json';
 import nl from '../../research.nl.json';
 import Layout from './Layout.astro';
-import { loadMethod } from '../lib/method.js';
+import { loadText } from '../lib/method.js';
 import { PAGES, UI } from '../lib/i18n.js';
 
 const { lang } = Astro.props;
@@ -11,7 +11,8 @@ const t = UI[lang].method;
 const tr = { nl }[lang];
 const base = import.meta.env.BASE_URL;
 
-const { title, before, after } = loadMethod(lang, {
+const FILES = { en: 'method.md', nl: 'method.nl.md' };
+const { title, parts } = loadText(FILES[lang], {
   hypotheses: research.hypotheses,
   sources: research.sources,
   supports: research.stance.Supports,
@@ -35,7 +36,7 @@ const groups = research.groups.map((g) => ({
 <Layout lang={lang} page="method" title={title} description={t.description}>
   <main class="method">
     <h1>{title}</h1>
-    <Fragment set:html={before} />
+    <Fragment set:html={parts[0]} />
 
     {
       groups.map((group) => (
@@ -87,6 +88,6 @@ const groups = research.groups.map((g) => ({
       ))
     }
 
-    <Fragment set:html={after} />
+    <Fragment set:html={parts[1]} />
   </main>
 </Layout>
