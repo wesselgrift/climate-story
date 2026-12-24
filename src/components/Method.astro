@@ -1,0 +1,92 @@
+---
+import research from '../data/research.json';
+import nl from '../../research.nl.json';
+import Layout from './Layout.astro';
+import { loadMethod } from '../lib/method.js';
+import { PAGES, UI } from '../lib/i18n.js';
+
+const { lang } = Astro.props;
+const t = UI[lang].method;
+// English text comes from the Excel file. Other languages overlay their own text.
+const tr = { nl }[lang];
+const base = import.meta.env.BASE_URL;
+
+const { title, before, after } = loadMethod(lang, {
+  hypotheses: research.hypotheses,
+  sources: research.sources,
+  supports: research.stance.Supports,
+  challenges: research.stance.Challenges,
+  mixed: research.stance.Mixed,
+  retracted: research.stance.Retracted,
+  depth: research.read['Read in depth'],
+  data: research.read['Data analysed'],
+  summary: research.read['Abstract or summary'],
+  via: research.read['Via another paper'],
+  changelog: `${base}${PAGES.essay[lang]}#changelog`,
+  download: `${base}climate-hypotheses.xlsx`,
+});
+
+const groups = research.groups.map((g) => ({
+  title: tr?.groups[g.title] ?? g.title,
+  hypotheses: g.hypotheses.map((h) => ({ ...h, ...tr?.hypotheses[h.number] })),
+}));
+---
+
+<Layout lang={lang} page="method" title={title} description={t.description}>
+  <main class="method">
+    <h1>{title}</h1>
+    <Fragment set:html={before} />
+
+    {
+      groups.map((group) => (
+        <>
+          <h3 class="group">{group.title}</h3>
+          {group.hypotheses.map((h) => (
+            <details class="hypothesis" id={`h-${h.number}`}>
+              <summary>
+                <span class="number">{h.number}</span>
+                <span class="claim">{h.text}</span>
+                <span class="scores">
+                  {t.score} {h.score} · {t.chain} {h.chainScore}
+                </span>
+              </summary>
+              <dl>
+                <dt>{t.buildsOn}</dt>
+                <dd>
+                  {h.buildsOn.length === 0
+                    ? t.nothing
+                    : h.buildsOn.map((n, i) => (
+                        <>
+                          {i > 0 && ', '}
+                          <a href={`#h-${n}`}>{t.hypothesis} {n}</a>
+                        </>
+                      ))}
+                </dd>
+                <dt>{t.test}</dt>
+                <dd>{h.test}</dd>
+                <dt>{t.conclude}</dt>
+                <dd>{h.conclude}</dd>
+                <dt>{t.cannot}</dt>
+                <dd>{h.cannot}</dd>
+                <dt>{t.sources}</dt>
+                <dd>
+                  <ul>
+                    {h.sources.map((s) => (
+                      <li>
+                        <strong>{t.stance[s.stance] ?? s.stance}.</strong> <a href={s.url}>{s.title}</a>
+                        {s.year && ` (${s.year})`}
+                        <span class="read">{t.read[s.read] ?? s.read}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+          ))}
+        </>
+      ))
+    }
+
+    <Fragment set:html={after} />
+  </main>
+</Layout>

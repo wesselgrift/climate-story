@@ -77,21 +77,30 @@ summary {
   cursor: pointer;
 }
 
-/* Language switch */
-.languages {
+/* Top bar: pages on the left, languages on the right */
+.topbar {
   display: flex;
-  justify-content: flex-end;
-  gap: 0.25rem;
+  justify-content: space-between;
+  gap: 1rem;
   font: 0.875rem var(--sans);
 }
 
-.languages a,
-.languages span {
+.topbar nav {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.topbar a,
+.topbar span {
   display: inline-block;
   padding: 0.6rem 0.5rem;
 }
 
-.languages span {
+.topbar nav:first-child > :first-child {
+  padding-left: 0;
+}
+
+.topbar span {
   font-weight: 700;
   border-bottom: 2px solid var(--text);
 }
@@ -168,6 +177,102 @@ td {
 
 th {
   background: var(--tint);
+}
+
+/* ---------- Method page ---------- */
+
+.method .group {
+  font: 0.6875rem var(--sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 2rem 0 0.5rem;
+}
+
+.hypothesis {
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 0.5rem;
+}
+
+.group + .hypothesis {
+  border-top: 1px solid var(--line);
+}
+
+.hypothesis summary {
+  display: grid;
+  grid-template-columns: 1.75rem minmax(0, 1fr) 1.25rem;
+  padding: 0.75rem 0;
+  list-style: none;
+}
+
+/* Plus and minus show that the item opens and closes. */
+.hypothesis summary::after {
+  content: '+';
+  grid-column: 3;
+  grid-row: 1;
+  text-align: right;
+  color: var(--muted);
+  font: 1.1rem/1.5 var(--sans);
+}
+
+.hypothesis[open] summary::after {
+  content: '\2212';
+}
+
+.hypothesis summary::-webkit-details-marker {
+  display: none;
+}
+
+.hypothesis .number {
+  color: var(--muted);
+  font: 0.875rem/1.9 var(--sans);
+}
+
+.hypothesis .claim {
+  font-weight: 700;
+}
+
+.hypothesis .scores {
+  grid-column: 2;
+  color: var(--muted);
+  font: 0.8125rem var(--sans);
+}
+
+.hypothesis[open] summary {
+  padding-bottom: 0.25rem;
+}
+
+.hypothesis dl {
+  margin: 0 0 1rem 1.75rem;
+  font: 0.9375rem/1.5 var(--sans);
+}
+
+.hypothesis dt {
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 0.75rem;
+}
+
+.hypothesis dd {
+  margin: 0.15rem 0 0;
+}
+
+.hypothesis ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.hypothesis li {
+  margin: 0.4rem 0;
+  overflow-wrap: anywhere;
+}
+
+.hypothesis .read {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8125rem;
 }
 
 /* ---------- Effects over time ---------- */

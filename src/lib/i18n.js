@@ -1,7 +1,10 @@
 // Interface text per language. The essay and the effects have their own files.
-export const LANGS = {
-  en: { name: 'English', path: '' },
-  nl: { name: 'Nederlands', path: 'nl/' },
+export const LANGS = { en: 'English', nl: 'Nederlands' };
+
+// Where each page lives, per language. Paths are relative to the site base.
+export const PAGES = {
+  essay: { en: '', nl: 'nl/' },
+  method: { en: 'method/', nl: 'nl/methode/' },
 };
 
 export const UI = {
@@ -9,6 +12,26 @@ export const UI = {
     description:
       'What is known, what is uncertain and what is unknown about climate change, with a time slider of expected effects.',
     language: 'Language',
+    nav: { label: 'Pages', essay: 'Essay', method: 'Method' },
+    method: {
+      description: 'How the essay was researched: a chain of hypotheses, scores, sources and limits.',
+      score: 'Score',
+      chain: 'Chain score',
+      buildsOn: 'Builds on',
+      nothing: 'Nothing. This is a starting point.',
+      hypothesis: 'hypothesis',
+      test: 'How to test it, and when it is wrong',
+      conclude: 'What you can conclude',
+      cannot: 'What you cannot conclude',
+      sources: 'Sources',
+      stance: { Supports: 'Supports', Challenges: 'Challenges', Mixed: 'Mixed', Retracted: 'Withdrawn' },
+      read: {
+        'Abstract or summary': 'read as summary',
+        'Read in depth': 'read in depth',
+        'Via another paper': 'known via another paper',
+        'Data analysed': 'data analysed',
+      },
+    },
     contents: 'Contents',
     changelog: 'Changelog',
     changelogNote: 'Every change to the text or the numbers on this site, newest first.',
@@ -60,6 +83,26 @@ export const UI = {
     description:
       'Wat bekend is, wat onzeker is en wat onbekend is over klimaatverandering, met een tijdschuif van verwachte effecten.',
     language: 'Taal',
+    nav: { label: "Pagina's", essay: 'Essay', method: 'Methode' },
+    method: {
+      description: 'Hoe het essay is onderzocht: een ketting van hypothesen, scores, bronnen en grenzen.',
+      score: 'Score',
+      chain: 'Kettingscore',
+      buildsOn: 'Bouwt voort op',
+      nothing: 'Niets. Dit is een beginpunt.',
+      hypothesis: 'hypothese',
+      test: 'Hoe je het toetst, en wanneer het fout is',
+      conclude: 'Wat je kunt concluderen',
+      cannot: 'Wat je niet kunt concluderen',
+      sources: 'Bronnen',
+      stance: { Supports: 'Steunt', Challenges: 'Spreekt tegen', Mixed: 'Gemengd', Retracted: 'Ingetrokken' },
+      read: {
+        'Abstract or summary': 'gelezen als samenvatting',
+        'Read in depth': 'grondig gelezen',
+        'Via another paper': 'bekend via ander onderzoek',
+        'Data analysed': 'data geanalyseerd',
+      },
+    },
     contents: 'Inhoud',
     changelog: 'Wijzigingen',
     changelogNote: 'Elke wijziging in de tekst of de getallen op deze site, de nieuwste eerst.',

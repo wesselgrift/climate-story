@@ -1,0 +1,178 @@
+{
+  "note": "Dutch text for the hypotheses in 'Climate hypotheses.xlsx'. Keys are hypothesis numbers. Scores, links and source titles come from the Excel file.",
+  "groups": {
+    "THE CAUSE: from CO2 to warming": "DE OORZAAK: van CO2 naar opwarming",
+    "THE PHYSICAL EFFECTS: from warming to sea, ice and weather": "DE FYSIEKE EFFECTEN: van opwarming naar zee, ijs en weer",
+    "THE EFFECTS ON NATURE AND PEOPLE": "DE EFFECTEN OP NATUUR EN MENSEN"
+  },
+  "hypotheses": {
+    "1": {
+      "text": "Er zit meer CO2 in onze atmosfeer dan voor de industrie.",
+      "test": "Meet de lucht van vandaag en vergelijk die met oude lucht die in ijs zit opgesloten. Fout als de waarden gelijk zijn.",
+      "conclude": "CO2 ging van ongeveer 280 naar ongeveer 427 ppm. Dit is een meting.",
+      "cannot": "Het zegt nog niets over de oorzaak of het effect."
+    },
+    "2": {
+      "text": "Mensen zijn de oorzaak van die stijging.",
+      "test": "Tel op wat wij uitstoten en wat er in de lucht bijkomt. Controleer de chemische vingerafdruk. Fout als de natuur meer uitstoot dan ze opneemt.",
+      "conclude": "Wij stoten meer dan twee keer zoveel uit als er in de lucht blijft, dus de natuur neemt netto op.",
+      "cannot": "Je kunt niet elk molecuul volgen. De verdeling tussen fossiele brandstof en landgebruik is minder precies."
+    },
+    "3": {
+      "text": "CO2 neemt warmtestraling op.",
+      "test": "Test het in een lab. Fout als warmte door CO2 heen gaat zoals door stikstof.",
+      "conclude": "Dit is een natuurkundige eigenschap, bekend sinds halverwege de negentiende eeuw. Sceptische natuurkundigen komen op dezelfde getallen.",
+      "cannot": "Een labtest vertelt niet hoe groot het effect in de echte atmosfeer is."
+    },
+    "4": {
+      "text": "Meer CO2 houdt meetbaar meer warmte vast in de echte atmosfeer.",
+      "test": "Meet de warmtestraling vanaf de grond en vanuit de ruimte door de tijd. Fout als er niets verandert bij de golflengten van CO2.",
+      "conclude": "Instrumenten in het veld zagen het effect groeien. De planeet neemt meer warmte op dan ze verliest.",
+      "cannot": "De sprong in de laatste jaren is groter dan modellen verwachtten. De volledige reden is niet bekend."
+    },
+    "5": {
+      "text": "De aarde warmt op.",
+      "test": "Vergelijk thermometers, satellieten, oceanen en ijs. Fout als ze het oneens zijn over de richting.",
+      "conclude": "Elke onafhankelijke methode laat opwarming zien, ook die van sceptici.",
+      "cannot": "De precieze snelheid verschilt per dataset: 0,16 tot 0,21 °C per tien jaar."
+    },
+    "6": {
+      "text": "Mensen veroorzaakten het grootste deel van de opwarming sinds 1950.",
+      "test": "Vergelijk het patroon met andere oorzaken. Een fellere zon zou ook de bovenste lucht opwarmen. Fout als de bovenste lucht ook opwarmde.",
+      "conclude": "De bovenste lucht koelde af, de zon werd niet sterker, en het vasthouden van warmte is gemeten.",
+      "cannot": "Een grafiek die past is op zichzelf geen bewijs. Het precieze menselijke aandeel hangt deels af van modellen."
+    },
+    "7": {
+      "text": "Het klimaatsysteem versterkt de eerste opwarming.",
+      "test": "Meet hoe waterdamp en wolken op warmte reageren. Fout als ze de opwarming opheffen.",
+      "conclude": "Waterdamp versterkt duidelijk. Alle terugkoppelingen samen doen dat zeer waarschijnlijk ook.",
+      "cannot": "Wolken alleen zijn niet uitgemaakt. Satellietgegevens kunnen hun richting nog niet bevestigen."
+    },
+    "8": {
+      "text": "Een verdubbeling van CO2 warmt de aarde ongeveer 2 tot 4 °C op.",
+      "test": "Combineer natuurkunde, gemeten opwarming en klimaten uit het verleden. Fout als ze onder de 2 of boven de 4 wijzen.",
+      "conclude": "Het meeste bewijs ligt tussen 2 en 4 °C, ook het werk van sceptici.",
+      "cannot": "We weten niet of het 2,2 of 3,5 is. Dat verschil maakt veel uit voor beleid."
+    },
+    "9": {
+      "text": "CO2 hielp ook in het verre verleden klimaatverandering aan te drijven.",
+      "test": "Vergelijk de timing van CO2 en temperatuur in oude reeksen. Fout als CO2 altijd later kwam en de opwarming daarna niet doorging.",
+      "conclude": "Veranderingen in de baan van de aarde begonnen de opwarming. CO2 versterkte en verspreidde die daarna zeer waarschijnlijk.",
+      "cannot": "IJskernen bewijzen niet dat CO2 opwarming begint. Ze zijn niet het belangrijkste bewijs voor vandaag."
+    },
+    "10": {
+      "text": "De oceanen nemen de extra warmte op.",
+      "test": "Meet de temperatuur van de oceaan op diepte. Fout als de warmte niet toeneemt.",
+      "conclude": "De oceaan geeft het meest stabiele signaal van allemaal. Hij blijft opwarmen.",
+      "cannot": "Oudere gegevens zijn schaars, vooral in het zuiden en op diepte."
+    },
+    "11": {
+      "text": "Onze CO2 maakt de oceanen zuurder.",
+      "test": "Meet de pH door de tijd. Fout als de pH gelijk blijft.",
+      "conclude": "Dit volgt direct uit CO2, ook zonder enige opwarming.",
+      "cannot": "Het vertelt niet hoeveel het zeeleven lijdt. Zie hypothese 23."
+    },
+    "12": {
+      "text": "Gletsjers en ijskappen verliezen ijs.",
+      "test": "Weeg het ijs met satellieten en controleer het in het veld. Fout als het totaal stabiel is.",
+      "conclude": "Het ijsverlies is groot en versnelt.",
+      "cannot": "Oost-Antarctica is onzeker. De onderzoeken hier meten het verlies, niet het menselijke aandeel."
+    },
+    "13": {
+      "text": "De zeespiegelstijging versnelt.",
+      "test": "Vergelijk satellieten en getijdenmeters. Fout als het tempo constant is.",
+      "conclude": "Het wereldwijde tempo is sinds 1993 ongeveer verdubbeld.",
+      "cannot": "Eén lokale meter kan het niet laten zien. Het tempo in 2100 is nog zeer onzeker."
+    },
+    "14": {
+      "text": "Hittegolven komen vaker voor en zijn sterker.",
+      "test": "Tel hitte-extremen door de tijd. Fout als er geen trend is.",
+      "conclude": "Het duidelijkste verband van alle weersextremen.",
+      "cannot": "Je kunt niet zeggen dat opwarming de enige oorzaak van één hittegolf was."
+    },
+    "15": {
+      "text": "Zware regen wordt zwaarder.",
+      "test": "Vergelijk de jaarlijkse maximale regen met de temperatuur. Fout als er geen verband is.",
+      "conclude": "Ongeveer 7% meer per graad, zoals de natuurkunde voorspelt. Ook in Nederland gezien.",
+      "cannot": "De meeste zware regen was er toch gekomen. Meer regen betekent niet altijd meer overstromingen."
+    },
+    "16": {
+      "text": "Droogtes worden erger.",
+      "test": "Vergelijk regen, verdamping en bodemvocht. Fout als ze geen verandering laten zien.",
+      "conclude": "Warme lucht trekt in veel gebieden meer water uit de bodem.",
+      "cannot": "Je kunt niet beweren dat alle droogtes erger zijn. De definitie bepaalt het antwoord."
+    },
+    "17": {
+      "text": "Een groter deel van de orkanen is zeer sterk.",
+      "test": "Gebruik één consistente satellietreeks. Fout als het aandeel vlak is.",
+      "conclude": "Waarschijnlijk waar voor de laatste 40 jaar. De regen bij orkanen is duidelijk zwaarder.",
+      "cannot": "Er zijn niet meer orkanen. Oudere reeksen laten geen lange stijging in de Atlantische Oceaan zien."
+    },
+    "18": {
+      "text": "Klimaatverandering maakt extreme bosbranden algemener.",
+      "test": "Vergelijk brandgevaarlijk weer, brandintensiteit en verbrand gebied. Fout als landgebruik alleen het verklaart.",
+      "conclude": "Waar voor noordelijke bossen en naaldbossen, waar hitte het hout uitdroogt.",
+      "cannot": "In de wereld als geheel verbrandt minder gebied. Ontsteking en bosbeheer tellen ook mee."
+    },
+    "19": {
+      "text": "Er zijn meer stormen, tornado's en hagel door klimaatverandering.",
+      "test": "Tel ze in lange, consistente reeksen. Fout als er geen trend is.",
+      "conclude": "Geen bewijs voor Nederland. De wereldwijde reeksen zijn te slecht.",
+      "cannot": "Je kunt niet zeggen dat er niets verandert. Stormen brengen wel meer regen."
+    },
+    "20": {
+      "text": "De Atlantische stroming (AMOC) stort deze eeuw in.",
+      "test": "Meet de stroming en test die in veel modellen. Fout als ze alleen verzwakt.",
+      "conclude": "Een verzwakking is waarschijnlijk. Een volledige stop deze eeuw is mogelijk maar onwaarschijnlijk.",
+      "cannot": "Niemand kan een datum geven. Een kleine kans betekent geen kleine schade."
+    },
+    "21": {
+      "text": "Extra CO2 laat planten meer groeien.",
+      "test": "Meet het bladoppervlak vanuit de ruimte en test planten in het veld. Fout als er geen verandering is.",
+      "conclude": "Een echt voordeel dat vaak buiten het nieuws blijft.",
+      "cannot": "Het wordt kleiner. Meer bladeren betekent niet meer voedsel."
+    },
+    "22": {
+      "text": "Opwarming verlaagt de oogsten.",
+      "test": "Vergelijk oogsten in warme en koele jaren, en op verwarmde velden. Fout als de oogsten niet dalen.",
+      "conclude": "Hitte alleen schaadt maïs en tarwe. De verliezen zijn groter in warme gebieden.",
+      "cannot": "Echte oogsten hangen ook af van zaad, water, kunstmest en CO2. Een verlies vergeleken met 'geen opwarming' is geen daling ten opzichte van vandaag."
+    },
+    "23": {
+      "text": "Zuurder water schaadt het zeeleven.",
+      "test": "Test soorten in zulk water en herhaal de onderzoeken. Fout als de effecten bij herhaling verdwijnen.",
+      "conclude": "Dieren die een schelp bouwen lopen risico. De chemie is duidelijk.",
+      "cannot": "Beweringen over verwarde vissen waren overdreven. Effecten op hele ecosystemen zijn onbekend."
+    },
+    "24": {
+      "text": "Opwarming verplaatst soorten en verhoogt het risico op uitsterven.",
+      "test": "Volg door de tijd waar soorten leven. Fout als de verplaatsing willekeurig is.",
+      "conclude": "Soorten trekken inderdaad naar koelere plekken.",
+      "cannot": "Tot nu toe zijn heel weinig uitstervingen bewezen. Verlies van leefgebied is vaak de grotere oorzaak."
+    },
+    "25": {
+      "text": "Opwarming heeft het totale aantal doden door temperatuur tot nu toe verhoogd.",
+      "test": "Tel hitte- en koudedoden samen. Fout als minder koudedoden zwaarder wegen dan extra hittedoden.",
+      "conclude": "Het aantal hittedoden stijgt, maar het aantal koudedoden daalde sterker. Het nettoaantal ging omlaag.",
+      "cannot": "Het zegt niet dat opwarming goed is. Bij sterke opwarming kan de balans omslaan, eerst in warme, arme landen."
+    },
+    "26": {
+      "text": "Klimaatverandering heeft de schade door rampen verhoogd, na correctie voor de groei van bevolking en welvaart.",
+      "test": "Corrigeer de schade voor groei en zoek naar een trend. Fout als de trend verdwijnt.",
+      "conclude": "Het grootste deel van de stijging in schade komt door meer mensen en bezit op riskante plekken.",
+      "cannot": "Een vlakke trend bewijst niet dat het klimaateffect nul is. Betere bescherming kan het verbergen."
+    },
+    "27": {
+      "text": "Klimaatverandering kost in 2050 meer dan 10% van het wereldinkomen.",
+      "test": "Vergelijk onderzoeken met verschillende methoden. Fout als de meeste veel minder vinden.",
+      "conclude": "De schade is zeer waarschijnlijk per saldo negatief en het grootst voor arme landen.",
+      "cannot": "Geen enkel getal is betrouwbaar. De bekendste hoge schatting is ingetrokken."
+    },
+    "28": {
+      "text": "Klimaatverandering verhoogt het risico op oorlog.",
+      "test": "Vergelijk conflicten met klimaatschokken. Fout als andere oorzaken alles verklaren.",
+      "conclude": "Het kan druk toevoegen waar een land al kwetsbaar is.",
+      "cannot": "Je kunt een oorlog geen 'klimaatoorlog' noemen. Politiek en armoede wegen veel zwaarder."
+    }
+  }
+}

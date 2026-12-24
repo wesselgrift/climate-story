@@ -1,93 +1,67 @@
 ---
-import '../styles.css';
-import Effects from './Effects.astro';
-import { loadEssay } from '../lib/essay.js';
 import { marked } from 'marked';
 import changelog from '../../changelog.json';
-import { LANGS, UI } from '../lib/i18n.js';
+import Effects from './Effects.astro';
+import Layout from './Layout.astro';
+import { loadEssay } from '../lib/essay.js';
+import { UI } from '../lib/i18n.js';
 
 const { lang } = Astro.props;
 const t = UI[lang];
 const { title, intro, sections } = loadEssay(lang);
-const url = (code) => import.meta.env.BASE_URL + LANGS[code].path;
 
 const entries = [...changelog].sort((a, b) => b.date.localeCompare(a.date));
 const longDate = (date) =>
   new Date(date).toLocaleDateString(t.dateLocale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
 
-<!doctype html>
-<html lang={lang}>
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
-    <meta name="description" content={t.description} />
-    {Object.keys(LANGS).map((code) => <link rel="alternate" hreflang={code} href={url(code)} />)}
-    <script is:inline>
-      document.documentElement.classList.add('js');
-    </script>
-  </head>
-  <body>
-    <nav class="languages" aria-label={t.language}>
-      {
-        Object.entries(LANGS).map(([code, { name }]) =>
-          code === lang ? (
-            <span aria-current="true">{name}</span>
+<Layout lang={lang} page="essay" title={title} description={t.description}>
+  <header>
+    <h1>{title}</h1>
+    <Fragment set:html={intro} />
+  </header>
+
+  <nav class="contents" aria-label={t.contents}>
+    <details>
+      <summary>{t.contents}</summary>
+      <ol>
+        {sections.map((s) => <li><a href={`#${s.id}`}>{s.heading}</a></li>)}
+        <li><a href="#changelog">{t.changelog}</a></li>
+      </ol>
+    </details>
+  </nav>
+
+  <main>
+    {
+      sections.map((s) => (
+        <section id={s.id}>
+          <h2>{s.heading}</h2>
+          {s.effects ? (
+            <>
+              <Fragment set:html={s.before} />
+              <Effects lang={lang} />
+              <Fragment set:html={s.after} />
+            </>
           ) : (
-            <a href={url(code)} lang={code} hreflang={code}>{name}</a>
-          ),
-        )
-      }
-    </nav>
+            <Fragment set:html={s.html} />
+          )}
+        </section>
+      ))
+    }
 
-    <header>
-      <h1>{title}</h1>
-      <Fragment set:html={intro} />
-    </header>
-
-    <nav class="contents" aria-label={t.contents}>
-      <details>
-        <summary>{t.contents}</summary>
-        <ol>
-          {sections.map((s) => <li><a href={`#${s.id}`}>{s.heading}</a></li>)}
-          <li><a href="#changelog">{t.changelog}</a></li>
-        </ol>
-      </details>
-    </nav>
-
-    <main>
+    <section id="changelog" class="changelog">
+      <h2>{t.changelog}</h2>
+      <p>{t.changelogNote}</p>
       {
-        sections.map((s) => (
-          <section id={s.id}>
-            <h2>{s.heading}</h2>
-            {s.effects ? (
-              <>
-                <Fragment set:html={s.before} />
-                <Effects lang={lang} />
-                <Fragment set:html={s.after} />
-              </>
-            ) : (
-              <Fragment set:html={s.html} />
-            )}
-          </section>
+        entries.map((entry) => (
+          <>
+            <h3><time datetime={entry.date}>{longDate(entry.date)}</time></h3>
+            <ul>
+              {entry[lang].map((line) => <li set:html={marked.parseInline(line)} />)}
+            </ul>
+          </>
         ))
       }
-
-      <section id="changelog" class="changelog">
-        <h2>{t.changelog}</h2>
-        <p>{t.changelogNote}</p>
-        {
-          entries.map((entry) => (
-            <>
-              <h3><time datetime={entry.date}>{longDate(entry.date)}</time></h3>
-              <ul>
-                {entry[lang].map((line) => <li set:html={marked.parseInline(line)} />)}
-              </ul>
-            </>
-          ))
-        }
-      </section>
-    </main>
-  </body>
-</html>
+    </section>
+  </main>
+</Layout>

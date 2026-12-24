@@ -21,7 +21,7 @@ const TABLE_LINE = /^(\||<!-- effects-table -->)/;
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 // Wide tables scroll sideways on a phone.
-const html = (md) =>
+export const html = (md) =>
   marked
     .parse(md)
     .replace(/<table>/g, '<div class="table-scroll"><table>')

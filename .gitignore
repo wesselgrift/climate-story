@@ -3,3 +3,5 @@ dist
 .astro
 .venv
 .DS_Store
+src/data/research.json
+public/climate-hypotheses.xlsx

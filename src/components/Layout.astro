@@ -1,0 +1,50 @@
+---
+import '../styles.css';
+import { LANGS, PAGES, UI } from '../lib/i18n.js';
+
+const { lang, page, title, description } = Astro.props;
+const t = UI[lang];
+const url = (name, code) => import.meta.env.BASE_URL + PAGES[name][code];
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {Object.keys(LANGS).map((code) => <link rel="alternate" hreflang={code} href={url(page, code)} />)}
+    <script is:inline>
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+  <body>
+    <div class="topbar">
+      <nav aria-label={t.nav.label}>
+        {
+          Object.keys(PAGES).map((name) =>
+            name === page ? (
+              <span aria-current="page">{t.nav[name]}</span>
+            ) : (
+              <a href={url(name, lang)}>{t.nav[name]}</a>
+            ),
+          )
+        }
+      </nav>
+      <nav aria-label={t.language}>
+        {
+          Object.entries(LANGS).map(([code, name]) =>
+            code === lang ? (
+              <span aria-current="true">{name}</span>
+            ) : (
+              <a href={url(page, code)} lang={code} hreflang={code}>{name}</a>
+            ),
+          )
+        }
+      </nav>
+    </div>
+
+    <slot />
+  </body>
+</html>

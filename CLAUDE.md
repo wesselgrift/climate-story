@@ -14,7 +14,9 @@ This folder is the one source for the site. The Claude Doc named in `BRIEF.md` i
 | `essay.nl.md` | The Dutch essay. Same paragraphs, links and numbers as `essay.md`. It has `<!-- effects-table -->` where the English file has the effects table. |
 | `effects.json` | The slider: stops, effects, numbers, certainty, scenario, source links. |
 | `effects.nl.json` | Dutch text for each effect. Numbers and links stay in `effects.json`. |
-| `Climate hypotheses.xlsx` | The research base: hypotheses, evidence and EU policies. Not shown on the site. |
+| `Climate hypotheses.xlsx` | The research base: hypotheses, evidence and EU policies. The method page shows the hypotheses, scores and sources from it, and offers the file as a download. |
+| `method.md`, `method.nl.md` | The text of the method page. `{placeholders}` are filled with counts from the Excel file. |
+| `research.nl.json` | Dutch text for the 28 hypotheses in the Excel file. |
 | `changelog.json` | The public changelog, in both languages. Newest entry first. |
 | `OPEN-POINTS.md` | Open points and proposed changes for the owner. |
 
@@ -23,6 +25,7 @@ The table in the essay section "Effects over time" must match `effects.json`. Th
 ## Commands
 
 - `npm run dev`: preview at http://localhost:4321/climate-story/
+- `npm run export`: read the Excel file into `src/data/research.json` for the method page. `dev`, `build` and `check` run it first.
 - `npm run check`: compare both languages, then build. Run it before every commit.
 - `npm run links`: list source links that do not answer.
 - "look for updates": the skill in `.claude/skills/look-for-updates/`.

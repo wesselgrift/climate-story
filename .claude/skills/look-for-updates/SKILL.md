@@ -57,9 +57,10 @@ Write held findings in `OPEN-POINTS.md` under "Proposed changes", with the date,
 1. Update `essay.md` and `effects.json`. Change only the sentences and fields that the finding touches.
 2. Update the same places in `essay.nl.md` and `effects.nl.json`. Use Dutch number format, such as 2,8 and 250.000.
 3. Update `Climate hypotheses.xlsx`: add or correct the row in "Evidence" or "EU policies". Keep the formulas. Use `openpyxl` in `.venv` (create it if it is missing). Never load the file with `data_only=True` and save it.
-4. If any content changed, set the snapshot date at the top of `essay.md` and `essay.nl.md`, and `snapshot` in `effects.json`, to today.
-5. Add one entry at the top of `changelog.json` for today. Write one line for each change, in `en` and in `nl`, in the same order. Each line says what changed, from which value to which value, and links the source: `"Warming by 2100 under today's policies: 2.8 °C became 2.7 °C ([UN emissions report 2027](https://…))."`
-6. If nothing changed, change no file and add no changelog entry.
+4. If you changed a hypothesis text in the Excel file, or added one, update `research.nl.json` too. The method page reads both.
+5. If any content changed, set the snapshot date at the top of `essay.md` and `essay.nl.md`, and `snapshot` in `effects.json`, to today.
+6. Add one entry at the top of `changelog.json` for today. Write one line for each change, in `en` and in `nl`, in the same order. Each line says what changed, from which value to which value, and links the source: `"Warming by 2100 under today's policies: 2.8 °C became 2.7 °C ([UN emissions report 2027](https://…))."`
+7. If nothing changed, change no file and add no changelog entry.
 
 ## 5. Check
 

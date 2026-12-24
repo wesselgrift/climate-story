@@ -80,6 +80,14 @@ These sites refuse scripts (403 or 503) or gave an unclear answer (202, 302). Th
 - https://www.research.unipd.it/retrieve/dcbb2c2e-5c89-48b9-9921-0cacb46b68a1/1-s2.0-S1051137725000166-main.pdf (403)
 - https://www.weforum.org/stories/2020/07/climate-change-equilibrium-climate-sensitivity-global-warming/ (403)
 
+## Method page
+
+- Claude translated the 28 hypotheses to Dutch (`research.nl.json`). No Dutch editor checked the text.
+- Source titles on the Dutch method page stay in English. The Excel download is in English.
+- The section "Who did the work" says that Claude did most of the searching and reading, and that one person set the questions and decides what is published. Check that this matches how you worked.
+- The Excel note "about 50,000 climate papers appeared in 2020 alone" is not on the page, because it has no source link.
+- All 28 chain scores equal the own score of the hypothesis. No hypothesis is pulled down by an earlier step at this moment.
+
 ## Proposed changes
 
 The "look for updates" command writes findings here that need your approval. None yet.
