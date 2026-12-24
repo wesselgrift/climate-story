@@ -7,6 +7,12 @@ description: Look for updates to the climate story site. Use when the owner says
 
 The owner says "look for updates". You do all the steps below without more questions. Stop and ask only where a step says so.
 
+## Who does what
+
+You, Claude, do the research yourself. You search the web, open the sources, read them and judge what changed. No script does that.
+
+The two scripts only check your work. `npm run links` tests whether a link still answers. `npm run check` compares the English and Dutch text. Neither script looks for sources or changes content.
+
 Read `CLAUDE.md` first. It names the source files and the rules that protect the facts.
 
 ## 1. Collect what the site claims

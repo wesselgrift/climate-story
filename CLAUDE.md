@@ -2,6 +2,8 @@
 
 A static Astro site in English and Dutch. It tells the story in the essay and shows 21 effects on a time slider. The reader has no climate knowledge. The tone is calm and honest.
 
+The live site is https://wesselgrift.github.io/climate-story/. A push to `main` on GitHub publishes it.
+
 This folder is the one source for the site. The Claude Doc named in `BRIEF.md` is an old copy. Do not read content from it.
 
 ## Source files
@@ -20,7 +22,7 @@ The table in the essay section "Effects over time" must match `effects.json`. Th
 
 ## Commands
 
-- `npm run dev`: preview at http://localhost:4321
+- `npm run dev`: preview at http://localhost:4321/climate-story/
 - `npm run check`: compare both languages, then build. Run it before every commit.
 - `npm run links`: list source links that do not answer.
 - "look for updates": the skill in `.claude/skills/look-for-updates/`.
