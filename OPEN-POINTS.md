@@ -4,9 +4,9 @@ Snapshot: 24 December 2026. Nothing in this list was changed on the site.
 
 ## Possible mistakes found during the build
 
-1. `essay.md`, section "The half of the story you rarely hear": "only the 21 heat death" is probably "deaths".
+1. Fixed on 24 December 2026: the typo "21 heat death" in `essay.md`.
 2. Effect `coral`: the source link goes to the 2026 Nature study (84% of reefs hit by heat). The "more than 99%" figure comes from the UN climate panel, 2018, which is only linked as the rating.
-3. The essay table lists "200 to 2,000 years" before "By 2500". `stops` in `effects.json` lists 2500 first. The site follows `stops`.
+3. Fixed on 24 December 2026: the essay table now has the same order as `stops` in `effects.json`.
 4. Effect `sea-2300` has two rating links to ipcc.ch. The site shows both, with the same link text.
 
 ## Open points from the brief

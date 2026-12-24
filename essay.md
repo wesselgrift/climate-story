@@ -6,7 +6,7 @@ Climate change is real, and people cause most of it. Some of the most alarming c
 
 Follow the news for a while and it can feel as if every storm is a sign of the end. Most reports do not say that, but the feeling is easy to get. Elsewhere you can read that the whole thing is a hoax. The evidence tells a calmer and more interesting story. Some parts are as certain as science gets. Other parts are educated guesses.
 
-This essay sorts one from the other. It starts with a gas you cannot see and ends behind the Dutch dikes.
+This essay sorts one from the other. It starts with a gas you cannot see and ends with three questions for the next headline.
 
 ## A chain with six links
 
@@ -71,7 +71,7 @@ There is good news too, and it rarely makes the front page. Extra CO2 has made [
 
 Heat deaths are rising, but cold still kills far more people than heat. A [worldwide study](https://edoc.unibas.ch/89600) linked 8.5% of all deaths to cold and 0.9% to heat. Between 2000 and 2019 the share from heat went up, and the share from cold went down by more. So far, fewer people die from temperature in total.
 
-Currently, for every 10,000 deaths heat caused about 21 more of them than before, and cold caused about 51 fewer. Together that makes about 30 fewer. A headline that reports only the 21 heat death is correct, and it still leaves you with the wrong picture.
+Currently, for every 10,000 deaths heat caused about 21 more of them than before, and cold caused about 51 fewer. Together that makes about 30 fewer. A headline that reports only the 21 heat deaths is correct, and it still leaves you with the wrong picture.
 
 That fact is often left out. It is also easy to misuse. A study of [854 European cities](https://researchonline.lshtm.ac.uk/4674939) looked ahead. Without extra protection, the added heat deaths outnumber the avoided cold deaths in every scenario. The balance is good *today*, and it may not stay that way.
 
@@ -198,12 +198,12 @@ This is what studies expect if the world keeps today’s policies and adds nothi
 | By 2100 | World income is [perhaps 7 to 13% lower](https://link.springer.com/article/10.1007/s10640-025-01016-7) than without warming | Poor, hot countries | Unknown | The [UN climate panel](https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/) says that studies differ too much to give a reliable range |
 | By 2150 | The sea is [66 to 133 cm higher](https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/) | All coasts | Medium | [UN climate panel, 2021](https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/) |
 | By 2200 | Amazon forest cover shrinks [from 71% to 42%](https://eprints.whiterose.ac.uk/id/eprint/180406/1/Lyon%20et%20al%202021.pdf) | Amazon | Unknown | No rating found. It comes from one model |
-| Over centuries | Only [24% of the ice in mountain glaciers](https://www.vub.be/en/news/substantial-global-glacier-loss-unavoidable-but-strong-clim) is left | Mountains worldwide, including the Alps | Likely | [The study itself](https://research-information.bris.ac.uk/ws/files/461594656/ZekollariSchuster-et-al_Accepted_Manuscript.pdf): likely between 18 and 46% |
 | By 2300 | It is [2.3 to 4.6 °C warmer](https://www.ipcc.ch/report/ar6/wg1/chapter/technical-summary/) if emissions fall after 2050, and more if they don’t | Worldwide | Medium | [UN climate panel, 2021](https://www.ipcc.ch/report/ar6/wg1/chapter/technical-summary/) |
 | By 2300 | The sea is [0.3 to 3.1 metres higher with low emissions, and 1.7 to 6.8 with very high emissions](https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9/) | Low coasts, such as the Netherlands, Bangladesh and Vietnam | Low | [UN climate panel, 2021](https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9/). That the sea keeps rising for centuries has [high confidence](https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/) |
 | By 2300 | [Many sea animals disappear](https://washington.edu/news/?p=78268) from warm water with little oxygen, if emissions keep rising | Tropical seas lose most animals, polar species are most likely to die out | Unknown | No rating found |
-| 200 to 2,000 years | At 3 °C the sea ends [about 6.4 metres higher](https://iopscience.iop.org/article/10.1088/1748-9326/ac2e6b), above land where 12% of people live now | Asia, above all Bangladesh and Vietnam | Unknown | No rating found for this number. The UN climate panel’s own figures for 2,000 years, at 1.5, 2 and 5 °C, have [low confidence](https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/) |
 | By 2500 | [Very strong heat stress for more than half the year](https://eprints.whiterose.ac.uk/id/eprint/180406/1/Lyon%20et%20al%202021.pdf) | Much of Africa, the Amazon, Southeast Asia, northern Australia | Unknown | No rating found |
+| Over centuries | Only [24% of the ice in mountain glaciers](https://www.vub.be/en/news/substantial-global-glacier-loss-unavoidable-but-strong-clim) is left | Mountains worldwide, including the Alps | Likely | [The study itself](https://research-information.bris.ac.uk/ws/files/461594656/ZekollariSchuster-et-al_Accepted_Manuscript.pdf): likely between 18 and 46% |
+| 200 to 2,000 years | At 3 °C the sea ends [about 6.4 metres higher](https://iopscience.iop.org/article/10.1088/1748-9326/ac2e6b), above land where 12% of people live now | Asia, above all Bangladesh and Vietnam | Unknown | No rating found for this number. The UN climate panel’s own figures for 2,000 years, at 1.5, 2 and 5 °C, have [low confidence](https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/) |
 
 How to read the certainty:
 
