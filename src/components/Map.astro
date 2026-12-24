@@ -1,6 +1,9 @@
 ---
 import emissions from '../../emissions.json';
 import world from '../data/world-map.json';
+import effects from '../../effects.json';
+import effectsNl from '../../effects.nl.json';
+import places from '../../effect-places.json';
 import Layout from './Layout.astro';
 import { loadText } from '../lib/method.js';
 import { UI } from '../lib/i18n.js';
@@ -35,7 +38,42 @@ const { title, parts } = loadText(FILES[lang], {
   year: emissions.year,
   world: amount(emissions.world.co2),
   fetched: longDate(emissions.fetched),
+  linked: places.effects.length,
+  effects: effects.effects.length,
 });
+
+// ---- Effects whose source names this country or its region ----
+const effectText = { nl: effectsNl }[lang];
+const host = (url) => new URL(url).hostname.replace(/^www\./, '');
+const inPlace = (match, iso3) => {
+  const [continent, subregion, wb] = world.regions[iso3] ?? [];
+  if (match.countries) return match.countries.includes(iso3);
+  if (match.continent) return match.continent === continent;
+  if (match.subregion) return match.subregion === subregion;
+  return match.wb === wb;
+};
+const linked = places.effects.map(({ id, places }) => {
+  const effect = effects.effects.find((e) => e.id === id);
+  const text = { ...effect, ...effectText?.effects[id] };
+  return {
+    places,
+    when: text.when,
+    effect: text.effect,
+    certainty: `${effectText?.certainty[effect.certainty] ?? effect.certainty}. ${text.certaintyNote}`,
+    scenario: text.scenarioText ?? ui.noScenario,
+    sources: effect.sources.map((url) => [host(url), url]),
+  };
+});
+const effectsFor = (iso3) =>
+  linked.flatMap(({ places, ...effect }) =>
+    places
+      .filter((place) => inPlace(place.match, iso3))
+      .map((place) => ({
+        ...effect,
+        // {0}, {1} and {2} stand for the numbers that the source gives for this country.
+        place: place[lang].replace(/\{(\d)\}/g, (_, i) => place.values[iso3][i].toLocaleString(lang)),
+      })),
+  );
 
 const localName = (iso3, name) => (lang === 'nl' && world.nl[iso3]) || name;
 const drawn = new Set(world.countries.map((shape) => shape.iso3));
@@ -57,6 +95,7 @@ const countries = [...emissions.countries]
     total: group(c.co2, TOTAL),
     person: group(c.perPerson, PERSON),
     drawn: drawn.has(c.iso3),
+    effects: effectsFor(c.iso3),
   }));
 const byCode = Object.fromEntries(countries.map((c) => [c.iso3, c]));
 // Areas on the map that the dataset does not cover.
@@ -76,6 +115,9 @@ const client = {
   noDataNote: t.noDataNote,
   noData: t.noData,
   worldAverage: t.worldAverage.replace('{n}', amount(emissions.world.perPerson)),
+  certainty: ui.certainty,
+  scenario: ui.scenario,
+  sources: ui.sources,
 };
 ---
 
@@ -213,12 +255,33 @@ const client = {
             <dt>{t.cumulative}</dt>
             <dd data-f="cumulative"></dd>
           </dl>
+          <div class="linked">
+            <h4>{t.linkedTitle}</h4>
+            <p class="none" hidden>{t.linkedNone}</p>
+            <ol></ol>
+          </div>
         </div>
       </div>
       <script type="application/json" class="map-data" set:html={JSON.stringify(byCode)} />
     </div>
 
     <Fragment set:html={parts[2]} />
+
+    <details class="linked-list">
+      <summary>{t.linkedAll.replace('{n}', linked.length).replace('{total}', effects.effects.length)}</summary>
+      <ul>
+        {
+          linked.map((e) => (
+            <li>
+              <strong>{e.when}: {e.effect}.</strong> {t.linkedPlaces} {e.places.map((p) => p.label[lang]).join(', ')}.{' '}
+              {e.sources.map(([name, url]) => <a href={url}>{name}</a>)}
+            </li>
+          ))
+        }
+      </ul>
+    </details>
+
+    <Fragment set:html={parts[3]} />
 
     <details class="all-countries">
       <summary>{t.allCountries.replace('{n}', countries.length)}</summary>
@@ -252,7 +315,7 @@ const client = {
       </div>
     </details>
 
-    <Fragment set:html={parts[3]} />
+    <Fragment set:html={parts[4]} />
   </main>
 </Layout>
 
@@ -384,9 +447,43 @@ const client = {
     field('note').textContent = note;
     field('note').hidden = !note;
     facts.querySelector('dl').hidden = Boolean(country.empty);
+    showEffects(country);
     for (const name of ['co2', 'share', 'rank', 'perPerson', 'cumulative']) field(name).textContent = country[name] ?? '';
     field('average').textContent = t.worldAverage;
   }
+  // Lists the effects whose source names this country or its region.
+  function showEffects(country) {
+    const box = facts.querySelector('.linked');
+    const list = box.querySelector('ol');
+    const found = country.effects ?? [];
+    box.hidden = Boolean(country.empty);
+    box.querySelector('.none').hidden = found.length > 0;
+    list.replaceChildren(
+      ...found.map((effect) => {
+        const item = document.createElement('li');
+        const line = (className, text) => {
+          const p = document.createElement('p');
+          p.className = className;
+          p.textContent = text;
+          item.append(p);
+          return p;
+        };
+        line('what', `${effect.when}: ${effect.effect}`);
+        line('place', effect.place);
+        line('basis', `${t.certainty}: ${effect.certainty}`);
+        line('basis', `${t.scenario}: ${effect.scenario}`);
+        const sources = line('basis', `${t.sources}: `);
+        for (const [name, url] of effect.sources) {
+          const link = document.createElement('a');
+          link.href = url;
+          link.textContent = name;
+          sources.append(link);
+        }
+        return item;
+      }),
+    );
+  }
+
   svg.addEventListener('click', (event) => {
     if (!dragged) choose(event.target.dataset.iso);
   });

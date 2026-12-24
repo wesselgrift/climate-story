@@ -122,6 +122,19 @@ for (const h of hypotheses) {
   for (const source of h.sources) if (!source.url) errors.push(`Hypothesis ${h.number}: source "${source.title}" has no link`);
 }
 
+// ---- Effects per place: known effects, both languages, same numbers ----
+const effectPlaces = JSON.parse(read('effect-places.json'));
+for (const entry of effectPlaces.effects) {
+  if (!ids.includes(entry.id)) errors.push(`effect-places.json: unknown effect ${entry.id}`);
+  for (const place of entry.places) {
+    for (const key of ['en', 'nl']) {
+      if (!place[key] || !place.label?.[key]) errors.push(`effect-places.json: ${entry.id} misses ${key} text`);
+    }
+    if (numbers(place.en ?? '') !== numbers(place.nl ?? '')) errors.push(`effect-places.json: numbers differ for ${entry.id}, ${place.label?.en}`);
+    if (place.values && place.match.countries?.some((code) => !place.values[code])) errors.push(`effect-places.json: ${entry.id} misses a value`);
+  }
+}
+
 if (errors.length) {
   console.error(`Content check failed (${errors.length}):\n- ${errors.join('\n- ')}`);
   process.exit(1);

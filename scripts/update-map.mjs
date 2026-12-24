@@ -52,6 +52,10 @@ const data = {
   countries: shapes
     .map((f) => ({ iso3: iso3(f.properties), name: f.properties.NAME_EN, d: path(fixWinding(f)) }))
     .sort((a, b) => a.iso3.localeCompare(b.iso3)),
+  // Per country: continent, UN subregion and World Bank region, as Natural Earth lists them.
+  regions: Object.fromEntries(
+    names.map((f) => [iso3(f.properties), [f.properties.CONTINENT, f.properties.SUBREGION, f.properties.REGION_WB]]).sort(),
+  ),
   // Dutch country names, also for countries too small to draw.
   nl: Object.fromEntries([...names.map((f) => [iso3(f.properties), dutch(f.properties)]), ...EXTRA_NL].sort()),
 };

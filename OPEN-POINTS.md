@@ -96,7 +96,40 @@ These sites refuse scripts (403 or 503) or gave an unclear answer (202, 302). Th
 - Seven drawn areas have no numbers in the dataset, such as Western Sahara and Puerto Rico. They show as "no data".
 - The borders come from Natural Earth. France includes French Guiana on the map, but the dataset counts French Guiana on its own.
 - The Dutch country names come from the standard Dutch name list in the software. No Dutch editor checked them.
-- Step 2 (effects per country) and step 3 (measures per country) are not built.
+- Step 3 (measures per country) is not built.
+
+## Effects per country (checked on 24 December 2026)
+
+I opened the source of each of the 21 effects and looked for the places it names. Six effects have places that fit a country. They are in `effect-places.json`.
+
+Shown on the map:
+
+- Migration: four regions with a number (World Bank press release).
+- Downpours: Africa, Asia, North America and Europe (IPCC summary, for 1.5 °C of warming).
+- Harvests: North America and Africa (Carbon Brief).
+- Species: Australia, New Zealand and South America (the paper).
+- Sea in 200 to 2,000 years: 20 countries, each with its own number (table 1 of the paper).
+- Heat in 2500: much of Africa, Southeast Asia and northern Australia (the paper).
+
+Limits of what is shown:
+
+- A region shows for every country that the UN or the World Bank puts in it. The migration region "East Asia and the Pacific" then includes Australia and Japan. The source may not mean those countries.
+- "North America" shows for the United States, Canada and Greenland only.
+- The migration source also names North Africa (19 million) and Eastern Europe and Central Asia (5 million). I found no country list that matches these two, so they are not shown.
+- The heat source also names the Amazon, the Arabian Peninsula and the Maritime Continent. These are not shown, for the same reason.
+
+Not shown, and why:
+
+- The source names no place that fits a country: Arctic ice, temperature in 2100 and 2300, sea in 2150, glaciers, sea animals, Amazon.
+- The source could not be opened in this check: extra deaths (the WHO page shows no text), extreme heat in 2100 (iiasa.ac.at blocks scripts), coral, frozen soil and world income (nature.com and springer.com answered with an error), sea in 2300 (the IPCC chapter page shows no text).
+
+Region texts on the slider that I did not find in the linked source. These are for you to decide:
+
+- Drought: the slider says "Parts of Africa, South America and Europe". The IPCC summary text says "a few regions in all inhabited continents except Asia".
+- Sea in 2100: the slider says "most people at risk in Asia". I did not find this in the IPCC summary.
+- Glaciers: the slider says "including the Alps". The linked page does not name the Alps.
+- Temperature in 2100: the slider says "Land more than sea, the Arctic most of all". The linked page does not say this.
+- The brief already lists frozen soil, coral and world income.
 
 ## Proposed changes
 

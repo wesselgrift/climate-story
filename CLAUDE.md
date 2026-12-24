@@ -19,6 +19,7 @@ This folder is the one source for the site. The Claude Doc named in `BRIEF.md` i
 | `research.nl.json` | Dutch text for the 28 hypotheses in the Excel file. |
 | `map.md`, `map.nl.md` | The text of the map page. |
 | `emissions.json` | CO2 emissions per region and country, from Our World in Data. Made by `npm run emissions`. Do not edit it by hand. |
+| `effect-places.json` | The places that the source of an effect names, in both languages. The map shows an effect for a country only when it is listed here. Add a place only after you read it in the source. |
 | `changelog.json` | The public changelog, in both languages. Newest entry first. |
 | `OPEN-POINTS.md` | Open points and proposed changes for the owner. |
 

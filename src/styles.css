@@ -899,3 +899,65 @@ html:not(.js) .country {
 .all-countries table {
   font-size: 0.875rem;
 }
+
+.linked {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.linked h4 {
+  margin: 0 0 0.5rem;
+  font: 0.6875rem var(--sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.linked .none {
+  margin: 0;
+}
+
+.linked ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linked li {
+  margin: 0;
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.linked li:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.linked p {
+  margin: 0;
+}
+
+.linked .what {
+  font-weight: 700;
+}
+
+.linked .place {
+  margin: 0.2rem 0;
+}
+
+.linked .basis {
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.linked-list summary {
+  cursor: pointer;
+  font-family: var(--sans);
+}
+
+.linked-list li a {
+  font-family: var(--sans);
+  font-size: 0.875rem;
+}

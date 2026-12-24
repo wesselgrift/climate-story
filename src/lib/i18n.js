@@ -57,6 +57,10 @@ export const UI = {
       worldAverage: 'World average: {n}',
       rankOf: '{n} of {total}',
       allCountries: 'Show the table of all {n} countries',
+      linkedTitle: 'Effects that a source links to this place',
+      linkedNone: 'No source of the 21 effects names this country or its region. That does not mean that nothing happens here.',
+      linkedAll: 'Show the {n} of {total} effects with a place that the source names',
+      linkedPlaces: 'The source names:',
     },
     method: {
       description: 'How the essay was researched: a chain of hypotheses, scores, sources and limits.',
@@ -172,6 +176,10 @@ export const UI = {
       worldAverage: 'Wereldgemiddelde: {n}',
       rankOf: '{n} van {total}',
       allCountries: 'Toon de tabel met alle {n} landen',
+      linkedTitle: 'Effecten die een bron aan deze plek koppelt',
+      linkedNone: 'Geen bron van de 21 effecten noemt dit land of zijn regio. Dat betekent niet dat hier niets gebeurt.',
+      linkedAll: 'Toon de {n} van {total} effecten met een plek die de bron noemt',
+      linkedPlaces: 'De bron noemt:',
     },
     method: {
       description: 'Hoe het essay is onderzocht: een ketting van hypothesen, scores, bronnen en grenzen.',

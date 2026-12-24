@@ -27,6 +27,18 @@ De kleuren tonen groepen landen, geen exacte waarden. Kies een land om zijn geta
 
 "Aandeel in alle CO2 tot nu toe" telt elk jaar in de dataset op. CO2 blijft lang in de lucht, dus oude uitstoot telt nog mee.
 
+## Effecten per land
+
+Kies een land op de kaart hierboven. Onder zijn getallen zie je de effecten die een bron aan die plek koppelt.
+
+Deze lijst is bewust kort. Een effect verschijnt alleen bij een land als de bron dat land of zijn regio noemt. Dat geldt voor {linked} van de {effects} effecten in het essay.
+
+- De meeste bronnen noemen een regio, zoals Afrika, en geen land. Het effect verschijnt dan bij elk land in die regio. Het hoeft niet voor elk land te gelden.
+- De andere effecten noemen geen plek die bij een land past, of hun bron kon voor deze controle niet opnieuw worden gelezen. Ze staan niet op deze pagina. Ze staan in het essay.
+- Een lege lijst betekent niet dat een land veilig is. Het betekent dat deze bronnen het niet noemen.
+
+<!-- linked -->
+
 ## Alle landen
 
 <!-- table -->
@@ -36,4 +48,5 @@ De kleuren tonen groepen landen, geen exacte waarden. Kies een land om zijn geta
 - De getallen komen van [Our World in Data](https://github.com/owid/co2-data), dat het [Global Carbon Budget](https://globalcarbonbudget.org/) gebruikt. De gegevens zijn vrij te gebruiken onder de [CC BY 4.0-licentie](https://creativecommons.org/licenses/by/4.0/). Het [codeboek](https://github.com/owid/co2-data/blob/master/owid-co2-codebook.csv) legt elk getal uit.
 - De werelddelen zijn die van Our World in Data.
 - De grenzen komen van [Natural Earth](https://www.naturalearthdata.com/), dat tot het publieke domein hoort. Ze zijn vereenvoudigd. Ze zijn geen uitspraak over betwiste gebieden.
+- De regio's voor de effecten gebruiken de lijsten van de Verenigde Naties en de Wereldbank, zoals Natural Earth ze geeft.
 - De gegevens zijn gedownload op {fetched}.

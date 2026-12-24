@@ -1,0 +1,339 @@
+{
+ "note": "Places that the source of an effect names. Each entry was checked in the source itself on 2026-12-24. An effect or place that is not here was not found in its source. 'match' picks countries: a list of codes, or a continent, UN subregion or World Bank region as Natural Earth lists them. {0}, {1} and {2} are filled from 'values'.",
+ "effects": [
+  {
+   "id": "migration",
+   "places": [
+    {
+     "match": {
+      "wb": "Sub-Saharan Africa"
+     },
+     "label": {
+      "en": "Africa south of the Sahara",
+      "nl": "Afrika ten zuiden van de Sahara"
+     },
+     "en": "The source expects up to 86 million such migrants in Africa south of the Sahara. It gives one number for the whole region, not per country.",
+     "nl": "De bron verwacht tot 86 miljoen van zulke migranten in Afrika ten zuiden van de Sahara. De bron geeft één getal voor de hele regio, niet per land."
+    },
+    {
+     "match": {
+      "wb": "East Asia & Pacific"
+     },
+     "label": {
+      "en": "East Asia and the Pacific",
+      "nl": "Oost-Azië en de Stille Oceaan"
+     },
+     "en": "The source expects up to 49 million such migrants in East Asia and the Pacific. It gives one number for the whole region, not per country.",
+     "nl": "De bron verwacht tot 49 miljoen van zulke migranten in Oost-Azië en de Stille Oceaan. De bron geeft één getal voor de hele regio, niet per land."
+    },
+    {
+     "match": {
+      "wb": "South Asia"
+     },
+     "label": {
+      "en": "South Asia",
+      "nl": "Zuid-Azië"
+     },
+     "en": "The source expects up to 40 million such migrants in South Asia. It gives one number for the whole region, not per country.",
+     "nl": "De bron verwacht tot 40 miljoen van zulke migranten in Zuid-Azië. De bron geeft één getal voor de hele regio, niet per land."
+    },
+    {
+     "match": {
+      "wb": "Latin America & Caribbean"
+     },
+     "label": {
+      "en": "Latin America",
+      "nl": "Latijns-Amerika"
+     },
+     "en": "The source expects up to 17 million such migrants in Latin America. It gives one number for the whole region, not per country.",
+     "nl": "De bron verwacht tot 17 miljoen van zulke migranten in Latijns-Amerika. De bron geeft één getal voor de hele regio, niet per land."
+    }
+   ]
+  },
+  {
+   "id": "downpours",
+   "places": [
+    {
+     "match": {
+      "continent": "Africa"
+     },
+     "label": {
+      "en": "Africa",
+      "nl": "Afrika"
+     },
+     "en": "The source expects heavier rain and more floods in most regions of Africa, already at 1.5 °C of warming. It rates this as high confidence.",
+     "nl": "De bron verwacht zwaardere regen en meer overstromingen in de meeste gebieden van Afrika, al bij 1,5 °C opwarming. De bron geeft dit een hoge zekerheid."
+    },
+    {
+     "match": {
+      "continent": "Asia"
+     },
+     "label": {
+      "en": "Asia",
+      "nl": "Azië"
+     },
+     "en": "The source expects heavier rain and more floods in most regions of Asia, already at 1.5 °C of warming. It rates this as high confidence.",
+     "nl": "De bron verwacht zwaardere regen en meer overstromingen in de meeste gebieden van Azië, al bij 1,5 °C opwarming. De bron geeft dit een hoge zekerheid."
+    },
+    {
+     "match": {
+      "subregion": "Northern America"
+     },
+     "label": {
+      "en": "North America",
+      "nl": "Noord-Amerika"
+     },
+     "en": "The source expects heavier rain and more floods in most regions of North America, already at 1.5 °C of warming. It rates this as medium to high confidence.",
+     "nl": "De bron verwacht zwaardere regen en meer overstromingen in de meeste gebieden van Noord-Amerika, al bij 1,5 °C opwarming. De bron geeft dit een gemiddelde tot hoge zekerheid."
+    },
+    {
+     "match": {
+      "continent": "Europe"
+     },
+     "label": {
+      "en": "Europe",
+      "nl": "Europa"
+     },
+     "en": "The source expects heavier rain and more floods in most regions of Europe, already at 1.5 °C of warming. It rates this as medium confidence.",
+     "nl": "De bron verwacht zwaardere regen en meer overstromingen in de meeste gebieden van Europa, al bij 1,5 °C opwarming. De bron geeft dit een gemiddelde zekerheid."
+    }
+   ]
+  },
+  {
+   "id": "harvests",
+   "places": [
+    {
+     "match": {
+      "subregion": "Northern America"
+     },
+     "label": {
+      "en": "North America",
+      "nl": "Noord-Amerika"
+     },
+     "en": "The source gives a loss of about 21% for North America. Adaptation by farmers changes almost nothing there.",
+     "nl": "De bron geeft een verlies van ongeveer 21% voor Noord-Amerika. Aanpassing door boeren verandert daar bijna niets."
+    },
+    {
+     "match": {
+      "continent": "Africa"
+     },
+     "label": {
+      "en": "Africa",
+      "nl": "Afrika"
+     },
+     "en": "The source gives a loss of about 12% for Africa, if farmers adapt. Without adaptation it is 16%.",
+     "nl": "De bron geeft een verlies van ongeveer 12% voor Afrika, als boeren zich aanpassen. Zonder aanpassing is het 16%."
+    }
+   ]
+  },
+  {
+   "id": "species",
+   "places": [
+    {
+     "match": {
+      "countries": [
+       "AUS",
+       "NZL"
+      ]
+     },
+     "label": {
+      "en": "Australia and New Zealand",
+      "nl": "Australië en Nieuw-Zeeland"
+     },
+     "en": "The source names Australia and New Zealand among the places with the highest risk.",
+     "nl": "De bron noemt Australië en Nieuw-Zeeland bij de plekken met het hoogste risico."
+    },
+    {
+     "match": {
+      "continent": "South America"
+     },
+     "label": {
+      "en": "South America",
+      "nl": "Zuid-Amerika"
+     },
+     "en": "The source names South America among the places with the highest risk.",
+     "nl": "De bron noemt Zuid-Amerika bij de plekken met het hoogste risico."
+    }
+   ]
+  },
+  {
+   "id": "sea-2000-years",
+   "places": [
+    {
+     "match": {
+      "countries": [
+       "BGD",
+       "VNM",
+       "EGY",
+       "THA",
+       "MYS",
+       "PHL",
+       "JPN",
+       "MMR",
+       "IDN",
+       "CHN",
+       "IRQ",
+       "KOR",
+       "SAU",
+       "GBR",
+       "ARG",
+       "USA",
+       "BRA",
+       "ESP",
+       "IND",
+       "ITA"
+      ]
+     },
+     "values": {
+      "BGD": [
+       59.0,
+       49.0,
+       66.0
+      ],
+      "VNM": [
+       61.0,
+       56.0,
+       64.0
+      ],
+      "EGY": [
+       33.0,
+       24.0,
+       38.0
+      ],
+      "THA": [
+       34.0,
+       32.0,
+       36.0
+      ],
+      "MYS": [
+       31.0,
+       25.0,
+       35.0
+      ],
+      "PHL": [
+       31.0,
+       24.0,
+       34.0
+      ],
+      "JPN": [
+       30.0,
+       27.0,
+       33.0
+      ],
+      "MMR": [
+       28.0,
+       23.0,
+       30.0
+      ],
+      "IDN": [
+       21.0,
+       18.0,
+       23.0
+      ],
+      "CHN": [
+       16.0,
+       14.0,
+       17.0
+      ],
+      "IRQ": [
+       15.0,
+       14.0,
+       17.0
+      ],
+      "KOR": [
+       12.0,
+       9.4,
+       15.0
+      ],
+      "SAU": [
+       11.0,
+       9.1,
+       13.0
+      ],
+      "GBR": [
+       11.0,
+       9.0,
+       13.0
+      ],
+      "ARG": [
+       9.5,
+       7.6,
+       12.0
+      ],
+      "USA": [
+       7.9,
+       5.2,
+       9.8
+      ],
+      "BRA": [
+       7.9,
+       5.6,
+       9.5
+      ],
+      "ESP": [
+       8.3,
+       6.0,
+       9.9
+      ],
+      "IND": [
+       7.8,
+       6.4,
+       8.7
+      ],
+      "ITA": [
+       7.4,
+       5.2,
+       8.9
+      ]
+     },
+     "label": {
+      "en": "20 large countries, each with its own number",
+      "nl": "20 grote landen, elk met een eigen getal"
+     },
+     "en": "In this country, {0}% of the people now live on land that ends below the high tide line. The range is {1} to {2}%.",
+     "nl": "In dit land woont nu {0}% van de mensen op land dat onder de vloedlijn komt te liggen. De marge is {1} tot {2}%."
+    }
+   ]
+  },
+  {
+   "id": "extreme-heat-2500",
+   "places": [
+    {
+     "match": {
+      "continent": "Africa"
+     },
+     "label": {
+      "en": "much of Africa",
+      "nl": "een groot deel van Afrika"
+     },
+     "en": "The source names much of Africa. It does not name single countries.",
+     "nl": "De bron noemt een groot deel van Afrika. De bron noemt geen afzonderlijke landen."
+    },
+    {
+     "match": {
+      "subregion": "South-Eastern Asia"
+     },
+     "label": {
+      "en": "Southeast Asia",
+      "nl": "Zuidoost-Azië"
+     },
+     "en": "The source names Southeast Asia. It does not name single countries.",
+     "nl": "De bron noemt Zuidoost-Azië. De bron noemt geen afzonderlijke landen."
+    },
+    {
+     "match": {
+      "countries": [
+       "AUS"
+      ]
+     },
+     "label": {
+      "en": "northern Australia",
+      "nl": "Noord-Australië"
+     },
+     "en": "The source names northern Australia, not the whole country.",
+     "nl": "De bron noemt Noord-Australië, niet het hele land."
+    }
+   ]
+  }
+ ]
+}
