@@ -100,10 +100,11 @@ These sites refuse scripts (403 or 503) or gave an unclear answer (202, 302). Th
 
 ## Effects per country (checked on 24 December 2026)
 
-I opened the source of each of the 21 effects and looked for the places it names. Six effects have places that fit a country. They are in `effect-places.json`.
+I opened the source of each of the 21 effects and looked for the places it names. Seven effects have places that fit a country. They are in `effect-places.json`.
 
 Shown on the map:
 
+- Extra deaths: Africa south of the Sahara and South Asia (the WHO report, read as PDF).
 - Migration: four regions with a number (World Bank press release).
 - Downpours: Africa, Asia, North America and Europe (IPCC summary, for 1.5 °C of warming).
 - Harvests: North America and Africa (Carbon Brief).
@@ -121,13 +122,16 @@ Limits of what is shown:
 Not shown, and why:
 
 - The source names no place that fits a country: Arctic ice, temperature in 2100 and 2300, sea in 2150, glaciers, sea animals, Amazon.
-- The source could not be opened in this check: extra deaths (the WHO page shows no text), extreme heat in 2100 (iiasa.ac.at blocks scripts), coral, frozen soil and world income (nature.com and springer.com answered with an error), sea in 2300 (the IPCC chapter page shows no text).
+- Sea in 2300: I read the full IPCC chapter 9 as PDF. It names the Netherlands and Bangladesh only as homes of its authors, and it does not name Vietnam.
+- The source could not be opened, in two tries on 24 December 2026: extreme heat in 2100 (iiasa.ac.at blocks automated visitors), coral, frozen soil and world income (nature.com and springer.com answered "503 Service Unavailable"). Try these again later.
 
 Region texts on the slider that I did not find in the linked source. These are for you to decide:
 
 - Drought: the slider says "Parts of Africa, South America and Europe". The IPCC summary text says "a few regions in all inhabited continents except Asia".
 - Sea in 2100: the slider says "most people at risk in Asia". I did not find this in the IPCC summary.
 - Glaciers: the slider says "including the Alps". The linked page does not name the Alps.
+- Sea in 2300: the slider says "Low coasts, such as the Netherlands, Bangladesh and Vietnam". IPCC chapter 9 does not name these countries.
+- Extra deaths: the slider says "Africa (more than half) and Asia". The WHO report names Africa south of the Sahara and South Asia. I did not check "more than half".
 - Temperature in 2100: the slider says "Land more than sea, the Arctic most of all". The linked page does not say this.
 - The brief already lists frozen soil, coral and world income.
 

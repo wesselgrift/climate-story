@@ -2,6 +2,33 @@
  "note": "Places that the source of an effect names. Each entry was checked in the source itself on 2026-12-24. An effect or place that is not here was not found in its source. 'match' picks countries: a list of codes, or a continent, UN subregion or World Bank region as Natural Earth lists them. {0}, {1} and {2} are filled from 'values'.",
  "effects": [
   {
+   "id": "extra-deaths",
+   "places": [
+    {
+     "match": {
+      "wb": "Sub-Saharan Africa"
+     },
+     "label": {
+      "en": "Africa south of the Sahara",
+      "nl": "Afrika ten zuiden van de Sahara"
+     },
+     "en": "The source expects the greatest burden of these deaths in Africa south of the Sahara in 2030. It names the region, not single countries.",
+     "nl": "De bron verwacht in 2030 de grootste last van deze sterfgevallen in Afrika ten zuiden van de Sahara. De bron noemt de regio, geen afzonderlijke landen."
+    },
+    {
+     "match": {
+      "wb": "South Asia"
+     },
+     "label": {
+      "en": "South Asia",
+      "nl": "Zuid-Azië"
+     },
+     "en": "The source expects South Asia to be the most affected region by 2050. It names the region, not single countries.",
+     "nl": "De bron verwacht dat Zuid-Azië in 2050 de zwaarst getroffen regio is. De bron noemt de regio, geen afzonderlijke landen."
+    }
+   ]
+  },
+  {
    "id": "migration",
    "places": [
     {
