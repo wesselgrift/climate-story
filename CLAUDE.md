@@ -36,7 +36,7 @@ The table in the essay section "Effects over time" must match `effects.json`. Th
 5. Show the scenario and the certainty with every effect, in words.
 6. "Unknown" means that no published rating was found. It does not mean unlikely.
 7. Do not change a judgment of the essay without the owner's approval. Write the proposal in `OPEN-POINTS.md`.
-8. Every change to text or numbers gets a line in `changelog.json`, in English and Dutch.
+8. Every change to a fact, a number or a source gets a line in `changelog.json`, in English and Dutch. A rewrite that changes no fact gets no line.
 9. No disaster photos, no tracking, no accounts.
 
 ## Writing style

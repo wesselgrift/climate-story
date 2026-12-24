@@ -2,9 +2,9 @@
 
 Momentopname van 24 december 2026
 
-Klimaatverandering is echt, en mensen veroorzaken het grootste deel ervan. Toch kloppen veel van de engste krantenkoppen erover niet. Beide uitspraken passen bij het bewijs, en in het publieke debat is meestal maar plaats voor één van de twee.
+Klimaatverandering is echt, en mensen veroorzaken het grootste deel ervan. Toch gaan sommige van de meest alarmerende beweringen erover verder dan het bewijs. Beide uitspraken zijn tegelijk waar.
 
-Zet het nieuws aan en elke storm lijkt een teken van het einde. Open de verkeerde website en het is allemaal bedrog. Het bewijs vertelt een rustiger en interessanter verhaal. Sommige delen zijn zo zeker als wetenschap maar kan zijn. Andere delen zijn onderbouwde schattingen.
+Volg het nieuws een tijd en het kan voelen alsof elke storm een teken van het einde is. De meeste berichten zeggen dat niet, maar het gevoel krijg je makkelijk. Elders lees je dat het allemaal bedrog is. Het bewijs vertelt een rustiger en interessanter verhaal. Sommige delen zijn zo zeker als wetenschap maar kan zijn. Andere delen zijn onderbouwde schattingen.
 
 Dit essay haalt die twee uit elkaar. Het begint bij een gas dat je niet kunt zien en eindigt achter de Nederlandse dijken.
 
@@ -15,7 +15,7 @@ Het bewijs voor klimaatverandering door mensen is een ketting. Elke schakel steu
 **Er zit meer CO2 in de lucht.** \
 In het ijs van Antarctica zitten kleine belletjes oude lucht, een [archief dat 800.000 jaar teruggaat](https://epic.awi.de/42224). Voor de industrie zaten er ongeveer 280 deeltjes CO2 per miljoen in de lucht. In 2025 waren dat er [ongeveer 427](https://wmo.int/media/news/greenhouse-gas-levels-once-again-reach-record-high).
 
-Dat klinkt als bijna niets. Stel je een menigte van 10.000 mensen voor, waarin elke persoon een beetje lucht is. Voor de industrie waren ongeveer 3 van hen CO2. Nu zijn het er ongeveer 4. Kleine hoeveelheden kunnen toch veel doen. Een paar druppels inkt kleuren een heel glas water.
+Dat klinkt als bijna niets. Stel je een menigte van 10.000 mensen voor, waarin elke persoon een beetje lucht is. Voor de industrie waren ongeveer 3 van hen CO2. Nu zijn het er ongeveer 4.
 
 **Wij hebben het erin gebracht.** \
 Volg alle koolstof die de lucht in en uit gaat, dan zie je waarom. De natuur brengt er veel in. Planten, dieren en bodems ademen CO2 uit, en de zee geeft ook wat af. Elk jaar geven land en zee [meer dan 200 miljard ton koolstof](https://www.everycrsreport.com/reports/R47214.html) af. De natuur haalt er ook veel uit, ongeveer evenveel als ze erin brengt. Planten nemen CO2 op om te groeien, en zeewater lost het op.
@@ -28,12 +28,7 @@ Met de echte getallen voor 2025: wij voegden 11,7 toe en in de lucht kwam 4,4 bi
 
 Eén jaar verklaart niet de hele stijging. Maar dezelfde som geeft hetzelfde antwoord voor [bijna elk jaar sinds eind jaren vijftig](https://scienceofclimatechange.org/wp-content/uploads/Engelbeen-2023-Comments-Harde.pdf). Voor de tijd daarvoor hebben we de luchtbelletjes in het ijs. CO2 bleef voor de industrie [enkele duizenden jaren rond de 280](https://www.ipcc.ch/site/assets/uploads/2018/02/TAR-03.pdf). De stromen van de natuur waren al die tijd dus bijna in evenwicht. De gestage stijging begon toen mensen op grote schaal kolen, olie en gas gingen verbranden.
 
-Eén tegenwerping blijft over. De natuur kan ook zelf meer zijn gaan afgeven, terwijl haar extra opname dat verbergt. De som alleen kan dat niet uitsluiten. Daarom zijn de metingen van koolstof en zuurstof hieronder belangrijk.
-
-- **Het soort koolstof.** Levende wezens bevatten een beetje koolstof-14, dat na hun dood langzaam verdwijnt. Kolen, olie en gas zijn zo oud dat er niets meer van over is. Als we de lucht vullen met die oude koolstof, moet het aandeel koolstof-14 dalen. Dat gebeurde, met [ongeveer 2% tussen 1850 en 1950](https://pmc.ncbi.nlm.nih.gov/articles/PMC7757245). Latere kernproeven voegden koolstof-14 toe en verborgen het signaal een tijd.
-- **De zuurstof.** Verbranden kost zuurstof. Als de extra CO2 gewoon uit de zee omhoog borrelde, zou de zuurstof niet op deze manier dalen. Metingen laten zien dat [de zuurstof daalt](https://www.scrippso2.ucsd.edu/assets/publications/ManningandKeeling2006.pdf) in het patroon dat verbranding voorspelt. De daling is heel klein, dus onze ademhaling merkt er niets van.
-
-Vulkanen geven ook oude koolstof zonder koolstof-14 af, maar ze verbruiken geen zuurstof zoals een vuur dat doet. De koolstof, de zuurstof en de boekhouding samen laten één verklaring over die past: wij zijn het.
+Twee andere metingen bevestigen dit. Kolen, olie en gas bevatten geen koolstof-14, en het aandeel koolstof-14 in de lucht daalde met [ongeveer 2% tussen 1850 en 1950](https://pmc.ncbi.nlm.nih.gov/articles/PMC7757245). Verbranden kost ook zuurstof, en [de zuurstof daalt](https://www.scrippso2.ucsd.edu/assets/publications/ManningandKeeling2006.pdf) in het patroon dat verbranding voorspelt. De boekhouding, de koolstof en de zuurstof laten één verklaring over die past: wij zijn het.
 
 **CO2 houdt warmte vast.** \
 In 1856 deed Eunice Foote CO2 in een glazen cilinder en [zette die in de zon](https://www.aps.org/apsnews/2023/07/carbon-dioxide-atmosphere-eunice-foote). De cilinder werd warmer dan gewone lucht en koelde langzamer af. Natuurkundigen die aan het klimaatalarm twijfelen, [berekenen vandaag hetzelfde basiseffect](https://arxiv.org/pdf/2006.03098).
@@ -52,8 +47,6 @@ Stel dat de zon de oorzaak was. Dan zou de lucht van boven tot beneden moeten op
 Denk aan een huis met een koude zolder. Als je de zoldervloer isoleert, worden de kamers eronder warmer en wordt de zolder kouder, omdat er minder warmte naar boven lekt. Als de zon feller op het huis scheen, zouden beide warmer worden. De echte atmosfeer is ingewikkelder, maar de aanwijzing is dezelfde. Warm beneden en koud boven wijst op isolatie.
 
 Eén grote vraag blijft open: hoe sterk reageert de aarde? Als de CO2 verdubbelt, verwacht een [groot overzichtsonderzoek](https://www.weforum.org/stories/2020/07/climate-change-equilibrium-climate-sensitivity-global-warming/) 2,6 tot 4,1 °C opwarming. Een [kritische onderzoeker](https://link.springer.com/article/10.1007/s00382-022-06468-x) gebruikte dezelfde methode met andere invoer en kwam op ongeveer 2,2 °C. Het verschil tussen die getallen is het verschil tussen een ernstig probleem en een zeer ernstig probleem.
-
-Het is alsof je de verwarming hoger zet in een huis dat je niet kent. Iedereen is het erover eens dat de kamer warmer wordt. De discussie gaat over de vraag of het twee graden warmer wordt of vier.
 
 ## Wat de opwarming doet
 
@@ -100,9 +93,6 @@ De EU stoot [5,8% van de broeikasgassen in de wereld](https://edgar.jrc.ec.europ
 
 Stel je een straat voor met 17 huizen die allemaal afval in dezelfde sloot gooien. De EU is één van die huizen. Als zij alleen stopt, betaalt zij de volle prijs en wordt de sloot maar een beetje schoner. Als alle 17 stoppen, krijgt iedereen een schone sloot en is hetzelfde geld goed besteed. De twee schattingen liggen zo ver uit elkaar, deels omdat ze iets anders aannemen over de andere 16 huizen.
 
-**Sommige middelen werken beter dan andere.** \
-Bedrijven laten betalen voor hun CO2 verminderde de uitstoot in de eerste jaren met [ongeveer 10%](https://www.lse.ac.uk/granthaminstitute/?p=63111), zonder duidelijke schade voor die bedrijven. Landbouwsubsidies deden het veel slechter. De EU telde meer dan 100 miljard euro daarvan als klimaatuitgaven, en haar eigen rekenkamer stelde vast dat [de uitstoot van de landbouw sinds 2010 niet was veranderd](https://op.europa.eu/webpub/eca/special-reports/cap-and-climate-16-2021/en).
-
 De meest verrassende uitkomst is misschien hoe vaak de som ontbreekt. Van de 22 Europese maatregelen die voor dit essay zijn bekeken, hadden er maar drie een volledige telling van kosten en baten. Alle drie kwamen uit onderzoeken die voor de eigen voorstellen van de EU zijn gemaakt.
 
 ## Zes EU-maatregelen die twijfel verdienen
@@ -116,7 +106,7 @@ Een energiecentrale die hout verbrandt stoot meteen CO2 uit. In de CO2-markt van
 Biobrandstof klinkt schoon, maar de gewassen hebben land nodig, en dat kan leiden tot gekapt bos. De rekenkamer van de EU zegt dat het [klimaatvoordeel vaak wordt overschat](https://www.eca.europa.eu/ECAHTMLNews/NEWS-SR-2023-29/en/body.html). Zij stelde ook vast dat emissierechten kopen goedkoper is dan CO2 verminderen met biobrandstof. De luchtvaart heeft een eigen probleem. In 2030 moet 6% van haar brandstof duurzaam zijn. In 2023 kon de EU amper een tiende maken van wat daarvoor nodig is.
 
 **Boeren betalen om ontwaterd veen te gebruiken.**\
-Veen is natte grond vol oude plantenresten. Als het wordt ontwaterd voor landbouw, komt de koolstof langzaam vrij. Dit land is ongeveer 2% van de landbouwgrond in de EU en veroorzaakt [ongeveer 20% van de uitstoot van de landbouw](https://op.europa.eu/webpub/eca/special-reports/cap-and-climate-16-2021/en). De rekenkamer stelde vast dat boeren subsidie kregen voor het gebruik ervan, en die konden verliezen als ze het land weer nat maakten. De controle gaat over 2014 tot 2020, en de regels zijn sindsdien veranderd.
+Veen is natte grond vol oude plantenresten. Als het wordt ontwaterd voor landbouw, komt de koolstof langzaam vrij. Dit land is ongeveer 2% van de landbouwgrond in de EU en veroorzaakt [ongeveer 20% van de uitstoot van de landbouw](https://op.europa.eu/webpub/eca/special-reports/cap-and-climate-16-2021/en). De EU telde meer dan 100 miljard euro aan landbouwsubsidies als klimaatuitgaven, en haar rekenkamer stelde vast dat de uitstoot van de landbouw sinds 2010 niet was veranderd. Zij stelde ook vast dat boeren subsidie kregen voor het gebruik van dit land, en die konden verliezen als ze het weer nat maakten. De controle gaat over 2014 tot 2020, en de regels zijn sindsdien veranderd.
 
 **Huizen renoveren met een vaste deadline.**\
 Een vroege versie van de EU-wet voor gebouwen gaf elk huis een minimaal energielabel op een vaste datum. Een onderzoek naar twee Italiaanse regio's schatte de kosten op [119 miljard euro, tegenover 3,3 miljard per jaar aan lagere energierekeningen](https://www.research.unipd.it/retrieve/dcbb2c2e-5c89-48b9-9921-0cacb46b68a1/1-s2.0-S1051137725000166-main.pdf). In dat tempo duurt het ongeveer 36 jaar om het geld terug te verdienen. De slechtste huizen doen het beter, met ongeveer 11 jaar, maar alleen als je een zeer hoge prijs rekent voor de CO2 die ze besparen. De uiteindelijke wet is milder en heeft geen deadline voor elk afzonderlijk huis.
@@ -159,7 +149,7 @@ Nederland heeft meer te verliezen dan de meeste rijke landen, en meer oefening i
 
 De zee langs de kust is [sinds 1993 met 3,2 millimeter per jaar](https://www.welingelichtekringen.nl/natuur-en-milieu/de-zee-stijgt-sneller-dit-betekent-het-voor-zeeland-rotterdam-het-ijsselmeer-en-de-wadden) gestegen. Rond 2100 verwacht het KNMI ruwweg een halve meter tot een meter meer. Als het ijs van Antarctica ongewoon snel smelt, kan het twee meter worden.
 
-Drie millimeter is maar iets meer dan de dikte van een munt van één euro, en dat is makkelijk weg te wuiven. Sinds 1993 is het opgeteld tot ongeveer 10 centimeter, ruwweg de breedte van een hand. Met de snelheid van vandaag komt er tot 2100 nog 24 centimeter bij. Het KNMI verwacht meer, omdat het verwacht dat de stijging versnelt.
+Drie millimeter per jaar is makkelijk weg te wuiven. Sinds 1993 is het opgeteld tot ongeveer 10 centimeter. Met de snelheid van vandaag komt er tot 2100 nog 24 centimeter bij. Het KNMI verwacht meer, omdat het verwacht dat de stijging versnelt.
 
 Kunnen de dijken het aan? Technisch kan het land worden beschermd tegen [maximaal drie meter](https://www.rijksoverheid.nl/actueel/nieuws/2023/11/09/nederland-voorlopig-veilig-voor-stijgende-zee-maar-moet-leren-omgaan-met-verzilting). In het slechtste geval komt dat niveau kort na 2100. In het beste geval is het er in 2300 nog niet. Veilig blijven kost veel geld, zand en ruimte.
 
@@ -167,32 +157,12 @@ Hitte is het stillere gevaar. Meer dan [800 mensen per jaar](https://nos.nl/l/26
 
 Met de eigen CO2 gaat het minder goed. De uitstoot was in 2025 [36% lager dan in 1990](https://www.cbs.nl/nl-nl/dossier/dossier-broeikasgassen/hoofdcategorieen/hoe-groot-is-onze-broeikasgasuitstoot-wat-is-het-doel-). Het wettelijke doel voor 2030 is 55%. Het eigen onderzoeksbureau van de overheid schat de kans dat dit lukt op [minder dan 5%](https://www.pbl.nl/actueel/nieuws/grote-kloof-tussen-ambitie-en-beleid-richting-2040-emissiereductie-2030-stagneert).
 
-## Hoe lees je de volgende krantenkop
-
-Met drie vragen kom je door het meeste klimaatnieuws heen.
-
-1. Is dit gemeten, berekend met een model, of geschat?
-2. Wat ontbreekt er? Een verhaal over hitte moet kou noemen. Een verhaal over schade moet noemen hoeveel meer er is om te beschadigen.
-3. Als iemand een oplossing aanbiedt: wat kost die, wie wint erbij, en wie heeft de som gecontroleerd?
-
-Probeer ze op een verzonnen krantenkop: “Klimaatverandering maakt ons 10% armer in 2050.” Ten eerste is dit een uitkomst van een model, want niemand kan 2050 meten. Ten tweede ontbreekt waarmee de 10% wordt vergeleken. Meestal betekent het 10% minder dan we zonder opwarming hadden gehad. Als de inkomens anders zouden verdubbelen, groeien ze nog steeds met 80%. Dat is een echt verlies, maar het is heel iets anders dan 10% armer zijn dan vandaag.
-
-Paniek behandelt elke gok als een feit. Ontkenning behandelt elk feit als een gok. Het bewijs steunt geen van beide. Het beschrijft een ernstig probleem dat mensen hebben veroorzaakt, dat we kunnen meten, en dat we nog kunnen beïnvloeden.
-
-De opwarming tot nu toe staat vast. Hoe erg het wordt hangt af van twee dingen: hoe sterk de aarde reageert, en wat wij hierna doen. Alleen het tweede hebben we zelf in de hand.
-
 ## De natuur die we kunnen verliezen
 
 Een paar graden kan onschuldig klinken. De natuur laat zien wat ze betekenen. Sommige dingen die wij gewoon vinden, zijn misschien zeldzaam of verdwenen als onze kleinkinderen opgroeien.
 
 **Koraalriffen.**\
 Koraal leeft samen met kleine algen die het voeden. Als de zee te warm wordt, stoot het koraal ze af, wordt wit en kan verhongeren. Tussen 2023 en 2025 kreeg [84% van de riffen in de wereld](https://www.nature.com/articles/s41586-026-11263-3) te maken met hitte die sterk genoeg was om dit te veroorzaken. Het VN-klimaatpanel verwacht dat riffen bij 1,5 °C opwarming nog eens 70 tot 90% krimpen, en bij 2 °C meer dan 99%. Riffen kunnen herstellen als ze tijd krijgen. In het noorden van het Groot Barrièrerif [steeg de koraalbedekking in 2026 van 30% naar 35%](https://www.aims.gov.au/information-centre/news-and-stories/reef-relief-how-late-summer-monsoon-helped-cool-great-barrier-reef-just-right-time). Maar dat rif is sinds 2016 zes keer wit geworden, dus de pauzes worden kort.
-
-**Gletsjers in de Alpen.**\
-Ongeveer [de helft van het ijs is in 2050 verdwenen](https://wsl.ch/en/news/one-third-of-alpine-glaciers-could-be-saved), bijna wat we ook doen. Daarna tellen onze keuzes. Bij beperkte opwarming is er in 2100 ongeveer een derde over. Bij sterke opwarming blijven alleen een paar hoge plekken over. Als je daar hebt gewandeld of geskied, heb je ijs gezien dat je kleinkinderen misschien alleen van foto's kennen.
-
-**IJsberen.**\
-De ijsbeer is het bekendste symbool van klimaatverandering, en het verhaal is minder eenvoudig dan de plaatjes doen denken. Er zijn er [ongeveer 26.000](https://interactive.carbonbrief.org/polar-bears-climate-change-what-does-science-say/index.html). Drie groepen krimpen, en voor een aantal andere hebben we geen goede cijfers. Op Spitsbergen zijn de beren tot nu toe [in goede conditie gebleven](https://polarbearsinternational.org/polar-bears/polar-bear-facts/status/), hoewel het zee-ijs daar snel verdwijnt. De zorg gaat over later. Beren jagen vanaf het ijs op zeehonden. Bij zeer hoge uitstoot zijn er in 2100 misschien nog maar een paar groepen in het hoge noorden over.
 
 **De Waddenzee.**\
 Twee keer per dag valt de zeebodem hier droog, en miljoenen vogels komen eten. Door zand en slib groeien de platen mee met de zee. Als de zee sneller stijgt dan zij kunnen groeien, blijven ze onder water. In één westelijk deel [kan dat rond 2030 beginnen](https://www.waddenacademie.nl/fileadmin/inhoud/pdf/04-bibliotheek/Factsheet_Climate_change_Wadden_Sea_Region_2022-01.pdf). In de meeste andere delen wordt het [niet voor 2100 verwacht](https://www.cambridge.org/core/journals/netherlands-journal-of-geosciences/collections/sea-level-rise-subsidence-and-morphodynamics-in-the-dutch-wadden-sea).
@@ -231,23 +201,13 @@ Met het huidige beleid gaat de wereld deze eeuw naar [ongeveer 2,8 °C opwarming
 De oceanen hebben eeuwen nodig om onze CO2 op te nemen. Zelfs daarna zit [20 tot 35% ervan nog in de lucht](https://climate.uchicago.edu/working-papers/atmospheric-lifetime-of-fossil-fuel-carbon-dioxide/). Er is ook goed nieuws. Als de wereld stopt met CO2 toevoegen, [stopt de opwarming ook ongeveer](https://www.carbonbrief.org/explainer-will-global-warming-stop-as-soon-as-net-zero-emissions-are-reached/). Maar de temperatuur blijft dan eeuwenlang ongeveer gelijk. Denk aan een bad met een bijna verstopte afvoer. Als je de kraan dichtdraait, stijgt het water niet meer, maar het bad loopt niet leeg.
 
 **De zee blijft eeuwenlang stijgen.**\
-Grote ijskappen smelten langzaam, zoals een blok ijs op het aanrecht. De warmte van vandaag werkt er nog lang op door nadat wij zijn gestopt. Ongeveer 125.000 jaar geleden was de aarde ruwweg zo warm als nu, en de zee stond [5 tot 10 meter hoger](https://iccinet.org/ipcc-sixth-assessment-report-ar6-release-of-wg1-report-the-physical-science-basis-of-climate-change/amp/). Het KNMI noemt een stijging van [enkele meters in 2300](https://www.knmi.nl/over-het-knmi/nieuws/zeespiegel-stijgt-door-na-2100) realistisch. Bedenk dat de Nederlandse dijken technisch ongeveer drie meter aankunnen.
-
-Hoe warm het wordt maakt een groot verschil:
-
-| Opwarming | [Zeespiegelstijging in 2100](https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/) | [Zeespiegelstijging in 2300](https://www.knmi.nl/over-het-knmi/nieuws/zeespiegel-stijgt-door-na-2100) | [Zeespiegelstijging over 2.000 jaar](https://iccinet.org/ipcc-sixth-assessment-report-ar6-release-of-wg1-report-the-physical-science-basis-of-climate-change/amp/) | [Soorten die dreigen uit te sterven](https://par.nsf.gov/servlets/purl/10570308) |
-| --- | --- | --- | --- | --- |
-| 1,5 °C | 28 tot 55 cm | geen apart cijfer | 2 tot 3 meter | 1,8% |
-| 2 °C | 32 tot 62 cm | een halve meter tot 3 meter | 2 tot 6 meter | 2,7% |
-| Ongeveer 5 °C | 63 tot 101 cm | 2 tot 7 meter | 19 tot 22 meter | ongeveer 30% |
-
-De laatste rij is een slechtste geval dat wetenschappers nu [zeer onwaarschijnlijk](https://media.nature.com/original/magazine-assets/d41586-020-00177-3/d41586-020-00177-3.pdf) noemen. Daarvoor zou vijf keer zoveel kolen nodig zijn als we vandaag verbranden. Alle zeespiegels zijn wereldgemiddelden. De cijfers voor 2100 en 2300 in de middelste rij komen uit een toekomst die net onder 2 °C blijft.
+Grote ijskappen smelten langzaam. De warmte van vandaag werkt er nog lang op door nadat wij zijn gestopt. Ongeveer 125.000 jaar geleden was de aarde ruwweg zo warm als nu, en de zee stond [5 tot 10 meter hoger](https://iccinet.org/ipcc-sixth-assessment-report-ar6-release-of-wg1-report-the-physical-science-basis-of-climate-change/amp/). Het KNMI noemt een stijging van [enkele meters in 2300](https://www.knmi.nl/over-het-knmi/nieuws/zeespiegel-stijgt-door-na-2100) realistisch.
 
 **Een deel is niet terug te draaien.**\
 Een soort die uitsterft komt niet terug. Een grote ijskap kan ook een punt passeren waarna het smelten vanzelf doorgaat. Voor Groenland is dat [mogelijk bij de temperatuur van vandaag](https://www.carbonbrief.org/global-warming-above-1-5c-could-trigger-multiple-tipping-points), al zou het smelten dan 1.000 jaar of langer duren. Niemand weet precies waar zo'n punt ligt. Andere wetenschappers waarschuwen dat de populaire term “kantelpunt” [meer zekerheid suggereert dan er is](https://www.nature.com/articles/s41558-024-02196-8).
 
 **Het raakt de armste mensen het hardst.**\
-Bij 2,7 °C zouden ongeveer [2 miljard mensen](https://iiasa.ac.at/news/may-2023/limiting-global-warming-to-15degc-would-save-billions-from-dangerously-hot-climate) wonen op plekken met een gemiddelde temperatuur van 29 °C of meer, dag en nacht, het hele jaar. Dat is 22% van de mensheid. Bij 1,5 °C zou het 5% zijn. Een ander onderzoek keek naar een toekomst met zeer hoge uitstoot. Tegen het einde van de eeuw [stijgt de sterfte in arme landen en daalt ze in rijke landen](https://epic.uchicago.edu/insights/valuing-the-global-mortality-consequences-of-climate-change-accounting-for-adaptation-costs-and-benefits/), waar de winters zachter worden en mensen koeling kunnen betalen. Bij gematigde uitstoot is de schade door die sterfte 84% kleiner. Veel van de mensen die risico lopen wonen in landen die veel minder uitstoten dan gemiddeld.
+Bij 2,7 °C zouden ongeveer [2 miljard mensen](https://iiasa.ac.at/news/may-2023/limiting-global-warming-to-15degc-would-save-billions-from-dangerously-hot-climate) wonen op plekken met een gemiddelde temperatuur van 29 °C of meer. Dat is 22% van de mensheid. Bij 1,5 °C zou het 5% zijn. In een toekomst met zeer hoge uitstoot [stijgt de sterfte in arme landen en daalt ze in rijke landen](https://epic.uchicago.edu/insights/valuing-the-global-mortality-consequences-of-climate-change-accounting-for-adaptation-costs-and-benefits/), waar de winters zachter worden en mensen koeling kunnen betalen. Veel van de mensen die risico lopen wonen in landen die veel minder uitstoten dan gemiddeld.
 
 **De rekening is waarschijnlijk hoog, maar niemand weet hoe hoog.**\
 Een overzicht van veel onderzoeken schat de schade bij 3 °C op [ongeveer 7 tot 13% van het wereldinkomen](https://link.springer.com/article/10.1007/s10640-025-01016-7), vergeleken met een wereld zonder opwarming. Het echte getal kan dicht bij nul liggen, of oplopen tot 25%. Een andere bekende schatting is maar 1,6%. Die onzekerheid is geen reden om achterover te leunen. Je verzekert je huis tegen brand zonder te weten of het ooit zal branden.
@@ -255,6 +215,20 @@ Een overzicht van veel onderzoeken schat de schade bij 3 °C op [ongeveer 7 tot 
 Niets hiervan betekent het einde van de mensheid. De onderzoeken hierboven laten dat niet zien, en mensen zijn goed in aanpassen. Wat ze laten zien is een keuze die heel ver reikt. Wat wij in een paar decennia uitstoten, bepaalt de kust, de hitte en de natuur voor duizenden jaren.
 
 Wetenschap kan ons vertellen wat er waarschijnlijk gebeurt. Ze kan ons niet vertellen hoeveel we moeten betalen om het te voorkomen. Dat hangt af van hoeveel waarde we hechten aan mensen die ver weg wonen, of die nog niet geboren zijn.
+
+## Hoe lees je de volgende krantenkop
+
+Met drie vragen kom je door het meeste klimaatnieuws heen.
+
+1. Is dit gemeten, berekend met een model, of geschat?
+2. Wat ontbreekt er? Een verhaal over hitte moet kou noemen. Een verhaal over schade moet noemen hoeveel meer er is om te beschadigen.
+3. Als iemand een oplossing aanbiedt: wat kost die, wie wint erbij, en wie heeft de som gecontroleerd?
+
+Probeer ze op een verzonnen krantenkop: “Klimaatverandering maakt ons 10% armer in 2050.” Ten eerste is dit een uitkomst van een model, want niemand kan 2050 meten. Ten tweede ontbreekt waarmee de 10% wordt vergeleken. Meestal betekent het 10% minder dan we zonder opwarming hadden gehad. Als de inkomens anders zouden verdubbelen, groeien ze nog steeds met 80%. Dat is een echt verlies, maar het is heel iets anders dan 10% armer zijn dan vandaag.
+
+Paniek behandelt elke gok als een feit. Ontkenning behandelt elk feit als een gok. Het bewijs steunt geen van beide. Het beschrijft een ernstig probleem dat mensen hebben veroorzaakt, dat we kunnen meten, en dat we nog kunnen beïnvloeden.
+
+De opwarming tot nu toe staat vast. Hoe erg het wordt hangt af van twee dingen: hoe sterk de aarde reageert, en wat wij hierna doen. Alleen het tweede hebben we zelf in de hand.
 
 ## Over de bronnen
 

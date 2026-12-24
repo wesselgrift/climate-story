@@ -2,9 +2,9 @@
 
 Snapshot of 24 December 2026
 
-Climate change is real, and people cause most of it. Many of the scariest headlines about it are still wrong. Both of these statements fit the evidence, and most public debate only has room for one of them.
+Climate change is real, and people cause most of it. Some of the most alarming claims about it still go beyond the evidence. Both statements are true at the same time.
 
-Turn on the news and every storm seems to be a sign of the end. Open the wrong website and the whole thing is a hoax. The evidence tells a calmer and more interesting story. Some parts are as certain as science gets. Other parts are educated guesses.
+Follow the news for a while and it can feel as if every storm is a sign of the end. Most reports do not say that, but the feeling is easy to get. Elsewhere you can read that the whole thing is a hoax. The evidence tells a calmer and more interesting story. Some parts are as certain as science gets. Other parts are educated guesses.
 
 This essay sorts one from the other. It starts with a gas you cannot see and ends behind the Dutch dikes.
 
@@ -15,7 +15,7 @@ The case for human-made climate change is a chain. Each link rests on the one be
 **There is more CO2 in the air.** \
 Antarctic ice holds tiny bubbles of old air, a [record that goes back 800,000 years](https://epic.awi.de/42224). Before industry, the air held about 280 parts of CO2 per million. In 2025 it held [about 427](https://wmo.int/media/news/greenhouse-gas-levels-once-again-reach-record-high).
 
-That sounds like almost nothing. Picture a crowd of 10,000 people, where each person is a bit of air. Before industry, about 3 of them were CO2. Now it is about 4. Small amounts can still do a lot. A few drops of ink are enough to color a whole glass of water.
+That sounds like almost nothing. Picture a crowd of 10,000 people, where each person is a bit of air. Before industry, about 3 of them were CO2. Now it is about 4.
 
 **We put it there.** \
 To see why, follow all the carbon that goes into and out of the air. Nature puts a lot in. Plants, animals and soils breathe out CO2, and the sea gives some off. Every year, land and sea release [more than 200 billion tonnes of carbon](https://www.everycrsreport.com/reports/R47214.html). Nature also takes a lot out, roughly as much as it puts in. Plants absorb CO2 to grow, and seawater dissolves it.
@@ -28,12 +28,7 @@ With the real numbers for 2025, we added 11.7 and the air gained 4.4. So nature 
 
 One year does not explain the whole rise. But the same sum gives the same answer for [nearly every year since the late 1950s](https://scienceofclimatechange.org/wp-content/uploads/Engelbeen-2023-Comments-Harde.pdf). For the time before that, we have the air bubbles in the ice. CO2 stayed at [about 280 for several thousand years](https://www.ipcc.ch/site/assets/uploads/2018/02/TAR-03.pdf) before industry. So nature’s flows were close to balance for all that time. The steady climb began when people started to burn coal, oil and gas on a large scale.
 
-One objection remains. Nature could have started to release more as well, while its extra uptake hides it. The sum alone cannot rule that out. That is why the carbon and oxygen measurements below matter.
-
-- **The type of carbon.** Living things contain a little carbon-14, which slowly disappears after they die. Coal, oil and gas are so old that they have none left. If we fill the air with that old carbon, the share of carbon-14 should drop. It did, by [about 2% between 1850 and 1950](https://pmc.ncbi.nlm.nih.gov/articles/PMC7757245). Later nuclear bomb tests added carbon-14 and hid the signal for a while.
-- **The oxygen.** Burning uses up oxygen. If the extra CO2 simply bubbled out of the sea, oxygen would not fall this way. Measurements show that [oxygen is falling](https://www.scrippso2.ucsd.edu/assets/publications/ManningandKeeling2006.pdf) in the pattern that burning predicts. The drop is tiny, so it does not affect our breathing.
-
-Volcanoes also release old carbon without carbon-14, but they do not use up oxygen the way a fire does. The carbon, the oxygen and the bookkeeping together leave one explanation that fits: it’s us.
+Two other measurements confirm this. Coal, oil and gas contain no carbon-14, and the share of carbon-14 in the air dropped by [about 2% between 1850 and 1950](https://pmc.ncbi.nlm.nih.gov/articles/PMC7757245). Burning also uses up oxygen, and [oxygen is falling](https://www.scrippso2.ucsd.edu/assets/publications/ManningandKeeling2006.pdf) in the pattern that burning predicts. The bookkeeping, the carbon and the oxygen leave one explanation that fits: it’s us.
 
 **CO2 holds heat.** \
 In 1856 Eunice Foote put CO2 in a glass cylinder and [set it in the sun](https://www.aps.org/apsnews/2023/07/carbon-dioxide-atmosphere-eunice-foote). It warmed more than ordinary air and cooled more slowly. Physicists who doubt the climate alarm [calculate the same basic effect](https://arxiv.org/pdf/2006.03098) today.
@@ -52,8 +47,6 @@ Suppose the sun were the cause. Then the air should warm from top to bottom. Ins
 Think of a house with a cold attic. If you insulate the attic floor, the rooms below get warmer and the attic gets colder, because less heat leaks up. If the sun shone harder on the house, both would get warmer. The real atmosphere is more complex, but the clue is the same. Warm below and cold above points to insulation.
 
 One big question stays open: how strongly does the Earth react? If CO2 doubles, a [major review](https://www.weforum.org/stories/2020/07/climate-change-equilibrium-climate-sensitivity-global-warming/) expects 2.6 to 4.1 °C of warming. A [critical researcher](https://link.springer.com/article/10.1007/s00382-022-06468-x) used the same method with other inputs and got about 2.2 °C. The gap between those numbers is the gap between a serious problem and a very serious one.
-
-It is like turning up the heating in a house you do not know. Everyone agrees that the room will get warmer. The argument is about whether it ends up two degrees warmer or four.
 
 ## What the warming does
 
@@ -100,9 +93,6 @@ The EU produces [5.8% of the world’s greenhouse gases](https://edgar.jrc.ec.eu
 
 Picture a street with 17 houses that all dump waste in the same ditch. The EU is one of those houses. If it stops alone, it pays the full cost, and the ditch gets only a little cleaner. If all 17 stop, everyone gets a clean ditch, and the same money was well spent. The two estimates are so far apart partly because they make different assumptions about the other 16 houses.
 
-**Some tools work better than others.** \
-Making companies pay for their CO2 cut emissions by [about 10%](https://www.lse.ac.uk/granthaminstitute/?p=63111) in its early years, without clear harm to those companies. Farm subsidies did far worse. The EU counted more than 100 billion euros of them as climate spending, and its own auditors found that [farm emissions had not changed since 2010](https://op.europa.eu/webpub/eca/special-reports/cap-and-climate-16-2021/en).
-
 The most surprising finding may be how often the sum is missing. Of 22 European policies checked for this essay, only three had a full count of costs and benefits. All three came from studies made for the EU’s own proposals.
 
 ## Six EU policies that deserve doubt
@@ -116,7 +106,7 @@ A power plant that burns wood releases CO2 straight away. In the EU’s carbon m
 Biofuel sounds clean, but the crops need land, and that can lead to cleared forest. The EU’s auditors say the [climate benefit is often overstated](https://www.eca.europa.eu/ECAHTMLNews/NEWS-SR-2023-29/en/body.html). They also found that buying emission permits is cheaper than cutting CO2 with biofuel. Aviation has its own problem. By 2030, 6% of its fuel must be sustainable. In 2023 the EU could make barely a tenth of what that takes.
 
 **Paying farmers to farm drained peat.**\
-Peat is wet soil full of old plant remains. When it is drained for farming, it slowly releases its carbon. This land is about 2% of EU farmland and causes [about 20% of farm emissions](https://op.europa.eu/webpub/eca/special-reports/cap-and-climate-16-2021/en). The auditors found that farmers received subsidies for using it, and could lose them if they made the land wet again. The audit covers 2014 to 2020, and the rules have changed since then.
+Peat is wet soil full of old plant remains. When it is drained for farming, it slowly releases its carbon. This land is about 2% of EU farmland and causes [about 20% of farm emissions](https://op.europa.eu/webpub/eca/special-reports/cap-and-climate-16-2021/en). The EU counted more than 100 billion euros of farm subsidies as climate spending, and its auditors found that farm emissions had not changed since 2010. They also found that farmers received subsidies for using this land, and could lose them if they made it wet again. The audit covers 2014 to 2020, and the rules have changed since then.
 
 **Renovating homes on a fixed deadline.**\
 An early version of the EU buildings law gave every home a minimum energy label by a set date. A study of two Italian regions put the cost at [119 billion euros, against 3.3 billion a year in lower energy bills](https://www.research.unipd.it/retrieve/dcbb2c2e-5c89-48b9-9921-0cacb46b68a1/1-s2.0-S1051137725000166-main.pdf). At that rate it takes about 36 years to earn the money back. The worst homes do better, at about 11 years, but only if you put a very high price on the CO2 they save. The final law is milder and has no deadline for each separate home.
@@ -159,7 +149,7 @@ The Netherlands has more to lose than most rich countries, and more practice at 
 
 The sea along the coast has risen [3.2 millimetres a year since 1993](https://www.welingelichtekringen.nl/natuur-en-milieu/de-zee-stijgt-sneller-dit-betekent-het-voor-zeeland-rotterdam-het-ijsselmeer-en-de-wadden). By around 2100, KNMI expects roughly half a metre to a metre more. If Antarctic ice melts unusually fast, it could be two metres.
 
-Three millimetres is only a little more than the thickness of a one-euro coin, which is easy to shrug off. Since 1993 it has added up to about 10 centimetres, roughly the width of a hand. At today’s speed, another 24 centimetres would follow by 2100. KNMI expects more than that because it expects the rise to speed up.
+Three millimetres a year is easy to shrug off. Since 1993 it has added up to about 10 centimetres. At today’s speed, another 24 centimetres would follow by 2100. KNMI expects more than that because it expects the rise to speed up.
 
 Can the dikes cope? Technically, the country can be protected against [up to three metres](https://www.rijksoverheid.nl/actueel/nieuws/2023/11/09/nederland-voorlopig-veilig-voor-stijgende-zee-maar-moet-leren-omgaan-met-verzilting). In the worst case that level arrives soon after 2100. In the best case it has not arrived by 2300. Staying safe will take a lot of money, sand and space.
 
@@ -167,32 +157,12 @@ Heat is the quieter danger. More than [800 people a year](https://nos.nl/l/26152
 
 The country is doing less well on its own CO2. Emissions in 2025 were [36% lower than in 1990](https://www.cbs.nl/nl-nl/dossier/dossier-broeikasgassen/hoofdcategorieen/hoe-groot-is-onze-broeikasgasuitstoot-wat-is-het-doel-). The legal goal for 2030 is 55%. The government’s own research agency puts the chance of reaching it at [less than 5%](https://www.pbl.nl/actueel/nieuws/grote-kloof-tussen-ambitie-en-beleid-richting-2040-emissiereductie-2030-stagneert).
 
-## How to read the next headline
-
-Three questions will get you through most climate news.
-
-1. Was this measured, calculated by a model, or guessed?
-2. What is missing? A story about heat should mention cold. A story about damage should mention how much more there is to damage.
-3. If someone offers a solution, what does it cost, who gains, and who checked the sum?
-
-Try them on an invented headline: “Climate change will make us 10% poorer by 2050.” First, this is a model result, because nobody can measure 2050. Second, it leaves out what the 10% is compared with. It usually means 10% less than we would have had without warming. If incomes would have doubled, they would still grow by 80%. That is a real loss, but it is very different from being 10% poorer than today.
-
-Panic treats every guess as a fact. Denial treats every fact as a guess. The evidence supports neither. It describes a serious problem that people caused, that we can measure, and that we can still influence.
-
-The warming so far is settled. How bad it gets depends on two things: how strongly the Earth reacts, and what we do next. Only the second one is up to us.
-
 ## The nature we could lose
 
 A few degrees can sound harmless. Nature shows what they mean. Some things that we find normal may be rare or gone when our grandchildren grow up.
 
 **Coral reefs.**\
 Coral lives together with tiny algae that feed it. When the sea gets too warm, the coral pushes them out, turns white and can starve. Between 2023 and 2025, [84% of the world’s reefs](https://www.nature.com/articles/s41586-026-11263-3) went through heat strong enough to cause this. The UN climate panel expects reefs to shrink by another 70 to 90% at 1.5 °C of warming, and by more than 99% at 2 °C. Reefs can recover if they get time. In the north of the Great Barrier Reef, coral cover [rose from 30% to 35% in 2026](https://www.aims.gov.au/information-centre/news-and-stories/reef-relief-how-late-summer-monsoon-helped-cool-great-barrier-reef-just-right-time). But that reef has turned white six times since 2016, so the breaks are getting short.
-
-**Glaciers in the Alps.**\
-About [half of the ice will be gone by 2050](https://wsl.ch/en/news/one-third-of-alpine-glaciers-could-be-saved), almost whatever we do. After that, our choices count. With limited warming, about a third is left in 2100. With strong warming, only a few high patches remain. If you have hiked or skied there, you have seen ice that your grandchildren may know only from photos.
-
-**Polar bears.**\
-The polar bear is the best-known symbol of climate change, and the story is less simple than the pictures suggest. There are [about 26,000](https://interactive.carbonbrief.org/polar-bears-climate-change-what-does-science-say/index.html). Three groups are shrinking, and for several others we lack good numbers. On Spitsbergen, the bears have so far [stayed in good shape](https://polarbearsinternational.org/polar-bears/polar-bear-facts/status/), although the sea ice there is disappearing fast. The worry is about later. Bears hunt seals from the ice. With very high emissions, only a few groups in the far north may be left by 2100.
 
 **The Wadden Sea.**\
 Twice a day the sea floor falls dry here, and millions of birds come to eat. Sand and mud make the flats grow along with the sea. If the sea rises faster than they can grow, they stay under water. In one western part, that [could begin around 2030](https://www.waddenacademie.nl/fileadmin/inhoud/pdf/04-bibliotheek/Factsheet_Climate_change_Wadden_Sea_Region_2022-01.pdf). In most other parts it is [not expected before 2100](https://www.cambridge.org/core/journals/netherlands-journal-of-geosciences/collections/sea-level-rise-subsidence-and-morphodynamics-in-the-dutch-wadden-sea).
@@ -253,23 +223,13 @@ With today’s policies, the world is heading for [about 2.8 °C of warming this
 The oceans need centuries to take up our CO2. Even after that, [20 to 35% of it is still in the air](https://climate.uchicago.edu/working-papers/atmospheric-lifetime-of-fossil-fuel-carbon-dioxide/). There is good news as well. When the world stops adding CO2, the warming [more or less stops too](https://www.carbonbrief.org/explainer-will-global-warming-stop-as-soon-as-net-zero-emissions-are-reached/). But the temperature then stays about the same for centuries. Think of a bath with a nearly blocked drain. Closing the tap stops the water from rising, but it does not empty the bath.
 
 **The sea keeps rising for centuries.**\
-Big ice sheets melt slowly, like a block of ice on the kitchen counter. The warmth of today keeps working on them long after we stop. About 125,000 years ago the Earth was roughly as warm as it is now, and the sea stood [5 to 10 metres higher](https://iccinet.org/ipcc-sixth-assessment-report-ar6-release-of-wg1-report-the-physical-science-basis-of-climate-change/amp/). KNMI calls a rise of [several metres by 2300](https://www.knmi.nl/over-het-knmi/nieuws/zeespiegel-stijgt-door-na-2100) realistic. Remember that the Dutch dikes can technically handle about three.
-
-How warm it gets makes a large difference:
-
-| Warming | [Sea level rise by 2100](https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/) | [Sea level rise by 2300](https://www.knmi.nl/over-het-knmi/nieuws/zeespiegel-stijgt-door-na-2100) | [Sea level rise over 2,000 years](https://iccinet.org/ipcc-sixth-assessment-report-ar6-release-of-wg1-report-the-physical-science-basis-of-climate-change/amp/) | [Species at risk of dying out](https://par.nsf.gov/servlets/purl/10570308) |
-| --- | --- | --- | --- | --- |
-| 1.5 °C | 28 to 55 cm | no separate figure | 2 to 3 metres | 1.8% |
-| 2 °C | 32 to 62 cm | half a metre to 3 metres | 2 to 6 metres | 2.7% |
-| About 5 °C | 63 to 101 cm | 2 to 7 metres | 19 to 22 metres | about 30% |
-
-The last row is a worst case that scientists now call [highly unlikely](https://media.nature.com/original/magazine-assets/d41586-020-00177-3/d41586-020-00177-3.pdf). It would take five times as much coal as we burn today. All sea levels are world averages. The figures for 2100 and 2300 in the middle row come from a future that stays just under 2 °C.
+Big ice sheets melt slowly. The warmth of today keeps working on them long after we stop. About 125,000 years ago the Earth was roughly as warm as it is now, and the sea stood [5 to 10 metres higher](https://iccinet.org/ipcc-sixth-assessment-report-ar6-release-of-wg1-report-the-physical-science-basis-of-climate-change/amp/). KNMI calls a rise of [several metres by 2300](https://www.knmi.nl/over-het-knmi/nieuws/zeespiegel-stijgt-door-na-2100) realistic.
 
 **Some of it cannot be undone.**\
 A species that dies out does not come back. A large ice sheet may also pass a point where the melting continues by itself. For Greenland that is [possible at today’s temperature](https://www.carbonbrief.org/global-warming-above-1-5c-could-trigger-multiple-tipping-points), although the melting would then take 1,000 years or more. Nobody knows exactly where such a point lies. Other scientists warn that the popular term “tipping point” [suggests more certainty than there is](https://www.nature.com/articles/s41558-024-02196-8).
 
 **It hits the poorest people hardest.**\
-At 2.7 °C, about [2 billion people](https://iiasa.ac.at/news/may-2023/limiting-global-warming-to-15degc-would-save-billions-from-dangerously-hot-climate) would live in places with an average temperature of 29 °C or more, day and night, all year. That is 22% of humanity. At 1.5 °C it would be 5%. Another study looked at a future with very high emissions. By the end of the century, [deaths rise in poor countries and fall in rich ones](https://epic.uchicago.edu/insights/valuing-the-global-mortality-consequences-of-climate-change-accounting-for-adaptation-costs-and-benefits/), where winters get milder and people can pay for cooling. With moderate emissions, the damage from those deaths is 84% smaller. Many of the people at risk live in countries that emit far less than average.
+At 2.7 °C, about [2 billion people](https://iiasa.ac.at/news/may-2023/limiting-global-warming-to-15degc-would-save-billions-from-dangerously-hot-climate) would live in places with an average temperature of 29 °C or more. That is 22% of humanity. At 1.5 °C it would be 5%. In a future with very high emissions, [deaths rise in poor countries and fall in rich ones](https://epic.uchicago.edu/insights/valuing-the-global-mortality-consequences-of-climate-change-accounting-for-adaptation-costs-and-benefits/), where winters get milder and people can pay for cooling. Many of the people at risk live in countries that emit far less than average.
 
 **The bill is probably large, but nobody knows how large.**\
 A review of many studies puts the damage at 3 °C at [about 7 to 13% of the world’s income](https://link.springer.com/article/10.1007/s10640-025-01016-7), compared with a world without warming. The real number could be close to zero, or as high as 25%. Another well-known estimate is only 1.6%. That uncertainty is no reason to relax. You insure your house against fire without knowing that it will ever burn.
@@ -277,6 +237,20 @@ A review of many studies puts the damage at 3 °C at [about 7 to 13% of the worl
 None of this means the end of humanity. The studies above do not show that, and people are good at adapting. What they show is a choice with a very long reach. What we release in a few decades shapes the coast, the heat and the wildlife for thousands of years.
 
 Science can tell us what is likely to happen. It cannot tell us how much we should pay to prevent it. That depends on how much we value people who live far away, or who are not born yet.
+
+## How to read the next headline
+
+Three questions will get you through most climate news.
+
+1. Was this measured, calculated by a model, or guessed?
+2. What is missing? A story about heat should mention cold. A story about damage should mention how much more there is to damage.
+3. If someone offers a solution, what does it cost, who gains, and who checked the sum?
+
+Try them on an invented headline: “Climate change will make us 10% poorer by 2050.” First, this is a model result, because nobody can measure 2050. Second, it leaves out what the 10% is compared with. It usually means 10% less than we would have had without warming. If incomes would have doubled, they would still grow by 80%. That is a real loss, but it is very different from being 10% poorer than today.
+
+Panic treats every guess as a fact. Denial treats every fact as a guess. The evidence supports neither. It describes a serious problem that people caused, that we can measure, and that we can still influence.
+
+The warming so far is settled. How bad it gets depends on two things: how strongly the Earth reacts, and what we do next. Only the second one is up to us.
 
 ## About the sources
 
