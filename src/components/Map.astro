@@ -261,13 +261,13 @@ const client = {
           <button type="button" data-zoom="out" aria-label={t.zoomOut} title={t.zoomOut} disabled>−</button>
           <button type="button" data-zoom="reset" aria-label={t.reset} title={t.reset} disabled>⤢</button>
         </div>
+        <button type="button" class="widen" aria-pressed="false">{t.wider}</button>
         <div class="tip" hidden></div>
       </div>
       <p class="zoom-hint">{t.zoomHint}</p>
 
       <div class="country" aria-live="polite">
         <p class="hint">{t.hint}</p>
-        <button type="button" class="widen" aria-pressed="false" hidden>{t.wider}</button>
         <div class="facts" hidden>
           <h3 data-f="name"></h3>
           <p class="where" data-f="region"></p>
@@ -499,7 +499,6 @@ const client = {
     select.value = country.empty ? '' : code;
     root.querySelector('.hint').hidden = true;
     facts.hidden = false;
-    widen.hidden = false;
     field('name').textContent = country.name;
     field('region').textContent = country.region ?? '';
     const note = country.empty ? t.noDataNote : country.drawn ? '' : t.tooSmall;

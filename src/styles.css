@@ -647,6 +647,7 @@ th {
 
 html:not(.js) .map-controls,
 html:not(.js) .zoom,
+html:not(.js) .widen,
 html:not(.js) .zoom-hint,
 html:not(.js) .country {
   display: none;
@@ -1025,13 +1026,10 @@ html:not(.js) .country {
 }
 
 /* Wider view: the map and the card step outside the text column. */
-.country {
-  position: relative;
-}
-
 .widen {
-  float: right;
-  margin: 0 0 0.5rem 1rem;
+  position: absolute;
+  left: 0.5rem;
+  bottom: 0.5rem;
   padding: 0.3rem 0.6rem;
   font: 0.8125rem var(--sans);
   color: var(--text);
