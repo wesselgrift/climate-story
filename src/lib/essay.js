@@ -69,5 +69,6 @@ export function loadEssay(lang) {
       throw new Error(`${file} has no section "${name}"`);
     }
   }
-  return { title, intro, sections };
+  const tldr = html(readFileSync(join(process.cwd(), lang === 'nl' ? 'tldr.nl.md' : 'tldr.md'), 'utf8'));
+  return { title, intro, tldr, sections };
 }

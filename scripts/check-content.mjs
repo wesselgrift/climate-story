@@ -18,6 +18,10 @@ if (enLinks.join('\n') !== nlLinks.join('\n')) {
   errors.push(`Essay links differ (en ${enLinks.length}, nl ${nlLinks.length}). First difference: ${enLinks[at]} | ${nlLinks[at]}`);
 }
 
+// ---- TL;DR: same number of points in both languages ----
+const points = (file) => read(file).split('\n').filter((l) => l.startsWith('- ')).length;
+if (points('tldr.md') !== points('tldr.nl.md')) errors.push('tldr.md and tldr.nl.md have a different number of points.');
+
 // "CO2" and decades such as "1950s" are words, not numbers to compare.
 const numbers = (text) =>
   (text.replace(/\]\([^)]+\)/g, ']').replace(/CO2/g, '').replace(/\d{4}s\b/g, '').match(/\d[\d.,]*\d|\d/g) ?? [])

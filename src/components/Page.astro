@@ -8,7 +8,7 @@ import { UI } from '../lib/i18n.js';
 
 const { lang } = Astro.props;
 const t = UI[lang];
-const { title, intro, sections } = loadEssay(lang);
+const { title, intro, tldr, sections } = loadEssay(lang);
 
 const entries = [...changelog].sort((a, b) => b.date.localeCompare(a.date));
 const longDate = (date) =>
@@ -30,6 +30,13 @@ const longDate = (date) =>
       </ol>
     </details>
   </nav>
+
+  <aside class="contents" aria-label={t.tldr}>
+    <details>
+      <summary>{t.tldr}</summary>
+      <Fragment set:html={tldr} />
+    </details>
+  </aside>
 
   <main>
     {

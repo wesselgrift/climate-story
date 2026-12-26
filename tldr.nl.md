@@ -1,0 +1,7 @@
+- Klimaatverandering is echt, en mensen veroorzaken het grootste deel ervan. Het bewijs is een ketting met zes schakels, en elke schakel heeft zijn eigen bewijs.
+- Eén grote vraag staat open: hoe sterk reageert de aarde op extra CO2? Het antwoord bepaalt of het een ernstig of een zeer ernstig probleem is.
+- Sommige effecten zijn goed onderbouwd: meer hittegolven, zwaardere regen, smeltende gletsjers en een stijgende zee. Andere effecten zijn deels waar, en sommige zijn zwak of niet aangetoond.
+- Het nieuws laat vaak de helft weg. Kou doodt nog steeds veel meer mensen dan hitte. De schade door rampen groeit vooral omdat er meer mensen en bezit op riskante plekken zijn.
+- Een echt probleem maakt niet elke oplossing goed. Bescherming, zoals dijken, is de veiligste keuze. Van de 22 Europese maatregelen die zijn bekeken, hadden er maar 3 een volledige telling van kosten en baten.
+- Nederland kan deze eeuw waarschijnlijk aan. Maar de effecten duren duizenden jaren, sommige zijn niet terug te draaien, en ze raken de armste mensen het hardst.
+- Stel drie vragen bij de volgende krantenkop. Is dit gemeten, berekend met een model, of geschat? Wat ontbreekt er? Wat kost de oplossing, en wie heeft de som gecontroleerd?

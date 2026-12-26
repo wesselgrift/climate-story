@@ -106,7 +106,7 @@ summary {
 }
 
 /* Contents box */
-nav.contents {
+.contents {
   margin: 1.5rem 0;
   padding: 0.5rem 1rem;
   border: 1px solid var(--line);
@@ -114,17 +114,26 @@ nav.contents {
   font-size: 0.95rem;
 }
 
-nav.contents summary {
+.contents summary {
   font-weight: 700;
   padding: 0.35rem 0;
 }
 
-nav.contents ol {
+.contents ol {
   margin: 0.25rem 0 0.5rem;
   padding-left: 1.5rem;
 }
 
-nav.contents li {
+.contents ul {
+  margin: 0.25rem 0 0.5rem;
+  padding-left: 1.25rem;
+}
+
+.contents + .contents {
+  margin-top: -1rem;
+}
+
+.contents li {
   padding: 0.25rem 0;
 }
 

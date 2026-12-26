@@ -1,0 +1,7 @@
+- Climate change is real, and people cause most of it. The proof is a chain of six links, and each link has its own evidence.
+- One big question is open: how strongly the Earth reacts to extra CO2. The answer decides between a serious problem and a very serious one.
+- Some effects are well supported: more heatwaves, heavier rain, melting glaciers and a rising sea. Other effects are true in part, and some are weak or not shown.
+- The news often leaves half out. Cold still kills far more people than heat. Disaster damage grows mostly because more people and property stand in risky places.
+- A real problem does not make every solution good. Protection, such as dikes, is the safest bet. Of 22 European policies checked, only 3 had a full count of costs and benefits.
+- The Netherlands can probably handle this century. But the effects last for thousands of years, some cannot be undone, and they hit the poorest people hardest.
+- Ask three questions about the next headline. Was it measured, calculated by a model, or guessed? What is missing? What does the solution cost, and who checked the sum?

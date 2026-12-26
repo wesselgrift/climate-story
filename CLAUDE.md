@@ -12,6 +12,7 @@ This folder is the one source for the site. The Claude Doc named in `BRIEF.md` i
 | --- | --- |
 | `essay.md` | The essay in English. The master text. |
 | `essay.nl.md` | The Dutch essay. Same paragraphs, links and numbers as `essay.md`. It has `<!-- effects-table -->` where the English file has the effects table. |
+| `tldr.md`, `tldr.nl.md` | The short summary below the contents box. It must say what the essay says. Update it when the essay changes. |
 | `effects.json` | The slider: stops, effects, numbers, certainty, scenario, source links. |
 | `effects.nl.json` | Dutch text for each effect. Numbers and links stay in `effects.json`. |
 | `Climate hypotheses.xlsx` | The research base: hypotheses, evidence and EU policies. The method page shows the hypotheses, scores and sources from it, and offers the file as a download. |
