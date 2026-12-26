@@ -40,7 +40,7 @@ const { title, parts } = loadText(FILES[lang], {
   world: amount(emissions.world.co2),
   fetched: longDate(emissions.fetched),
   linked: places.effects.length,
-  covered: Object.values(measures.countries).filter((m) => m.policies).length,
+  covered: Object.values(measures.countries).filter((m) => m.policies?.complete).length,
   effects: effects.effects.length,
 });
 
@@ -93,6 +93,7 @@ const measuresFor = (iso3) => {
         .sort((a, b) => b[1] - a[1])
         .map(([sector, count]) => `${t.sector[sector]} ${count}`)
         .join(', '),
+      gaps: m.policies.complete ? '' : t.gaps.replace('{year}', m.policies.newest),
     },
     eu: measures.eu.members.includes(iso3),
   };
@@ -139,6 +140,8 @@ const client = {
   noDataNote: t.noDataNote,
   noData: t.noData,
   thin: t.thin,
+  wider: t.wider,
+  narrower: t.narrower,
   worldAverage: t.worldAverage.replace('{n}', amount(emissions.world.perPerson)),
   certainty: ui.certainty,
   scenario: ui.scenario,
@@ -264,6 +267,7 @@ const client = {
 
       <div class="country" aria-live="polite">
         <p class="hint">{t.hint}</p>
+        <button type="button" class="widen" aria-pressed="false" hidden>{t.wider}</button>
         <div class="facts" hidden>
           <h3 data-f="name"></h3>
           <p class="where" data-f="region"></p>
@@ -295,6 +299,7 @@ const client = {
               <dd data-f="trading"></dd>
             </dl>
             <p data-f="policies"></p>
+            <p class="gaps" data-f="gaps" hidden></p>
             <details class="policy-list" data-code="">
               <summary>{t.showPolicies}</summary>
               <div></div>
@@ -494,6 +499,7 @@ const client = {
     select.value = country.empty ? '' : code;
     root.querySelector('.hint').hidden = true;
     facts.hidden = false;
+    widen.hidden = false;
     field('name').textContent = country.name;
     field('region').textContent = country.region ?? '';
     const note = country.empty ? t.noDataNote : country.drawn ? '' : t.tooSmall;
@@ -514,6 +520,8 @@ const client = {
     box.querySelector('dl').hidden = !m;
     for (const name of ['netZero', 'tax', 'trading']) field(name).textContent = m?.[name] ?? '';
     field('policies').textContent = m?.policies ? `${m.policies.total} ${m.policies.sectors}.` : m ? t.thin : '';
+    field('gaps').textContent = m?.policies?.gaps ?? '';
+    field('gaps').hidden = !m?.policies?.gaps;
     const [own, eu] = box.querySelectorAll('.policy-list');
     own.hidden = !m?.policies;
     own.dataset.code = country.iso3;
@@ -590,6 +598,14 @@ const client = {
       }),
     );
   }
+
+  // The wider view gives the map and the card more room on a large screen.
+  const widen = root.querySelector('.widen');
+  widen.addEventListener('click', () => {
+    const wide = root.classList.toggle('wide');
+    widen.setAttribute('aria-pressed', wide);
+    widen.textContent = wide ? t.narrower : t.wider;
+  });
 
   svg.addEventListener('click', (event) => {
     if (!dragged) choose(event.target.dataset.iso);

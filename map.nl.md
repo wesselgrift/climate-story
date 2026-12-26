@@ -45,7 +45,7 @@ Het landpaneel toont ook wat een land doet. Dit zijn feiten over wat er bestaat.
 
 - **Doel voor netto nul.** Of het land een doel heeft om zijn uitstoot naar netto nul te brengen, hoe hard dat doel is en voor welk jaar. Een doel in de wet is harder dan een belofte. Landen tellen hun doelen op verschillende manieren.
 - **CO2-belasting en emissiehandel.** Of een bedrijf betaalt voor de CO2 die het uitstoot. De prijs is een gemiddelde over alle CO2 van het land. CO2 die er niet onder valt, telt als nul. De prijzen zijn in Amerikaanse dollars van 2021.
-- **Maatregelen van kracht.** Een lijst uit de Climate Policy Database. De makers houden de lijst bij voor {covered} landen en voor de EU. Voor andere landen heeft de lijst gaten, dus deze pagina toont die niet.
+- **Maatregelen van kracht.** Een lijst uit de Climate Policy Database. De makers houden de lijst bij voor {covered} landen en voor de EU. Voor andere landen heeft de lijst gaten. De pagina zegt dat dan en geeft het jaar van de nieuwste regel.
 
 De titels van de maatregelen zijn in het Engels. De database heeft fouten in haar labels, dus zie de lijst als een beginpunt.
 

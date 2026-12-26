@@ -70,8 +70,6 @@ def main():
     policies = {}
     for r in rows:
         code = r["country_iso"]
-        if code not in covered:
-            continue
         named = [s.strip() for s in r["sector"].split(",")]
         sector = next((s for s in named if s in SECTORS), "Other")
         link = re.search(r"https?://\S+", r["reference"])
@@ -93,7 +91,15 @@ def main():
             "trading": instrument(ets.get(code)),
             "taxPrice": round(float(tax_price[code]), 2) if float(tax_price.get(code) or 0) > 0 else None,
             "tradingPrice": round(float(ets_price[code]), 2) if float(ets_price.get(code) or 0) > 0 else None,
-            "policies": {"total": len(items), "sectors": dict(Counter(p[2] for p in items))} if items else None,
+            "policies": {
+                "total": len(items),
+                "sectors": dict(Counter(p[2] for p in items)),
+                # False means that the list has gaps.
+                "complete": code in covered,
+                "newest": max((p[1] for p in items if p[1]), default=None),
+            }
+            if items
+            else None,
         }
 
     data = {

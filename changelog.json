@@ -7,7 +7,7 @@
       "Method page added. It shows the 28 hypotheses, their scores and the 91 sources behind the essay.",
       "Map page added. It shows the CO2 emissions of 2025 per region and per country, from [Our World in Data](https://github.com/owid/co2-data).",
       "The map now shows, per country, the effects whose source names that country or its region. This holds for 7 of the 21 effects. New numbers per region and per country come from the [World Bank](https://www.worldbank.org/en/news/press-release/2021/09/13/climate-change-could-force-216-million-people-to-migrate-within-their-own-countries-by-2050) and from a [study of long-term sea level](https://iopscience.iop.org/article/10.1088/1748-9326/ac2e6b).",
-      "The map now shows measures per country: the net-zero target, carbon tax and emissions trading for about 200 countries, and the policies in force for 41 countries and the EU. Sources: [Net Zero Tracker](https://zerotracker.net/), [Our World in Data](https://ourworldindata.org/carbon-pricing) and the [Climate Policy Database](https://climatepolicydatabase.org/)."
+      "The map now shows measures per country: the net-zero target, carbon tax and emissions trading for about 200 countries, and the policies in force per country. The list is kept up to date for 41 countries and the EU. For other countries it has gaps, and the page says so. Sources: [Net Zero Tracker](https://zerotracker.net/), [Our World in Data](https://ourworldindata.org/carbon-pricing) and the [Climate Policy Database](https://climatepolicydatabase.org/)."
     ],
     "nl": [
       "Eerste versie van de site, op basis van de momentopname van het essay van 24 december 2026.",
@@ -15,7 +15,7 @@
       "Methodepagina toegevoegd. Die toont de 28 hypothesen, hun scores en de 91 bronnen achter het essay.",
       "Kaartpagina toegevoegd. Die toont de CO2-uitstoot van 2025 per werelddeel en per land, van [Our World in Data](https://github.com/owid/co2-data).",
       "De kaart toont nu per land de effecten waarvan de bron dat land of zijn regio noemt. Dat geldt voor 7 van de 21 effecten. Nieuwe getallen per regio en per land komen van de [Wereldbank](https://www.worldbank.org/en/news/press-release/2021/09/13/climate-change-could-force-216-million-people-to-migrate-within-their-own-countries-by-2050) en uit een [onderzoek naar de zeespiegel op lange termijn](https://iopscience.iop.org/article/10.1088/1748-9326/ac2e6b).",
-      "De kaart toont nu maatregelen per land: het doel voor netto nul, CO2-belasting en emissiehandel voor ongeveer 200 landen, en de maatregelen die van kracht zijn voor 41 landen en de EU. Bronnen: [Net Zero Tracker](https://zerotracker.net/), [Our World in Data](https://ourworldindata.org/carbon-pricing) en de [Climate Policy Database](https://climatepolicydatabase.org/)."
+      "De kaart toont nu maatregelen per land: het doel voor netto nul, CO2-belasting en emissiehandel voor ongeveer 200 landen, en de maatregelen die per land van kracht zijn. De lijst wordt bijgehouden voor 41 landen en de EU. Voor andere landen heeft ze gaten, en de pagina zegt dat. Bronnen: [Net Zero Tracker](https://zerotracker.net/), [Our World in Data](https://ourworldindata.org/carbon-pricing) en de [Climate Policy Database](https://climatepolicydatabase.org/)."
     ]
   }
 ]

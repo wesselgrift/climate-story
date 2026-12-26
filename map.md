@@ -45,7 +45,7 @@ The country panel also shows what a country does. These are facts about what exi
 
 - **Net-zero target.** Whether the country has a target to bring its emissions to net zero, how firm it is and for which year. A target in law is firmer than a pledge. Countries count their targets in different ways.
 - **Carbon tax and emissions trading.** Whether a company pays for the CO2 it emits. The price is an average over all CO2 of the country. CO2 that is not covered counts as zero. The prices are in US dollars of 2021.
-- **Policies in force.** A list from the Climate Policy Database. Its makers keep the list up to date for {covered} countries and for the EU. For other countries the list has gaps, so this page does not show it.
+- **Policies in force.** A list from the Climate Policy Database. Its makers keep the list up to date for {covered} countries and for the EU. For other countries the list has gaps. The page then says so and gives the year of the newest entry.
 
 The policy titles are in English. The database has mistakes in its labels, so treat the list as a starting point.
 

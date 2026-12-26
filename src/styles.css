@@ -1017,3 +1017,67 @@ html:not(.js) .country {
   margin: 0.2rem 0;
   overflow-wrap: anywhere;
 }
+
+.measures .gaps {
+  padding: 0.4rem 0.6rem;
+  border-left: 3px solid var(--rule);
+  background: var(--tint);
+}
+
+/* Wider view: the map and the card step outside the text column. */
+.country {
+  position: relative;
+}
+
+.widen {
+  float: right;
+  margin: 0 0 0.5rem 1rem;
+  padding: 0.3rem 0.6rem;
+  font: 0.8125rem var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  cursor: pointer;
+}
+
+@media (max-width: 52rem) {
+  .widen {
+    display: none;
+  }
+}
+
+@media (min-width: 52rem) {
+  .worldmap.wide {
+    width: min(72rem, 100vw - 3rem);
+    margin-left: calc(50% - min(72rem, 100vw - 3rem) / 2);
+  }
+
+  .worldmap.wide .facts:not([hidden]) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 2.5rem;
+    align-items: start;
+  }
+
+  .worldmap.wide .facts > h3,
+  .worldmap.wide .facts > .where,
+  .worldmap.wide .facts > .note {
+    grid-column: 1 / -1;
+  }
+
+  .worldmap.wide .facts > dl {
+    grid-area: 4 / 1;
+  }
+
+  .worldmap.wide .facts > .measures {
+    grid-area: 5 / 1;
+  }
+
+  .worldmap.wide .facts > .linked {
+    grid-area: 4 / 2 / 6 / 3;
+    margin-top: 0.75rem;
+    padding-top: 0;
+    border-top: 0;
+  }
+}

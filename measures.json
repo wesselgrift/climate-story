@@ -17,7 +17,7 @@
    "version": "2025"
   }
  },
- "fetched": "2026-12-24",
+ "fetched": "2026-12-26",
  "eu": {
   "members": [
    "AUT",
@@ -60,7 +60,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2015
+   }
   },
   "AGO": {
    "netZero": [
@@ -71,7 +78,18 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 11,
+    "sectors": {
+     "General": 6,
+     "Industry": 1,
+     "Transport": 1,
+     "Electricity and heat": 2,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "ALB": {
    "netZero": [
@@ -82,7 +100,15 @@
    "trading": "none",
    "taxPrice": 7.73,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 3,
+    "sectors": {
+     "Electricity and heat": 2,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "AND": {
    "netZero": [
@@ -93,7 +119,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 1,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "ARE": {
    "netZero": [
@@ -112,7 +146,9 @@
      "Electricity and heat": 10,
      "Transport": 3,
      "Buildings": 5
-    }
+    },
+    "complete": true,
+    "newest": 2024
    }
   },
   "ARG": {
@@ -133,7 +169,9 @@
      "Industry": 4,
      "Transport": 20,
      "Agriculture and forestry": 12
-    }
+    },
+    "complete": true,
+    "newest": 2026
    }
   },
   "ARM": {
@@ -145,7 +183,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 3,
+    "sectors": {
+     "General": 1,
+     "Industry": 1,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "ATG": {
    "netZero": [
@@ -156,7 +203,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "AUS": {
    "netZero": [
@@ -176,7 +230,9 @@
      "Transport": 19,
      "Agriculture and forestry": 6,
      "Buildings": 22
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "AUT": {
@@ -188,7 +244,17 @@
    "trading": "national",
    "taxPrice": null,
    "tradingPrice": 53.95,
-   "policies": null
+   "policies": {
+    "total": 8,
+    "sectors": {
+     "Industry": 1,
+     "General": 5,
+     "Electricity and heat": 1,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2018
+   }
   },
   "AZE": {
    "netZero": [
@@ -199,7 +265,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 2
+    },
+    "complete": false,
+    "newest": 2023
+   }
   },
   "BDI": {
    "netZero": [
@@ -210,7 +283,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 4,
+    "sectors": {
+     "General": 3,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "BEL": {
    "netZero": [
@@ -221,7 +302,18 @@
    "trading": "national",
    "taxPrice": null,
    "tradingPrice": 31.12,
-   "policies": null
+   "policies": {
+    "total": 32,
+    "sectors": {
+     "Buildings": 6,
+     "Transport": 7,
+     "Industry": 3,
+     "General": 8,
+     "Electricity and heat": 8
+    },
+    "complete": false,
+    "newest": 2019
+   }
   },
   "BEN": {
    "netZero": [
@@ -232,7 +324,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 6,
+    "sectors": {
+     "General": 5,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "BFA": {
    "netZero": [
@@ -243,7 +343,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 1,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "BGD": {
    "netZero": [
@@ -254,7 +362,17 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 8,
+    "sectors": {
+     "General": 4,
+     "Industry": 1,
+     "Buildings": 1,
+     "Electricity and heat": 2
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "BGR": {
    "netZero": [
@@ -265,7 +383,19 @@
    "trading": "national",
    "taxPrice": null,
    "tradingPrice": 46.14,
-   "policies": null
+   "policies": {
+    "total": 22,
+    "sectors": {
+     "General": 5,
+     "Industry": 2,
+     "Transport": 2,
+     "Electricity and heat": 5,
+     "Agriculture and forestry": 4,
+     "Buildings": 4
+    },
+    "complete": false,
+    "newest": 2019
+   }
   },
   "BHR": {
    "netZero": [
@@ -276,7 +406,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "BHS": {
    "netZero": [
@@ -287,7 +424,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 3,
+    "sectors": {
+     "Industry": 1,
+     "Agriculture and forestry": 1,
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2023
+   }
   },
   "BIH": {
    "netZero": [
@@ -298,7 +444,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 3,
+    "sectors": {
+     "Industry": 1,
+     "General": 2
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "BLR": {
    "netZero": [
@@ -309,7 +463,17 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 10,
+    "sectors": {
+     "Industry": 1,
+     "General": 4,
+     "Electricity and heat": 3,
+     "Buildings": 2
+    },
+    "complete": false,
+    "newest": 2022
+   }
   },
   "BLZ": {
    "netZero": [
@@ -320,7 +484,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 3,
+    "sectors": {
+     "General": 2,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2015
+   }
   },
   "BMU": {
    "netZero": [
@@ -342,7 +514,18 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 8,
+    "sectors": {
+     "Industry": 1,
+     "General": 4,
+     "Electricity and heat": 1,
+     "Buildings": 1,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "BRA": {
    "netZero": [
@@ -362,7 +545,9 @@
      "Transport": 20,
      "Industry": 15,
      "Buildings": 9
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "BRB": {
@@ -374,7 +559,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 4,
+    "sectors": {
+     "General": 2,
+     "Industry": 1,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "BRN": {
    "netZero": [
@@ -385,7 +579,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 1,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "BTN": {
    "netZero": [
@@ -405,7 +607,9 @@
      "Buildings": 2,
      "Industry": 3,
      "Agriculture and forestry": 4
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "BWA": {
@@ -417,7 +621,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Industry": 1,
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "CAF": {
    "netZero": [
@@ -428,7 +640,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2015
+   }
   },
   "CAN": {
    "netZero": [
@@ -448,7 +667,9 @@
      "Industry": 23,
      "Agriculture and forestry": 9,
      "Buildings": 27
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "CHE": {
@@ -469,7 +690,9 @@
      "Electricity and heat": 11,
      "Industry": 4,
      "Transport": 7
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "CHL": {
@@ -490,7 +713,9 @@
      "Transport": 6,
      "Agriculture and forestry": 4,
      "Industry": 9
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "CHN": {
@@ -511,7 +736,9 @@
      "Buildings": 26,
      "Transport": 23,
      "Agriculture and forestry": 23
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "CIV": {
@@ -523,7 +750,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Industry": 1,
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2017
+   }
   },
   "CMR": {
    "netZero": [
@@ -534,7 +769,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 6,
+    "sectors": {
+     "Industry": 1,
+     "General": 4,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "COD": {
    "netZero": [
@@ -545,7 +789,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 6,
+    "sectors": {
+     "General": 2,
+     "Agriculture and forestry": 3,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "COG": {
    "netZero": [
@@ -557,6 +810,21 @@
    "taxPrice": null,
    "tradingPrice": null,
    "policies": null
+  },
+  "COK": {
+   "netZero": null,
+   "tax": null,
+   "trading": null,
+   "taxPrice": null,
+   "tradingPrice": null,
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2019
+   }
   },
   "COL": {
    "netZero": [
@@ -576,7 +844,9 @@
      "Industry": 8,
      "Buildings": 8,
      "Transport": 7
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "COM": {
@@ -588,7 +858,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 1,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "CPV": {
    "netZero": [
@@ -599,7 +877,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 1,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "CRI": {
    "netZero": [
@@ -619,7 +905,9 @@
      "Agriculture and forestry": 5,
      "Buildings": 3,
      "Industry": 6
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "CUB": {
@@ -631,7 +919,17 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 8,
+    "sectors": {
+     "General": 3,
+     "Industry": 1,
+     "Buildings": 1,
+     "Electricity and heat": 3
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "CYM": {
    "netZero": [
@@ -653,7 +951,14 @@
    "trading": "national",
    "taxPrice": null,
    "tradingPrice": 47.62,
-   "policies": null
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2019
+   }
   },
   "CZE": {
    "netZero": [
@@ -664,7 +969,17 @@
    "trading": "national",
    "taxPrice": null,
    "tradingPrice": 44.44,
-   "policies": null
+   "policies": {
+    "total": 6,
+    "sectors": {
+     "Industry": 1,
+     "General": 2,
+     "Electricity and heat": 2,
+     "Transport": 1
+    },
+    "complete": false,
+    "newest": 2018
+   }
   },
   "DEU": {
    "netZero": [
@@ -684,7 +999,9 @@
      "Electricity and heat": 53,
      "Agriculture and forestry": 3,
      "Buildings": 27
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "DJI": {
@@ -696,7 +1013,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Agriculture and forestry": 1,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2015
+   }
   },
   "DMA": {
    "netZero": [
@@ -707,7 +1032,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 2
+    },
+    "complete": false,
+    "newest": 2015
+   }
   },
   "DNK": {
    "netZero": [
@@ -718,7 +1050,19 @@
    "trading": "national",
    "taxPrice": 27.51,
    "tradingPrice": 37.2,
-   "policies": null
+   "policies": {
+    "total": 38,
+    "sectors": {
+     "General": 9,
+     "Buildings": 10,
+     "Industry": 1,
+     "Transport": 5,
+     "Electricity and heat": 11,
+     "Agriculture and forestry": 2
+    },
+    "complete": false,
+    "newest": 2019
+   }
   },
   "DOM": {
    "netZero": [
@@ -729,7 +1073,17 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 8,
+    "sectors": {
+     "Industry": 1,
+     "General": 4,
+     "Electricity and heat": 2,
+     "Transport": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "DZA": {
    "netZero": [
@@ -740,7 +1094,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 15,
+    "sectors": {
+     "General": 6,
+     "Electricity and heat": 8,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2015
+   }
   },
   "ECU": {
    "netZero": [
@@ -751,7 +1114,18 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 10,
+    "sectors": {
+     "General": 6,
+     "Industry": 1,
+     "Agriculture and forestry": 1,
+     "Transport": 1,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2019
+   }
   },
   "EGY": {
    "netZero": [
@@ -770,7 +1144,9 @@
      "Electricity and heat": 10,
      "Transport": 2,
      "Agriculture and forestry": 1
-    }
+    },
+    "complete": true,
+    "newest": 2024
    }
   },
   "ERI": {
@@ -782,7 +1158,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Industry": 1,
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2023
+   }
   },
   "ESH": {
    "netZero": null,
@@ -801,7 +1185,19 @@
    "trading": "national",
    "taxPrice": null,
    "tradingPrice": 38.54,
-   "policies": null
+   "policies": {
+    "total": 88,
+    "sectors": {
+     "Electricity and heat": 27,
+     "General": 11,
+     "Buildings": 22,
+     "Industry": 5,
+     "Transport": 20,
+     "Agriculture and forestry": 3
+    },
+    "complete": false,
+    "newest": 2019
+   }
   },
   "EST": {
    "netZero": [
@@ -812,7 +1208,15 @@
    "trading": "national",
    "taxPrice": 0.53,
    "tradingPrice": 26.78,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Industry": 1,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2018
+   }
   },
   "ETH": {
    "netZero": [
@@ -831,7 +1235,9 @@
      "Agriculture and forestry": 3,
      "Industry": 1,
      "Electricity and heat": 4
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "FIN": {
@@ -843,7 +1249,18 @@
    "trading": "national",
    "taxPrice": 61.24,
    "tradingPrice": 46.49,
-   "policies": null
+   "policies": {
+    "total": 25,
+    "sectors": {
+     "General": 8,
+     "Electricity and heat": 11,
+     "Transport": 2,
+     "Industry": 3,
+     "Buildings": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "FJI": {
    "netZero": [
@@ -854,7 +1271,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 3,
+    "sectors": {
+     "Industry": 1,
+     "General": 2
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "FRA": {
    "netZero": [
@@ -865,7 +1290,19 @@
    "trading": "national",
    "taxPrice": 30.82,
    "tradingPrice": 28.0,
-   "policies": null
+   "policies": {
+    "total": 183,
+    "sectors": {
+     "General": 26,
+     "Electricity and heat": 65,
+     "Buildings": 39,
+     "Transport": 41,
+     "Industry": 9,
+     "Agriculture and forestry": 3
+    },
+    "complete": false,
+    "newest": 2023
+   }
   },
   "FSM": {
    "netZero": [
@@ -876,7 +1313,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 5,
+    "sectors": {
+     "Industry": 1,
+     "General": 4
+    },
+    "complete": false,
+    "newest": 2017
+   }
   },
   "GAB": {
    "netZero": [
@@ -892,7 +1337,9 @@
     "sectors": {
      "Industry": 1,
      "General": 8
-    }
+    },
+    "complete": true,
+    "newest": 2018
    }
   },
   "GBR": {
@@ -913,7 +1360,9 @@
      "Transport": 45,
      "Agriculture and forestry": 8,
      "Industry": 12
-    }
+    },
+    "complete": true,
+    "newest": 2026
    }
   },
   "GEO": {
@@ -925,7 +1374,19 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 12,
+    "sectors": {
+     "Industry": 1,
+     "Agriculture and forestry": 1,
+     "General": 1,
+     "Buildings": 3,
+     "Transport": 3,
+     "Electricity and heat": 3
+    },
+    "complete": false,
+    "newest": 2023
+   }
   },
   "GHA": {
    "netZero": [
@@ -936,7 +1397,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 7,
+    "sectors": {
+     "General": 4,
+     "Industry": 1,
+     "Electricity and heat": 2
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "GIN": {
    "netZero": [
@@ -947,7 +1417,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Electricity and heat": 1,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "GMB": {
    "netZero": [
@@ -965,7 +1443,9 @@
      "Industry": 1,
      "Agriculture and forestry": 1,
      "Electricity and heat": 3
-    }
+    },
+    "complete": true,
+    "newest": 2022
    }
   },
   "GNB": {
@@ -977,7 +1457,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 1,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "GNQ": {
    "netZero": [
@@ -988,7 +1476,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2015
+   }
   },
   "GRC": {
    "netZero": [
@@ -999,7 +1494,18 @@
    "trading": "national",
    "taxPrice": null,
    "tradingPrice": 47.15,
-   "policies": null
+   "policies": {
+    "total": 10,
+    "sectors": {
+     "Industry": 3,
+     "Electricity and heat": 2,
+     "Transport": 2,
+     "General": 2,
+     "Buildings": 1
+    },
+    "complete": false,
+    "newest": 2018
+   }
   },
   "GRD": {
    "netZero": [
@@ -1010,7 +1516,31 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 5,
+    "sectors": {
+     "General": 3,
+     "Industry": 1,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2020
+   }
+  },
+  "GRL": {
+   "netZero": null,
+   "tax": null,
+   "trading": null,
+   "taxPrice": null,
+   "tradingPrice": null,
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2009
+   }
   },
   "GTM": {
    "netZero": [
@@ -1021,7 +1551,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 8,
+    "sectors": {
+     "General": 5,
+     "Electricity and heat": 2,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2015
+   }
   },
   "GUY": {
    "netZero": [
@@ -1032,7 +1571,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 3,
+    "sectors": {
+     "Agriculture and forestry": 2,
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2015
+   }
   },
   "HKG": {
    "netZero": null,
@@ -1051,7 +1598,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 5,
+    "sectors": {
+     "General": 3,
+     "Industry": 1,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "HRV": {
    "netZero": [
@@ -1062,7 +1618,15 @@
    "trading": "national",
    "taxPrice": null,
    "tradingPrice": 32.48,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Industry": 1,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2018
+   }
   },
   "HTI": {
    "netZero": [
@@ -1073,7 +1637,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2015
+   }
   },
   "HUN": {
    "netZero": [
@@ -1084,7 +1655,18 @@
    "trading": "national",
    "taxPrice": 11.11,
    "tradingPrice": 23.26,
-   "policies": null
+   "policies": {
+    "total": 8,
+    "sectors": {
+     "Electricity and heat": 2,
+     "Industry": 1,
+     "Transport": 2,
+     "Buildings": 2,
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2023
+   }
   },
   "IDN": {
    "netZero": [
@@ -1104,7 +1686,9 @@
      "Buildings": 17,
      "Transport": 19,
      "Agriculture and forestry": 35
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "IND": {
@@ -1125,7 +1709,9 @@
      "Industry": 14,
      "Transport": 32,
      "Buildings": 29
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "IRL": {
@@ -1137,7 +1723,17 @@
    "trading": "national",
    "taxPrice": 35.01,
    "tradingPrice": 30.22,
-   "policies": null
+   "policies": {
+    "total": 13,
+    "sectors": {
+     "Industry": 1,
+     "Electricity and heat": 5,
+     "General": 5,
+     "Transport": 2
+    },
+    "complete": false,
+    "newest": 2018
+   }
   },
   "IRN": {
    "netZero": [
@@ -1154,7 +1750,9 @@
      "General": 4,
      "Electricity and heat": 6,
      "Buildings": 1
-    }
+    },
+    "complete": true,
+    "newest": 2017
    }
   },
   "IRQ": {
@@ -1166,7 +1764,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 4,
+    "sectors": {
+     "General": 1,
+     "Electricity and heat": 2,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "ISL": {
    "netZero": [
@@ -1177,7 +1784,16 @@
    "trading": "national",
    "taxPrice": 25.62,
    "tradingPrice": 2.68,
-   "policies": null
+   "policies": {
+    "total": 6,
+    "sectors": {
+     "Industry": 1,
+     "General": 4,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "ISR": {
    "netZero": [
@@ -1188,7 +1804,18 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 17,
+    "sectors": {
+     "General": 8,
+     "Industry": 1,
+     "Electricity and heat": 3,
+     "Buildings": 4,
+     "Transport": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "ITA": {
    "netZero": [
@@ -1199,7 +1826,19 @@
    "trading": "national",
    "taxPrice": null,
    "tradingPrice": 34.26,
-   "policies": null
+   "policies": {
+    "total": 83,
+    "sectors": {
+     "Electricity and heat": 44,
+     "General": 11,
+     "Industry": 2,
+     "Transport": 16,
+     "Buildings": 9,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2022
+   }
   },
   "JAM": {
    "netZero": [
@@ -1210,7 +1849,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 6,
+    "sectors": {
+     "General": 4,
+     "Electricity and heat": 1,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "JOR": {
    "netZero": [
@@ -1221,7 +1869,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 4,
+    "sectors": {
+     "General": 2,
+     "Industry": 1,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "JPN": {
    "netZero": [
@@ -1241,7 +1898,9 @@
      "Agriculture and forestry": 10,
      "Industry": 21,
      "Transport": 28
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "KAZ": {
@@ -1261,7 +1920,9 @@
      "Electricity and heat": 10,
      "Buildings": 3,
      "Transport": 1
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "KEN": {
@@ -1282,7 +1943,9 @@
      "Buildings": 5,
      "Agriculture and forestry": 3,
      "Transport": 1
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "KGZ": {
@@ -1294,7 +1957,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 1,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "KHM": {
    "netZero": [
@@ -1305,7 +1976,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 4,
+    "sectors": {
+     "Industry": 1,
+     "General": 3
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "KIR": {
    "netZero": [
@@ -1316,7 +1995,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 4,
+    "sectors": {
+     "General": 3,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2023
+   }
   },
   "KNA": {
    "netZero": [
@@ -1327,7 +2014,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "KOR": {
    "netZero": [
@@ -1347,7 +2041,9 @@
      "Industry": 13,
      "Buildings": 16,
      "Agriculture and forestry": 19
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "KWT": {
@@ -1359,7 +2055,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 6,
+    "sectors": {
+     "General": 2,
+     "Electricity and heat": 2,
+     "Buildings": 2
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "LAO": {
    "netZero": [
@@ -1370,7 +2075,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 3,
+    "sectors": {
+     "General": 2,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "LBN": {
    "netZero": [
@@ -1381,7 +2094,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 1,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "LBR": {
    "netZero": [
@@ -1392,7 +2113,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2015
+   }
   },
   "LBY": {
    "netZero": [
@@ -1414,7 +2142,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "LIE": {
    "netZero": [
@@ -1425,7 +2160,16 @@
    "trading": "national",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 7,
+    "sectors": {
+     "Industry": 1,
+     "General": 5,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "LKA": {
    "netZero": [
@@ -1436,7 +2180,17 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 9,
+    "sectors": {
+     "General": 5,
+     "Industry": 1,
+     "Electricity and heat": 2,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "LSO": {
    "netZero": [
@@ -1447,7 +2201,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Industry": 1,
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2019
+   }
   },
   "LTU": {
    "netZero": [
@@ -1458,7 +2220,15 @@
    "trading": "national",
    "taxPrice": null,
    "tradingPrice": 25.18,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Industry": 1,
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2018
+   }
   },
   "LUX": {
    "netZero": [
@@ -1469,7 +2239,17 @@
    "trading": "national",
    "taxPrice": 33.07,
    "tradingPrice": 11.35,
-   "policies": null
+   "policies": {
+    "total": 5,
+    "sectors": {
+     "Industry": 2,
+     "Transport": 1,
+     "General": 1,
+     "Buildings": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "LVA": {
    "netZero": [
@@ -1480,7 +2260,15 @@
    "trading": "national",
    "taxPrice": 0.28,
    "tradingPrice": 16.61,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Industry": 1,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2018
+   }
   },
   "MAC": {
    "netZero": null,
@@ -1508,7 +2296,9 @@
      "Buildings": 3,
      "Electricity and heat": 12,
      "Agriculture and forestry": 3
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "MCO": {
@@ -1520,7 +2310,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "Buildings": 1
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "MDA": {
    "netZero": [
@@ -1531,7 +2328,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 2
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "MDG": {
    "netZero": [
@@ -1542,7 +2346,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 6,
+    "sectors": {
+     "General": 5,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2022
+   }
   },
   "MDV": {
    "netZero": [
@@ -1553,7 +2365,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 6,
+    "sectors": {
+     "General": 4,
+     "Industry": 1,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "MEX": {
    "netZero": [
@@ -1573,7 +2394,9 @@
      "General": 8,
      "Industry": 8,
      "Buildings": 25
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "MHL": {
@@ -1585,7 +2408,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 4,
+    "sectors": {
+     "General": 3,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "MKD": {
    "netZero": [
@@ -1596,7 +2427,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 1,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "MLI": {
    "netZero": [
@@ -1607,7 +2446,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Agriculture and forestry": 1,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "MLT": {
    "netZero": [
@@ -1629,7 +2476,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 7,
+    "sectors": {
+     "Electricity and heat": 1,
+     "General": 5,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "MNE": {
    "netZero": [
@@ -1640,7 +2496,15 @@
    "trading": "national",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 3,
+    "sectors": {
+     "General": 2,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "MNG": {
    "netZero": [
@@ -1651,7 +2515,17 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 11,
+    "sectors": {
+     "Industry": 1,
+     "General": 5,
+     "Electricity and heat": 3,
+     "Agriculture and forestry": 2
+    },
+    "complete": false,
+    "newest": 2022
+   }
   },
   "MOZ": {
    "netZero": [
@@ -1662,7 +2536,18 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 13,
+    "sectors": {
+     "Industry": 1,
+     "General": 5,
+     "Agriculture and forestry": 1,
+     "Transport": 3,
+     "Electricity and heat": 3
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "MRT": {
    "netZero": [
@@ -1673,7 +2558,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "MUS": {
    "netZero": [
@@ -1684,7 +2576,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 3,
+    "sectors": {
+     "General": 1,
+     "Industry": 1,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "MWI": {
    "netZero": [
@@ -1695,7 +2596,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 3,
+    "sectors": {
+     "General": 2,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "MYS": {
    "netZero": [
@@ -1706,7 +2615,19 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 19,
+    "sectors": {
+     "General": 5,
+     "Agriculture and forestry": 2,
+     "Industry": 1,
+     "Transport": 3,
+     "Electricity and heat": 6,
+     "Buildings": 2
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "NAM": {
    "netZero": [
@@ -1717,7 +2638,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 4,
+    "sectors": {
+     "General": 3,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2023
+   }
   },
   "NER": {
    "netZero": [
@@ -1728,7 +2657,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Industry": 1,
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2018
+   }
   },
   "NGA": {
    "netZero": [
@@ -1748,7 +2685,9 @@
      "Agriculture and forestry": 3,
      "Industry": 2,
      "Buildings": 1
-    }
+    },
+    "complete": true,
+    "newest": 2024
    }
   },
   "NIC": {
@@ -1760,7 +2699,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Industry": 1,
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "NIU": {
    "netZero": [
@@ -1771,7 +2718,15 @@
    "trading": null,
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Industry": 1,
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2018
+   }
   },
   "NLD": {
    "netZero": [
@@ -1782,7 +2737,17 @@
    "trading": "national",
    "taxPrice": 6.85,
    "tradingPrice": 40.76,
-   "policies": null
+   "policies": {
+    "total": 23,
+    "sectors": {
+     "Electricity and heat": 13,
+     "General": 8,
+     "Industry": 1,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "NOR": {
    "netZero": [
@@ -1802,7 +2767,9 @@
      "Buildings": 13,
      "Industry": 7,
      "Agriculture and forestry": 2
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "NPL": {
@@ -1822,7 +2789,9 @@
      "Transport": 4,
      "Industry": 1,
      "Electricity and heat": 4
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "NRU": {
@@ -1834,7 +2803,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Industry": 1,
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2022
+   }
   },
   "NZL": {
    "netZero": [
@@ -1854,7 +2831,9 @@
      "Industry": 3,
      "Agriculture and forestry": 2,
      "Electricity and heat": 4
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "OMN": {
@@ -1866,7 +2845,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 2
+    },
+    "complete": false,
+    "newest": 2023
+   }
   },
   "PAK": {
    "netZero": [
@@ -1877,7 +2863,17 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 18,
+    "sectors": {
+     "General": 6,
+     "Industry": 2,
+     "Electricity and heat": 9,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "PAN": {
    "netZero": [
@@ -1888,7 +2884,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 4,
+    "sectors": {
+     "General": 2,
+     "Industry": 1,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "PER": {
    "netZero": [
@@ -1908,7 +2913,9 @@
      "Transport": 8,
      "Electricity and heat": 4,
      "Buildings": 2
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "PHL": {
@@ -1929,7 +2936,9 @@
      "Industry": 2,
      "Buildings": 4,
      "Agriculture and forestry": 4
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "PLW": {
@@ -1941,7 +2950,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Industry": 1,
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2017
+   }
   },
   "PNG": {
    "netZero": [
@@ -1952,7 +2969,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 3,
+    "sectors": {
+     "General": 3
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "POL": {
    "netZero": [
@@ -1963,7 +2987,17 @@
    "trading": "national",
    "taxPrice": 0.0,
    "tradingPrice": 35.64,
-   "policies": null
+   "policies": {
+    "total": 21,
+    "sectors": {
+     "Electricity and heat": 14,
+     "Industry": 2,
+     "General": 4,
+     "Transport": 1
+    },
+    "complete": false,
+    "newest": 2022
+   }
   },
   "PRI": {
    "netZero": null,
@@ -1982,7 +3016,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 1,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2019
+   }
   },
   "PRT": {
    "netZero": [
@@ -1993,7 +3035,17 @@
    "trading": "national",
    "taxPrice": 41.13,
    "tradingPrice": 34.27,
-   "policies": null
+   "policies": {
+    "total": 11,
+    "sectors": {
+     "Industry": 1,
+     "Electricity and heat": 2,
+     "General": 6,
+     "Transport": 2
+    },
+    "complete": false,
+    "newest": 2018
+   }
   },
   "PRY": {
    "netZero": [
@@ -2004,7 +3056,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 5,
+    "sectors": {
+     "General": 4,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "PSE": {
    "netZero": [
@@ -2015,7 +3075,29 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
+  },
+  "PYF": {
+   "netZero": null,
+   "tax": null,
+   "trading": null,
+   "taxPrice": null,
+   "tradingPrice": null,
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "QAT": {
    "netZero": [
@@ -2026,7 +3108,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "ROU": {
    "netZero": [
@@ -2037,7 +3126,18 @@
    "trading": "national",
    "taxPrice": null,
    "tradingPrice": 30.51,
-   "policies": null
+   "policies": {
+    "total": 12,
+    "sectors": {
+     "Industry": 2,
+     "General": 2,
+     "Electricity and heat": 4,
+     "Transport": 2,
+     "Buildings": 2
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "RUS": {
    "netZero": [
@@ -2057,7 +3157,9 @@
      "Transport": 10,
      "Industry": 6,
      "Buildings": 14
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "RWA": {
@@ -2069,7 +3171,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 7,
+    "sectors": {
+     "General": 5,
+     "Industry": 1,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "SAU": {
    "netZero": [
@@ -2089,7 +3200,9 @@
      "Transport": 5,
      "Agriculture and forestry": 5,
      "Electricity and heat": 8
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "SDN": {
@@ -2101,7 +3214,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Electricity and heat": 1,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "SEN": {
    "netZero": [
@@ -2112,7 +3233,18 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 12,
+    "sectors": {
+     "General": 7,
+     "Industry": 1,
+     "Buildings": 1,
+     "Electricity and heat": 2,
+     "Transport": 1
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "SGP": {
    "netZero": [
@@ -2132,7 +3264,9 @@
      "Electricity and heat": 7,
      "Transport": 1,
      "Agriculture and forestry": 1
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "SLB": {
@@ -2144,7 +3278,17 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 4,
+    "sectors": {
+     "Industry": 1,
+     "Electricity and heat": 1,
+     "Agriculture and forestry": 1,
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2022
+   }
   },
   "SLE": {
    "netZero": [
@@ -2155,7 +3299,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 1,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "SLV": {
    "netZero": [
@@ -2166,7 +3318,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 8,
+    "sectors": {
+     "Industry": 1,
+     "General": 5,
+     "Electricity and heat": 2
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "SMR": {
    "netZero": [
@@ -2177,7 +3338,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Industry": 1,
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "SOM": {
    "netZero": [
@@ -2188,7 +3357,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 1,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "SRB": {
    "netZero": [
@@ -2199,7 +3376,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "Industry": 1,
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "SSD": {
    "netZero": [
@@ -2210,7 +3395,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 2
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "STP": {
    "netZero": [
@@ -2221,7 +3413,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 1,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "SUR": {
    "netZero": [
@@ -2232,7 +3432,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 5,
+    "sectors": {
+     "General": 2,
+     "Electricity and heat": 2,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "SVK": {
    "netZero": [
@@ -2243,7 +3452,17 @@
    "trading": "national",
    "taxPrice": null,
    "tradingPrice": 39.98,
-   "policies": null
+   "policies": {
+    "total": 24,
+    "sectors": {
+     "Electricity and heat": 12,
+     "Industry": 2,
+     "General": 7,
+     "Buildings": 3
+    },
+    "complete": false,
+    "newest": 2017
+   }
   },
   "SVN": {
    "netZero": [
@@ -2254,7 +3473,17 @@
    "trading": "national",
    "taxPrice": 7.25,
    "tradingPrice": 31.28,
-   "policies": null
+   "policies": {
+    "total": 11,
+    "sectors": {
+     "Industry": 4,
+     "Electricity and heat": 4,
+     "Transport": 2,
+     "Buildings": 1
+    },
+    "complete": false,
+    "newest": 2018
+   }
   },
   "SWE": {
    "netZero": [
@@ -2265,7 +3494,19 @@
    "trading": "national",
    "taxPrice": 83.43,
    "tradingPrice": 35.35,
-   "policies": null
+   "policies": {
+    "total": 63,
+    "sectors": {
+     "General": 14,
+     "Electricity and heat": 19,
+     "Industry": 6,
+     "Transport": 15,
+     "Buildings": 8,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2022
+   }
   },
   "SWZ": {
    "netZero": [
@@ -2276,7 +3517,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 3,
+    "sectors": {
+     "General": 2,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "SYC": {
    "netZero": [
@@ -2287,7 +3536,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 3,
+    "sectors": {
+     "General": 2,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "SYR": {
    "netZero": [
@@ -2298,7 +3555,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 5,
+    "sectors": {
+     "Agriculture and forestry": 1,
+     "General": 2,
+     "Electricity and heat": 2
+    },
+    "complete": false,
+    "newest": 2018
+   }
   },
   "TCD": {
    "netZero": null,
@@ -2306,7 +3572,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 2,
+    "sectors": {
+     "General": 1,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "TGO": {
    "netZero": [
@@ -2317,7 +3591,17 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 9,
+    "sectors": {
+     "General": 5,
+     "Industry": 1,
+     "Electricity and heat": 1,
+     "Agriculture and forestry": 2
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "THA": {
    "netZero": [
@@ -2337,7 +3621,9 @@
      "Electricity and heat": 9,
      "Industry": 2,
      "Buildings": 2
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "TJK": {
@@ -2349,7 +3635,18 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 13,
+    "sectors": {
+     "Industry": 1,
+     "General": 3,
+     "Buildings": 2,
+     "Electricity and heat": 6,
+     "Transport": 1
+    },
+    "complete": false,
+    "newest": 2022
+   }
   },
   "TKM": {
    "netZero": [
@@ -2360,7 +3657,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 3,
+    "sectors": {
+     "Industry": 1,
+     "General": 2
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "TLS": {
    "netZero": [
@@ -2371,7 +3676,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 4,
+    "sectors": {
+     "General": 3,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2016
+   }
   },
   "TON": {
    "netZero": [
@@ -2382,7 +3695,17 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 5,
+    "sectors": {
+     "Buildings": 1,
+     "Industry": 1,
+     "General": 2,
+     "Electricity and heat": 1
+    },
+    "complete": false,
+    "newest": 2020
+   }
   },
   "TTO": {
    "netZero": [
@@ -2393,7 +3716,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 7,
+    "sectors": {
+     "Industry": 1,
+     "General": 5,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2017
+   }
   },
   "TUN": {
    "netZero": [
@@ -2404,7 +3736,17 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 17,
+    "sectors": {
+     "Industry": 1,
+     "General": 5,
+     "Electricity and heat": 8,
+     "Buildings": 3
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "TUR": {
    "netZero": [
@@ -2424,7 +3766,9 @@
      "Electricity and heat": 20,
      "Buildings": 16,
      "Transport": 14
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "TUV": {
@@ -2436,7 +3780,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 7,
+    "sectors": {
+     "Industry": 1,
+     "General": 5,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2017
+   }
   },
   "TWN": {
    "netZero": null,
@@ -2455,7 +3808,17 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 16,
+    "sectors": {
+     "Industry": 1,
+     "General": 5,
+     "Agriculture and forestry": 3,
+     "Electricity and heat": 7
+    },
+    "complete": false,
+    "newest": 2022
+   }
   },
   "UGA": {
    "netZero": [
@@ -2466,7 +3829,17 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 12,
+    "sectors": {
+     "Industry": 1,
+     "Electricity and heat": 6,
+     "General": 4,
+     "Buildings": 1
+    },
+    "complete": false,
+    "newest": 2018
+   }
   },
   "UKR": {
    "netZero": [
@@ -2486,7 +3859,9 @@
      "Agriculture and forestry": 4,
      "Industry": 4,
      "Buildings": 9
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "URY": {
@@ -2498,7 +3873,19 @@
    "trading": "none",
    "taxPrice": 159.82,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 33,
+    "sectors": {
+     "General": 7,
+     "Electricity and heat": 18,
+     "Industry": 1,
+     "Buildings": 4,
+     "Transport": 2,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2023
+   }
   },
   "USA": {
    "netZero": [
@@ -2518,7 +3905,9 @@
      "Industry": 27,
      "General": 19,
      "Buildings": 47
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "UZB": {
@@ -2530,7 +3919,18 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 18,
+    "sectors": {
+     "General": 5,
+     "Transport": 2,
+     "Electricity and heat": 6,
+     "Buildings": 4,
+     "Industry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "VAT": {
    "netZero": null,
@@ -2549,7 +3949,14 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 1,
+    "sectors": {
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2015
+   }
   },
   "VEN": {
    "netZero": [
@@ -2560,7 +3967,17 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 8,
+    "sectors": {
+     "Industry": 2,
+     "General": 3,
+     "Transport": 1,
+     "Electricity and heat": 2
+    },
+    "complete": false,
+    "newest": 2022
+   }
   },
   "VNM": {
    "netZero": [
@@ -2580,7 +3997,9 @@
      "Transport": 6,
      "Industry": 4,
      "Buildings": 2
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "VUT": {
@@ -2592,7 +4011,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 6,
+    "sectors": {
+     "General": 4,
+     "Industry": 1,
+     "Agriculture and forestry": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "WSM": {
    "netZero": [
@@ -2603,7 +4031,16 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 4,
+    "sectors": {
+     "Industry": 1,
+     "Electricity and heat": 2,
+     "General": 1
+    },
+    "complete": false,
+    "newest": 2018
+   }
   },
   "YEM": {
    "netZero": [
@@ -2614,7 +4051,15 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 5,
+    "sectors": {
+     "General": 2,
+     "Electricity and heat": 3
+    },
+    "complete": false,
+    "newest": 2015
+   }
   },
   "ZAF": {
    "netZero": [
@@ -2634,7 +4079,9 @@
      "Industry": 10,
      "Buildings": 15,
      "Agriculture and forestry": 5
-    }
+    },
+    "complete": true,
+    "newest": 2025
    }
   },
   "ZMB": {
@@ -2646,7 +4093,18 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 14,
+    "sectors": {
+     "Industry": 1,
+     "General": 4,
+     "Electricity and heat": 4,
+     "Agriculture and forestry": 4,
+     "Transport": 1
+    },
+    "complete": false,
+    "newest": 2021
+   }
   },
   "ZWE": {
    "netZero": [
@@ -2657,7 +4115,17 @@
    "trading": "none",
    "taxPrice": null,
    "tradingPrice": null,
-   "policies": null
+   "policies": {
+    "total": 10,
+    "sectors": {
+     "Industry": 1,
+     "General": 3,
+     "Transport": 2,
+     "Electricity and heat": 4
+    },
+    "complete": false,
+    "newest": 2022
+   }
   }
  }
 }
