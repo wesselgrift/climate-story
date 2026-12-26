@@ -6,7 +6,7 @@ Climate change is real, and people cause most of it. Some of the most alarming c
 
 Follow the news for a while and it can feel as if every storm is a sign of the end. Most reports do not say that, but the feeling is easy to get. Elsewhere you can read that the whole thing is a hoax. The evidence tells a calmer and more interesting story. Some parts are as certain as science gets. Other parts are educated guesses.
 
-This essay sorts one from the other. It starts with a gas you cannot see and ends with three questions for the next headline.
+This essay sorts one from the other. It starts with a gas you cannot see and ends with three questions for the next headline. It looks at the subject mostly from Europe, and a little from the Netherlands. The policies are those of the EU, and some examples are Dutch.
 
 ## A chain with six links
 

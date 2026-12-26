@@ -6,7 +6,7 @@ Klimaatverandering is echt, en mensen veroorzaken het grootste deel ervan. Toch 
 
 Volg het nieuws een tijd en het kan voelen alsof elke storm een teken van het einde is. De meeste berichten zeggen dat niet, maar het gevoel krijg je makkelijk. Elders lees je dat het allemaal bedrog is. Het bewijs vertelt een rustiger en interessanter verhaal. Sommige delen zijn zo zeker als wetenschap maar kan zijn. Andere delen zijn onderbouwde schattingen.
 
-Dit essay haalt die twee uit elkaar. Het begint bij een gas dat je niet kunt zien en eindigt met drie vragen voor de volgende krantenkop.
+Dit essay haalt die twee uit elkaar. Het begint bij een gas dat je niet kunt zien en eindigt met drie vragen voor de volgende krantenkop. Het kijkt vooral vanuit Europa, en een beetje vanuit Nederland. De maatregelen zijn die van de EU, en sommige voorbeelden zijn Nederlands.
 
 ## Een ketting met zes schakels
 
